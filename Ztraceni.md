@@ -1,0 +1,1 @@
+Stránka pro tým Ztraceni, přidávejte si sem, potřebujete (tohle pak smažte :-) ) - Vlada47
