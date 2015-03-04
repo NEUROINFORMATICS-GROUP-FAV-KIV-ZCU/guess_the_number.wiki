@@ -20,12 +20,13 @@ Vedoucí - Vladimír Láznička, E-mail - laznic@students.zcu.cz
 |       |       |       |       |
 
 Obsah
-[Link to Header](#1.-uvod)
 --dodělat obsah--
 
 ## 1. Úvod
 
 ### 1.1 Předmět specifikace
+
+Tento dokument má za úkol popsat specifikaci rozšíření aplikace Hádání čísel (Guess the Number). Aplikace je nasazena v prostředí vývoje katedry KIV na ZČU a cílem projektu popsaného touto specifikací je její doplnění o nové algoritmy klasifikace předzpracovaného EEG signálu, testy a porovnání těchto algoritmů a vypracovaní uživatelského rozhraní.
 
 ### 1.2 Typografické konvence
 
@@ -33,7 +34,13 @@ Obsah
 
 ### 1.4 Rozsah projektu
 
+Projekt je zaměřen na rozšíření aplikace Hádání čísel, což je vyhodnocovací software pro signál přijatý z měření EEG signálu. Jednoduše popsáno – měření probíhá na osobě, které se zobrazují na obrazovce číslice a signály generované mozkem se pak jako data o signálu zpracují a vyhodnotí aplikací. Data jsou přijímána on-line během měření z příslušných přístrojů nebo jsou již uložena v souborech, se kterými aplikace pracuje. Nejedná se o kompletní vytvoření aplikace, ale pouze přidání nové funkcionality.
+
+Cílem projektu je implementace algoritmů pro klasifikaci signálu – tedy výsledné určení, na jaké číslo by se měla osoba dívat. Tyto algoritmy se následně budou testovat na základě přesnosti klasifikace v kombinaci s různými metodami předzpracování signálu (ty jsou již v aplikaci naimplementovány). Nakonec bude vytvořeno uživatelské rozhraní pro snadný přístup k funkčnosti těchto algoritmů.
+
 ### 1.5 Odkazy
+
+* https://docs.google.com/document/d/1gimpqBbgiPabslO3duygEv6Q5XNT2SdJE5AbaxqCkUI/edit?invite=CMu5uIMM – odkaz na dokument s popisem algoritmů pro extrakci příznaku signálu a jeho klasifikaci. Obsahuje odkazy na další dokumenty nebo internetové zdroje.
 
 ## 2. Obecný popis
 
