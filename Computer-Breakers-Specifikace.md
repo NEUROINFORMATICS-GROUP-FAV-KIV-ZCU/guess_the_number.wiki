@@ -1,5 +1,6 @@
 #DOKUMENT SPECIFIKACE POŽADAVKŮ
-
+___
+**Projekt:** Srovnání klasifikační algoritmů pro aplikaci Hádání čísel
 
 **Tým:** Computer Breakers
 
@@ -12,14 +13,21 @@ Vedoucí - Vladimír Láznička, E-mail - laznic@students.zcu.cz
 Člen - Michal Medek, E-mail - mmedek@students.zcu.cz
 
 Člen - Karel Šilhavý, E-mail -
-
-Verze: 1.0 (WIP)
+___
+**Verze:** 1.0 (WIP)
 
 ###Historie dokumentu
 
-| Datum | Verze | Popis | Autor |
-|-------|:-----:|:-----:|:-----:|
-|       |       |       |       |
+<table>
+  <thead>
+    <tr><td>Datum</td><td>Verze</td><td>Popis</td><td>Autor</td></tr>
+  </thead>
+  <tbody>
+    <tr><td>     </td><td>     </td><td>     </td><td>     </td></tr>
+  </tbody>
+</table>
+___
+
 
 ## Obsah
 
@@ -84,6 +92,8 @@ Verze: 1.0 (WIP)
 + [Dodatek A: Slovníček](#dodatek-a-slovn%C3%AD%C4%8Dek)
 
 + [Dodatek B: Analytické modely](#dodatek-b-analytick%C3%A9-modely)
+
+___
 
 ## 1. Úvod
 
