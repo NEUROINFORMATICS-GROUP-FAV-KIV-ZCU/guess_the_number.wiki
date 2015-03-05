@@ -119,17 +119,35 @@ Cílem projektu je implementace algoritmů pro klasifikaci signálu – tedy vý
 
 ### 2.1 Kontext systému
 
+Cílem aplikace Hádání čísel je vyhodnocování naměřených EEG signálů a určení, jaké číslo vidí (myslí si) účastník měření. Signál je v podobě vstupních dat segmentován na jednotlivé epochy - část signálu obsahující naměřený stimul. Tyto epochy jsou pak předzpracovány příslušnými algoritmy a z nich je extrahován příznak. Následně proběhne klasifikace částí signálu, přičemž pro každou se vyhodnocuje, zda obsahuje příznak P300 (resp. jaká je pravděpodobnost).
+
+Cílem projektu je pak příprava algoritmů pro klasifikaci signálu z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou testovat na jejich efektivitu - jak často dokáže správně klasifikovat osobou myšlené číslo.
+
+<provést korekce, případně rozepsat>
+
 ### 2.2 Funkce produktu
 
 ### 2.3 Třídy uživatelů
 
+Aplikace bude využívána technickými pracovníky katedry KIV, výsledek práce předpokládá poučeného uživatele.
+
 ### 2.4 Provozní prostředí
+
+Upravovaný software bude přijímat data ze specializovaného vybavení BrainVision. Část aplikace, která je předmětem této specifikace však nebude provozní prostředí přímo využívat. Vstupní data ve specifickém formátu popisující signál, který se bude  zpracovávat, jsou uložena v adresářích projektu.
 
 ### 2.5 Omezení návrhu a implementace
 
-### 2.6 Uživatelská dokumentace 
+Vzhledem ke stávající implementaci aplikace v jazyce Java bude zapotřebí vyvíjet v tomto jazyce. Pro vývoj projektu je také již využíván verzovací systém Git.
+
+### 2.6 Uživatelská dokumentace
+
+_Bude specifikováno._
 
 ### 2.7 Předpoklady a závislosti
+
+* Projekt je závislý na knihovnách obsahujících algoritmy pro předzpracování signálu. Tyto knihovny jsou v projektu uloženy ve složce /lib.
+
+* Část aplikace předcházející předmět této specifikace bude upravována a doplňována jiným týmem. Pokud by došlo k nějaké úpravě s negativním dopadem na funkci některých částí aplikace, mohlo by dojít ke komplikaci při práci našeho týmu.
 
 ## 3. Funkce systému
 
@@ -142,6 +160,8 @@ Cílem projektu je implementace algoritmů pro klasifikaci signálu – tedy vý
 #### 3.1.3 Funkční požadavky
 
 ## 4. Požadavky na vnější rozhraní
+
+
 
 ### 4.1 Uživatelská rozhraní
 
