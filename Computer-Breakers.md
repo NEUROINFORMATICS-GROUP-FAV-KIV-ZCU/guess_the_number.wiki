@@ -1,7 +1,26 @@
 # Computer Breakers
 
 Vítejte na wiki stránce týmu Computer Breakers!
+___
+## Kontakty na členy týmu:
+
+**Vladimír Láznička (vedoucí týmu)**
+
+E-maily: laznic@students.zcu.cz (univerzitní), laznickav@hotmail.cz (soukromý)
+
+Skype: vladiak47
+___
+**Jaroslav Klaus**
+___
+**Michal Medek**
+___
+**Karel Šilhavý**
+___
 
 ## Menu:
 
 * [Dokument specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Specifikace)
+
+* [Diagramy (Gannt atd.)](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Diagramy)
+
+* [Plány iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Iterace)
