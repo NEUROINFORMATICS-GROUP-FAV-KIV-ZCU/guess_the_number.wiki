@@ -13,6 +13,8 @@ Vedoucí - Vladimír Láznička, E-mail - laznic@students.zcu.cz
 
 Člen - Karel Šilhavý, E-mail -
 
+Verze: 1.0 (WIP)
+
 ###Historie dokumentu
 
 | Datum | Verze | Popis | Autor |
@@ -23,7 +25,7 @@ Vedoucí - Vladimír Láznička, E-mail - laznic@students.zcu.cz
 
 [1. Úvod](#1-%C3%9Avod)
 
-+ [1.1 Předmět specifikace](#11predmet-specifikace)
++ [1.1 Předmět specifikace](#11-p%C5%99edm%C4%9Bt-specifikace)
 
 + [1.2 Typografické konvence](#12-typografick%C3%A9-konvence)
 
