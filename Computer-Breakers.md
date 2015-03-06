@@ -24,3 +24,5 @@ ___
 * [Diagramy (Gannt atd.)](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Diagramy)
 
 * [Plány iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Iterace)
+
+* [Užitečné odkazy](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Odkazy)
