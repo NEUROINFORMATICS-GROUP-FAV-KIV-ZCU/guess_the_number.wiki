@@ -119,14 +119,14 @@ Tento dokument má za úkol popsat specifikaci rozšíření aplikace Hádání 
 
 ### 1.2 Typografické konvence
 
-_<doplnit po sepsání většiny dokumentu :-) >_
+_doplnit po sepsání většiny dokumentu :-)_
 
 ### 1.3 Cílové publikum, návod ke čtení
 
 * Zadavatel projektu - Ing. Lukáš Vařeka
 * Cvičící předmětu KIV/ZSWI - Ing. Jan Štěbeták
 
-_<doplnit návod po sepsání většiny dokumentu :-)>_
+_doplnit návod po sepsání většiny dokumentu :-)_
 
 ### 1.4 Rozsah projektu
 
@@ -146,9 +146,11 @@ Cílem aplikace Hádání čísel je vyhodnocování naměřených EEG signálů
 
 Cílem projektu je pak příprava algoritmů pro klasifikaci signálu z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou testovat na jejich efektivitu - jak často dokáže správně klasifikovat osobou myšlené číslo.
 
-_<doplnit o diagram relací mezi částmi systému>_
+_doplnit o diagram relací mezi částmi systému_
 
 ### 2.2 Funkce produktu
+
+Funkce výsledného produktu spočívá v rozhraní, které umožní využití několika daných klasifikačních algoritmů a jejich snadné porovnání na základě jejich efektivity. Uživatel by měl být schopen pomocí uživatelského rozhraní zvolit kombinaci metod pro předzpracování signálu (Waveletová transformace, Matching Pursuit nebo Hilbert-Huangova transformace) a metod pro klasifikaci signálu (K Nearest Neighbours, Linear Discriminant Analysis, Support Vector Machines nebo Korelace) a provést jejich porovnání. Rozhraní by mělo zároveň umožnit nastavit potřebné parametry jako vstup souboru s daty nebo další informace potřebné prochod algoritmů.
 
 ### 2.3 Třídy uživatelů
 
@@ -160,11 +162,12 @@ Upravovaný software bude přijímat data ze specializovaného vybavení BrainVi
 
 ### 2.5 Omezení návrhu a implementace
 
-Vzhledem ke stávající implementaci aplikace v jazyce Java bude zapotřebí vyvíjet v tomto jazyce. Pro vývoj projektu je také již využíván verzovací systém Git.
+* Vzhledem ke stávající implementaci aplikace v jazyce Java bude zapotřebí vyvíjet v tomto jazyce. Konkrétní verze SDK používaná v aplikaci je verze 7. 
+* Pro vývoj projektu je také již využíván verzovací systém Git.
 
 ### 2.6 Uživatelská dokumentace
 
-_<doplnit časem>_
+_doplnit časem_
 
 ### 2.7 Předpoklady a závislosti
 
@@ -202,6 +205,8 @@ _<doplnit časem>_
 
 ### 4.1 Uživatelská rozhraní
 
+GUI systému bude využívat rozhraní Java Swing a jeho specifikované prvky. Využívány budou prvky jako radio-button pro výběr způsobů klasifikace, rozbalovací menu s položkami pro nastavení vstupních parametrů pro nastavení a případné další. Podoba uživatelského rozhraní bude dále upřesněna v průběhu projektu.
+
 ### 4.2 Hardwarová rozhraní
 
 Pro tento projekt není specifikováno.
@@ -216,13 +221,21 @@ Pro tento projekt není specifikováno.
 
 ### 5.1 Výkonnostní požadavky
 
-Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu.
+Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu. Žádné další požadavky nebyly dosud specifikovány.
 
 ### 5.2 Bezpečnostní požadavky
 
+Žádné nebyly specifikovány.
+
 ### 5.3 Kvalitativní parametry
 
+* Přehledné a funkční uživatelské rozhraní bez zbytečných prvků.
+* Dodržení struktury a konvencí stávající programové struktury.
+* Programátorská dokumentace použitelná pro případné další rozšíření jiným týmem.
+
 ## 6. Ostatní požadavky
+
+* Názvy tříd, metod, atributů apod. stejně jako programátorské dokumentace budou uvedeny v anglickém jazyce.
 
 ## Dodatek A: Slovníček
 
