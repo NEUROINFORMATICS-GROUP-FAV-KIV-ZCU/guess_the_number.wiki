@@ -61,7 +61,7 @@ ___
 
 [3. Funkce systému](#3-funkce-syst%C3%A9mu)
 
-+ [3.1 Klasifikace signálu](#31-funkce-syst%C3%A9mu-1)
++ [3.1 Klasifikace signálu](#31-klasifikace-sign%C3%A1lu)
 
  + [3.1.1 Popis a priorita](#311-popis-a-priorita)
 
@@ -69,21 +69,21 @@ ___
 
  + [3.1.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
 
-+ [3.2 Testování implementovaných klasifikačních algoritmů](#31-funkce-syst%C3%A9mu-1)
++ [3.2 Testování implementovaných klasifikačních algoritmů](#32-testov%C3%A1n%C3%AD-implementovan%C3%BDch-klasifika%C4%8Dn%C3%ADch-algoritm%C5%AF)
 
- + [3.2.1 Popis a priorita](#311-popis-a-priorita)
+ + [3.2.1 Popis a priorita](#321-popis-a-priorita)
 
- + [3.2.2 Události a odpovědi](#312-ud%C3%A1losti-a-odpov%C4%9Bdi)
+ + [3.2.2 Události a odpovědi](#322-ud%C3%A1losti-a-odpov%C4%9Bdi)
 
- + [3.2.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
+ + [3.2.3 Funkční požadavky](#323-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
 
-+ [3.3 Uživatelské rozhraní](#31-funkce-syst%C3%A9mu-1)
++ [3.3 Uživatelské rozhraní](#33-u%C5%BEivatelsk%C3%A9-rozhran%C3%AD)
 
- + [3.3.1 Popis a priorita](#311-popis-a-priorita)
+ + [3.3.1 Popis a priorita](#331-popis-a-priorita)
 
- + [3.3.2 Události a odpovědi](#312-ud%C3%A1losti-a-odpov%C4%9Bdi)
+ + [3.3.2 Události a odpovědi](#332-ud%C3%A1losti-a-odpov%C4%9Bdi)
 
- + [3.3.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
+ + [3.3.3 Funkční požadavky](#333-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
 
 [4. Požadavky na vnější rozhraní](#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
 
