@@ -1,0 +1,25 @@
+#Odkazy užitečné pro vývoj projektu
+
+##Algoritmy klasifikace signálu:
+
+1. K Nearest Neighbours
+
+ + [Wikipedia](http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
+ + [Video - princip činnosti algoritmu](https://www.youtube.com/watch?v=UqYde-LULfs)
+ + [Implementace v Javě](http://afewguyscoding.com/2010/05/nearest-neighbors-java/)
+ + [Implementace v Javě - video č. 1](https://www.youtube.com/watch?v=koPhesRroLY)
+ + [Implementace v Javě - video č. 2](https://www.youtube.com/watch?v=oujTYcv9YMU)
+ + [Dokument z ČVUT v češtině](http://cmp.felk.cvut.cz/cmp/courses/recognition/zapis_prednasky/zapis_01/4/rpz4.pdf)
+
+1. Linear Discriminant Analysis
+
+ + [Wikipedia](http://en.wikipedia.org/wiki/Linear_discriminant_analysis)
+ + [Wikipedia CZ](http://cs.wikipedia.org/wiki/Diskrimina%C4%8Dn%C3%AD_anal%C3%BDza)
+ + [Detailní článek s implementací v Pythonu](http://sebastianraschka.com/Articles/2014_python_lda.html)
+ + [Použití v EEG](http://pe.org.pl/articles/2012/3a/10.pdf)
+
+1. Support Vector Machines
+
+ + [Wikipedia](http://en.wikipedia.org/wiki/Support_vector_machine)
+
+1. Korelace
