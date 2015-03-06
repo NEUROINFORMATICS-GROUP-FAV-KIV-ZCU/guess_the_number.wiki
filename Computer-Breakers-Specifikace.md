@@ -61,13 +61,29 @@ ___
 
 [3. Funkce systému](#3-funkce-syst%C3%A9mu)
 
-+ [3.1 Funkce systému 1](#31-funkce-syst%C3%A9mu-1)
++ [3.1 Klasifikace signálu](#31-funkce-syst%C3%A9mu-1)
 
  + [3.1.1 Popis a priorita](#311-popis-a-priorita)
 
  + [3.1.2 Události a odpovědi](#312-ud%C3%A1losti-a-odpov%C4%9Bdi)
 
  + [3.1.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
+
++ [3.2 Testování implementovaných klasifikačních algoritmů](#31-funkce-syst%C3%A9mu-1)
+
+ + [3.2.1 Popis a priorita](#311-popis-a-priorita)
+
+ + [3.2.2 Události a odpovědi](#312-ud%C3%A1losti-a-odpov%C4%9Bdi)
+
+ + [3.2.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
+
++ [3.3 Uživatelské rozhraní](#31-funkce-syst%C3%A9mu-1)
+
+ + [3.3.1 Popis a priorita](#311-popis-a-priorita)
+
+ + [3.3.2 Události a odpovědi](#312-ud%C3%A1losti-a-odpov%C4%9Bdi)
+
+ + [3.3.3 Funkční požadavky](#313-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
 
 [4. Požadavky na vnější rozhraní](#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
 
@@ -103,7 +119,14 @@ Tento dokument má za úkol popsat specifikaci rozšíření aplikace Hádání 
 
 ### 1.2 Typografické konvence
 
+_<doplnit po sepsání většiny dokumentu :-) >_
+
 ### 1.3 Cílové publikum, návod ke čtení
+
+* Zadavatel projektu - Ing. Lukáš Vařeka
+* Cvičící předmětu KIV/ZSWI - Ing. Jan Štěbeták
+
+_<doplnit návod po sepsání většiny dokumentu :-)>_
 
 ### 1.4 Rozsah projektu
 
@@ -123,7 +146,7 @@ Cílem aplikace Hádání čísel je vyhodnocování naměřených EEG signálů
 
 Cílem projektu je pak příprava algoritmů pro klasifikaci signálu z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou testovat na jejich efektivitu - jak často dokáže správně klasifikovat osobou myšlené číslo.
 
-<provést korekce, případně rozepsat>
+_<doplnit o diagram relací mezi částmi systému>_
 
 ### 2.2 Funkce produktu
 
@@ -133,7 +156,7 @@ Aplikace bude využívána technickými pracovníky katedry KIV, výsledek prác
 
 ### 2.4 Provozní prostředí
 
-Upravovaný software bude přijímat data ze specializovaného vybavení BrainVision. Část aplikace, která je předmětem této specifikace však nebude provozní prostředí přímo využívat. Vstupní data ve specifickém formátu popisující signál, který se bude  zpracovávat, jsou uložena v adresářích projektu.
+Upravovaný software bude přijímat data ze specializovaného vybavení BrainVision. Část aplikace, která je předmětem této specifikace, však nebude provozní prostředí přímo využívat. Vstupní data ve specifickém formátu popisující signál, který se bude  zpracovávat, jsou uložena v adresářích projektu.
 
 ### 2.5 Omezení návrhu a implementace
 
@@ -141,7 +164,7 @@ Vzhledem ke stávající implementaci aplikace v jazyce Java bude zapotřebí vy
 
 ### 2.6 Uživatelská dokumentace
 
-_Bude specifikováno._
+_<doplnit časem>_
 
 ### 2.7 Předpoklady a závislosti
 
@@ -151,7 +174,7 @@ _Bude specifikováno._
 
 ## 3. Funkce systému
 
-### 3.1 Funkce systému 1
+### 3.1 Klasifikace signálu
 
 #### 3.1.1 Popis a priorita
 
@@ -159,21 +182,41 @@ _Bude specifikováno._
 
 #### 3.1.3 Funkční požadavky
 
+### 3.2 Testování implementovaných klasifikačních algoritmů
+
+#### 3.2.1 Popis a priorita
+
+#### 3.2.2 Události a odpovědi
+
+#### 3.2.3 Funkční požadavky
+
+### 3.3 Uživatelské rozhraní
+
+#### 3.3.1 Popis a priorita
+
+#### 3.3.2 Události a odpovědi
+
+#### 3.3.3 Funkční požadavky
+
 ## 4. Požadavky na vnější rozhraní
-
-
 
 ### 4.1 Uživatelská rozhraní
 
 ### 4.2 Hardwarová rozhraní
 
+Pro tento projekt není specifikováno.
+
 ### 4.3 Softwarová rozhraní
 
 ### 4.4 Komunikační rozhraní
 
+Pro tento projekt není specifikováno.
+
 ## 5. Další parametrické (mimofunkční) požadavky
 
 ### 5.1 Výkonnostní požadavky
+
+Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu.
 
 ### 5.2 Bezpečnostní požadavky
 
