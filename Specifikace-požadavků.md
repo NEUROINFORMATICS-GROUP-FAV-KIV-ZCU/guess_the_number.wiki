@@ -1,1 +1,0 @@
-Specifikace požadavků
