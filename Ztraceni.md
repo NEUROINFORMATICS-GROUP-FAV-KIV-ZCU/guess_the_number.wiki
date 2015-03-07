@@ -29,3 +29,4 @@ Facebook:[https://www.facebook.com/honza.vampol?fref=ts](https://www.facebook.co
 ___
 
 ## Hlavní nabídka:
+## [Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni/_new)
