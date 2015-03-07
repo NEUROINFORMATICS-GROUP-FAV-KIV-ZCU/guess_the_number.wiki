@@ -21,6 +21,10 @@ Facebook: https://www.facebook.com/michal.medek.16
 Skype: michmedek
 ___
 **Karel Šilhavý**
+
+E-maily: silhavyk@students.zcu.cz (univerzitní), karelsilhavy@gmail.com (soukromý)
+
+Skype: thor2112
 ___
 
 ## Menu:
