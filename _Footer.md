@@ -1,0 +1,1 @@
+[Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni/_new)
