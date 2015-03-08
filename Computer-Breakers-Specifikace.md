@@ -23,7 +23,7 @@ ___
     <tr><td>Datum</td><td>Verze</td><td>Popis</td><td>Autor</td></tr>
   </thead>
   <tbody>
-    <tr><td>     </td><td>     </td><td>     </td><td>     </td></tr>
+    <tr><td>9. 3. 2015</td><td>1.0</td><td>Vytvoření prvotní specifikace</td><td>Vladimír Láznička</td></tr>
   </tbody>
 </table>
 ___
@@ -115,24 +115,34 @@ ___
 
 ### 1.1 Předmět specifikace
 
-Tento dokument má za úkol popsat specifikaci rozšíření aplikace Hádání čísel (Guess the Number). Aplikace je nasazena v prostředí vývoje katedry KIV na ZČU a cílem projektu popsaného touto specifikací je její doplnění o nové algoritmy klasifikace předzpracovaného EEG signálu, testy a porovnání těchto algoritmů a vypracovaní uživatelského rozhraní.
+Tento dokument má za úkol popsat specifikaci rozšíření aplikace _Hádání čísel_ (_Guess the Number_). Aplikace je nasazena v prostředí vývoje katedry KIV na ZČU a cílem projektu popsaného touto specifikací je její doplnění o nové **algoritmy klasifikace předzpracovaného EEG signálu**, **testy a porovnání těchto algoritmů** a vypracovaní **uživatelského rozhraní**.
 
 ### 1.2 Typografické konvence
 
-_doplnit po sepsání většiny dokumentu :-)_
+Dokument má několik typografických konvencí. Jedna z nich je rozdělení stylů nadpisů, hlavní kapitoly jsou označeny nadpisem úrovně 2, jejich podkapitoly nadpisem úrovně 3 a podobně. **Tučným písmem** jsou pak vyznačeny pro danou sekci důležité výrazy. _Kurzívou_ se pak vyznačují odborná slova nebo různé zkratky.
 
 ### 1.3 Cílové publikum, návod ke čtení
 
-* Zadavatel projektu - Ing. Lukáš Vařeka
-* Cvičící předmětu KIV/ZSWI - Ing. Jan Štěbeták
+* Zadavatel projektu - **Ing. Lukáš Vařeka**
+* Cvičící předmětu KIV/ZSWI - **Ing. Jan Štěbeták**
 
-_doplnit návod po sepsání většiny dokumentu :-)_
+Dokument je rozdělen do šesti celků, přičemž každý se zaměřuje na projekt z jiného úhlu pohledu. První sekce, **Úvod**, popisuje předmět tohoto dokumentu, pro koho je specifikace určena a obsahuje odkazy na další relevantní dokumenty a internetové zdroje.
+
+Druhá sekce, **Obecný popis**, pak popisuje samotný produkt, který je předmětem specifikace. Věci jako kontext produktu v rámci většího systému, jeho funkce, pro jaké uživatele je určen, případná omezení v implementaci a závislosti na jiných komponentách, které nejsou předmětem specifikace.
+
+Třetí sekce, **Funkce systému**, se zabývý konkrétními prvky, které se budou implementovat. Popisuje jejich účel a také prioritu jejich vytvoření dle zadaných požadavků. Tato část se může v průběhu projektu rozšiřovat podle toho, jak bude postupovat implementace jednotlivých částí.
+
+Čtvrtá sekce, **Požadavky na vnější rozhraní**, řeší spojení s hardwarovými (pokud jsou v rámci projektu relevantní), softwarovými a uživatelskými rozhraními s vytvářenou aplikací. I zde může dojít k úpravě informací, pokud bude potřeba.
+
+Pátá sekce, **Další parametrické (mimofunkční) požadavky**, pak doplňuje specifikaci o případné výkonnostní a bezpečnostní požadavky a údaje související s kvalitou výsledného produktu.
+
+Šestá sekce, **Ostatní požadavky**, slouží jako soupis dalších požadavků, které buď nezapadají do výše popsaných sekcí nebo vyvstanou v průběhu projektu. Po této sekci následují dodatky, které obsahují vysvětlení některý zkratek nebo cizích a technologických názvů a detailnější diagramy například pro programovou strukturu aplikace.
 
 ### 1.4 Rozsah projektu
 
-Projekt je zaměřen na rozšíření aplikace Hádání čísel, což je vyhodnocovací software pro signál přijatý z měření EEG signálu. Jednoduše popsáno – měření probíhá na osobě, které se zobrazují na obrazovce číslice a signály generované mozkem se pak jako data o signálu zpracují a vyhodnotí aplikací. Data jsou přijímána on-line během měření z příslušných přístrojů nebo jsou již uložena v souborech, se kterými aplikace pracuje. Nejedná se o kompletní vytvoření aplikace, ale pouze přidání nové funkcionality.
+Projekt je zaměřen na rozšíření aplikace _Hádání čísel_, což je vyhodnocovací software pro **data přijatá z měření EEG signálu**. Jednoduše popsáno – měření probíhá na osobě, které se zobrazují na obrazovce číslice a signály generované mozkem se pak jako **data o signálu zpracují a vyhodnotí aplikací**. Data jsou přijímána **on-line během měření** z příslušných přístrojů nebo jsou již **uložena v souborech**, se kterými aplikace pracuje. Nejedná se o kompletní vytvoření aplikace, ale pouze přidání nové funkcionality.
 
-Cílem projektu je implementace algoritmů pro klasifikaci signálu – tedy výsledné určení, na jaké číslo by se měla osoba dívat. Tyto algoritmy se následně budou testovat na základě přesnosti klasifikace v kombinaci s různými metodami předzpracování signálu (ty jsou již v aplikaci naimplementovány). Nakonec bude vytvořeno uživatelské rozhraní pro snadný přístup k funkčnosti těchto algoritmů.
+Cílem projektu je implementace **algoritmů pro klasifikaci signálu** – tedy výsledné určení, na jaké číslo by se měla osoba dívat. Tyto algoritmy se následně budou testovat na základě **přesnosti klasifikace** v kombinaci s různými metodami předzpracování signálu (ty jsou již v aplikaci naimplementovány). Nakonec bude vytvořeno **uživatelské rozhraní** pro snadný přístup k funkčnosti těchto algoritmů.
 
 ### 1.5 Odkazy
 
@@ -142,38 +152,38 @@ Cílem projektu je implementace algoritmů pro klasifikaci signálu – tedy vý
 
 ### 2.1 Kontext systému
 
-Cílem aplikace Hádání čísel je vyhodnocování naměřených EEG signálů a určení, jaké číslo vidí (myslí si) účastník měření. Signál je v podobě vstupních dat segmentován na jednotlivé epochy - část signálu obsahující naměřený stimul. Tyto epochy jsou pak předzpracovány příslušnými algoritmy a z nich je extrahován příznak. Následně proběhne klasifikace částí signálu, přičemž pro každou se vyhodnocuje, zda obsahuje příznak P300 (resp. jaká je pravděpodobnost).
+Cílem aplikace _Hádání čísel_ je vyhodnocování naměřených EEG signálů a určení, **jaké číslo vidí** (myslí si) účastník měření. Signál je v podobě vstupních dat segmentován na jednotlivé _epochy_ - část signálu obsahující naměřený stimul. Tyto epochy jsou pak **předzpracovány příslušnými algoritmy** a z nich je **extrahován příznak**. Následně proběhne **klasifikace částí signálu**, přičemž pro každou se vyhodnocuje, zda obsahuje _příznak P300_ (resp. jaká je pravděpodobnost).
 
-Cílem projektu je pak příprava algoritmů pro klasifikaci signálu z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou testovat na jejich efektivitu - jak často dokáže správně klasifikovat osobou myšlené číslo.
+Cílem projektu je pak **příprava a implementace algoritmů pro klasifikaci signálu** z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou **testovat na jejich efektivitu** - jak často použitá metoda klasifikace dokáže správně klasifikovat osobou myšlené číslo. Na závěr bude vytvořeno **uživatelské rozhraní**, kterým bude moci uživatel pohodlně testovat různé metody klasifikace.
 
-_doplnit o diagram relací mezi částmi systému_
+`doplnit o diagram relací mezi částmi systému`
 
 ### 2.2 Funkce produktu
 
-Funkce výsledného produktu spočívá v rozhraní, které umožní využití několika daných klasifikačních algoritmů a jejich snadné porovnání na základě jejich efektivity. Uživatel by měl být schopen pomocí uživatelského rozhraní zvolit kombinaci metod pro předzpracování signálu (Waveletová transformace, Matching Pursuit nebo Hilbert-Huangova transformace) a metod pro klasifikaci signálu (K Nearest Neighbours, Linear Discriminant Analysis, Support Vector Machines nebo Korelace) a provést jejich porovnání. Rozhraní by mělo zároveň umožnit nastavit potřebné parametry jako vstup souboru s daty nebo další informace potřebné prochod algoritmů.
+Funkce výsledného produktu spočívá v rozhraní, které umožní **využití několika daných klasifikačních algoritmů a jejich snadné porovnání na základě jejich efektivity**. Uživatel by měl být schopen pomocí uživatelského rozhraní zvolit kombinaci metod pro předzpracování signálu (_Waveletová transformace_, _Matching Pursuit_ nebo _Hilbert-Huangova transformace_) a metod pro klasifikaci signálu (_K Nearest Neighbours_, _Linear Discriminant Analysis_, _Support Vector Machines_ nebo _Korelace_) a provést jejich porovnání. Rozhraní by mělo zároveň umožnit **nastavit potřebné parametry** jako vstup souboru s daty nebo další informace potřebné prochod algoritmů.
 
 ### 2.3 Třídy uživatelů
 
-Aplikace bude využívána technickými pracovníky katedry KIV, výsledek práce předpokládá poučeného uživatele.
+Aplikace bude využívána **technickými pracovníky katedry KIV**, výsledek práce předpokládá poučeného a problematiky znalého uživatele.
 
 ### 2.4 Provozní prostředí
 
-Upravovaný software bude přijímat data ze specializovaného vybavení BrainVision. Část aplikace, která je předmětem této specifikace, však nebude provozní prostředí přímo využívat. Vstupní data ve specifickém formátu popisující signál, který se bude  zpracovávat, jsou uložena v adresářích projektu.
+Upravovaný software bude přijímat data ze specializovaného vybavení _BrainVision_. Část aplikace, která je předmětem této specifikace, **však nebude provozní prostředí přímo využívat**. Vstupní data ve specifickém formátu popisující signál, který se bude zpracovávat, jsou uložena v **adresářích projektu aplikace**.
 
 ### 2.5 Omezení návrhu a implementace
 
-* Vzhledem ke stávající implementaci aplikace v jazyce Java bude zapotřebí vyvíjet v tomto jazyce. Konkrétní verze SDK používaná v aplikaci je verze 7. 
-* Pro vývoj projektu je také již využíván verzovací systém Git.
+* Vzhledem ke stávající implementaci aplikace v jazyce _Java_ bude zapotřebí vyvíjet v tomto jazyce. Konkrétní verze SDK používaná v aplikaci je **verze 1.7**. 
+* Pro vývoj projektu je také již využíván verzovací systém _Git_.
 
 ### 2.6 Uživatelská dokumentace
 
-_doplnit časem_
+`doplnit`
 
 ### 2.7 Předpoklady a závislosti
 
-* Projekt je závislý na knihovnách obsahujících algoritmy pro předzpracování signálu. Tyto knihovny jsou v projektu uloženy ve složce /lib.
+* Projekt je závislý na knihovnách obsahujících **algoritmy pro předzpracování signálu**. Tyto knihovny jsou v projektu uloženy ve složce **/lib**.
 
-* Část aplikace předcházející předmět této specifikace bude upravována a doplňována jiným týmem. Pokud by došlo k nějaké úpravě s negativním dopadem na funkci některých částí aplikace, mohlo by dojít ke komplikaci při práci našeho týmu.
+* Část aplikace předcházející předmět této specifikace **bude upravována a doplňována jiným týmem**. Pokud by došlo k nějaké úpravě s negativním dopadem na funkci některých částí aplikace, mohlo by dojít ke komplikaci při práci našeho týmu.
 
 ## 3. Funkce systému
 
@@ -181,38 +191,38 @@ _doplnit časem_
 
 #### 3.1.1 Popis a priorita
 
-Jedná se o čtyři algoritmy, které mají za úkol provést klasifikaci signálu ze získaných epoch a podle specifického příznaku určit pravděpodobnost jednotlivých číslic, které si myslí testovaná osoba.
+Jedná se o **čtyři** algoritmy, které mají za úkol provést klasifikaci signálu ze získaných _epoch_ a podle specifického příznaku určit pravděpodobnost jednotlivých číslic, které si myslí testovaná osoba.
 
 Vybrané klasifikační algoritmy jsou následující:
 
-* K Nearest Neighbours
-* Linear Discriminant Analysis
-* Support Vector Machines
-* Korelace mezi signály
+* _K Nearest Neighbours_
+* _Linear Discriminant Analysis_
+* _Support Vector Machines_
+* _Korelace mezi signály_
 
-Tato část programu má nejvyšší prioritu, neboť bez ní nemají ostatní části smysl.
+Tato část programu má **nejvyšší prioritu**, neboť bez ní nemají ostatní části smysl.
 
 #### 3.1.2 Události a odpovědi
 
-Klasifikace signálu bude probíhat po všech předchozích akcích, přičemž uživatelským vstupem bude výběr konkrétního algoritmu (metoda klasifikace signálu) a předání vstupních dat. Výsledkem by měla být odpověď, která číslice má nejvyšší pravděpodobnost.
+Klasifikace signálu bude probíhat po všech předchozích akcích jako načtení dat, jejich úprava a předzpracovaní signálu (není předmětem tohoto projektu), přičemž uživatelským vstupem bude **výběr konkrétního algoritmu** (metoda klasifikace signálu) a předání vstupních dat. Výsledkem by měla být odpověď, **která číslice má nejvyšší pravděpodobnost**.
 
 #### 3.1.3 Funkční požadavky
 
 * Požadavek 1: Prostudovat možnosti implementace zmíněných algoritmů.
-* Požadavek 2: Vytvoření Java třídy pro každý z algoritmů, které budou řešit jejich obsluhu a využití již implementovaných metod pro předzpracování signálu.
+* Požadavek 2: Vytvoření _Java_ třídy pro každý z algoritmů, které budou řešit jejich obsluhu a využití již implementovaných metod pro předzpracování signálu.
 * Požadavek 3: Propojení zmíněných tříd s již stávajícími částmi systému tak, aby šli využívat stejným způsobem, jako již některé implementované metody klasifikace.
 
 ### 3.2 Testování implementovaných klasifikačních algoritmů
 
 #### 3.2.1 Popis a priorita
 
-Další důležitou částí programu je rozhraní pro otestování implementovaných algoritmů. Důležité je zjistit, který z algoritmů se v jakých situacích jeví jako nejpřesnější v odhadování myšleného čísla. Zároveň se nejedná pouze o výběr klasifikačního algoritmu, ale také o jeho kombinaci s metodou předzpracování signálu a hledání příznaku.
+Další důležitou částí programu je **rozhraní pro otestování implementovaných algoritmů**. Důležité je zjistit, který z algoritmů se v jakých situacích jeví jako **nejpřesnější v odhadování myšleného čísla**. Zároveň se nejedná pouze o výběr klasifikačního algoritmu, ale také o jeho **kombinaci s metodou předzpracování signálu a hledání příznaku**.
 
-Tato část programu má vysokou prioritu po implementaci zmíněných algoritmů klasifikace a je v podstatě konečným cílem projektu.
+Tato část programu má **vysokou prioritu** po implementaci zmíněných algoritmů klasifikace a je v podstatě cílem projektu.
 
 #### 3.2.2 Události a odpovědi
 
-Uživatel by měl určit kombinaci algoritmu pro klasifikaci signálu a algoritmu pro jeho předzpracování a výstup by mu měl oznámit, která kombinace dosáhla nejlepších výsledků.
+Uživatel by měl určit **kombinaci algoritmu pro klasifikaci signálu a algoritmu pro jeho předzpracování** a výstup by mu měl oznámit, která kombinace dosáhla nejlepších výsledků.
 
 #### 3.2.3 Funkční požadavky
 
@@ -223,30 +233,32 @@ Uživatel by měl určit kombinaci algoritmu pro klasifikaci signálu a algoritm
 
 #### 3.3.1 Popis a priorita
 
-Návrh a implementace uživatelského rozhraní, které umožní pohodlněji testovat algoritmy z předchozí části. Rozhraní by mělo být poměrně jednoduché, přehledné a mělo by umožňovat nastavit všechny důležité parametry pro testování.
+Návrh a implementace uživatelského rozhraní, které umožní pohodlněji testovat algoritmy z předchozí části. Rozhraní by mělo být poměrně **jednoduché, přehledné a mělo by umožňovat nastavit všechny důležité parametry** pro testování.
 
-Tato část programu má střední prioritu, jedná se v podstatě o nadstavbu toho, co je již implementováno v předchozí části, ale samozřejmě se jedná o poměrně důležitou součást, byť funkcionálně ne až tak kritickou.
+Tato část programu má **střední prioritu**, jedná se v podstatě o nadstavbu toho, co je již implementováno v předchozí části, ale samozřejmě jde také o poměrně důležitou součást, byť funkcionálně ne až tak kritickou.
 
 #### 3.3.2 Události a odpovědi
 
-Uživatel by měl být schopen pomocí rozhraní nastavit všechny potřebné parametry pro otestování algoritmů a po dokončení testů by se z něj měl dozvědět všechny důležité výsledky.
+Uživatel by měl být schopen pomocí rozhraní **nastavit všechny potřebné parametry pro otestování algoritmů** a po dokončení testů by se z něj měl **dozvědět všechny důležité výsledky**.
 
 #### 3.3.3 Funkční požadavky
 
-* Požadavek 1: Navrhnou přijatelné uživatelské rozhraní pro testování klasifikačních algoritmů.
+* Požadavek 1: Navrhnout přijatelné uživatelské rozhraní pro testování klasifikačních algoritmů.
 * Požadavek 2: Implementovat toto rozhraní a zajistit výše popsanou funkčnost.
 
 ## 4. Požadavky na vnější rozhraní
 
 ### 4.1 Uživatelská rozhraní
 
-GUI systému bude využívat rozhraní Java Swing a jeho specifikované prvky. Využívány budou prvky jako radio-button pro výběr způsobů klasifikace, rozbalovací menu s položkami pro nastavení vstupních parametrů pro nastavení a případné další. Podoba uživatelského rozhraní bude dále upřesněna v průběhu projektu.
+GUI systému bude využívat rozhraní _Java Swing_ a prvky, které jsou zastoupeny jeho třídami. Využívány budou prvky jako _radio-button_ pro výběr způsobů klasifikace, _rozbalovací menu s položkami_ pro nastavení vstupních parametrů a případné další. Podoba uživatelského rozhraní bude dále upřesněna v průběhu projektu.
 
 ### 4.2 Hardwarová rozhraní
 
 Pro tento projekt není specifikováno.
 
 ### 4.3 Softwarová rozhraní
+
+`doplnit`
 
 ### 4.4 Komunikační rozhraní
 
@@ -256,7 +268,7 @@ Pro tento projekt není specifikováno.
 
 ### 5.1 Výkonnostní požadavky
 
-Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu. Žádné další požadavky nebyly dosud specifikovány.
+* Základní požadavky na efektivní kód - **nepsat struktury, které by zbytečně zpomalovaly chod algoritmu**. Žádné další požadavky nebyly dosud specifikovány.
 
 ### 5.2 Bezpečnostní požadavky
 
@@ -270,8 +282,12 @@ Základní požadavky na efektivní kód - nepsat struktury, které by zbytečn�
 
 ## 6. Ostatní požadavky
 
-* Názvy tříd, metod, atributů apod. stejně jako programátorské dokumentace budou uvedeny v anglickém jazyce.
+* Názvy tříd, metod, atributů apod. stejně jako programátorské dokumentace budou uvedeny v **anglickém jazyce**.
 
 ## Dodatek A: Slovníček
 
+`postupně doplňovat, podle toho, co je uvedeno ve specifikaci`
+
 ## Dodatek B: Analytické modely
+
+`doplnit UML diagram`
