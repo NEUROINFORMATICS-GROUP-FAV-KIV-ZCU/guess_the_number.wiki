@@ -181,25 +181,60 @@ _doplnit časem_
 
 #### 3.1.1 Popis a priorita
 
+Jedná se o čtyři algoritmy, které mají za úkol provést klasifikaci signálu ze získaných epoch a podle specifického příznaku určit pravděpodobnost jednotlivých číslic, které si myslí testovaná osoba.
+
+Vybrané klasifikační algoritmy jsou následující:
+
+* K Nearest Neighbours
+* Linear Discriminant Analysis
+* Support Vector Machines
+* Korelace mezi signály
+
+Tato část programu má nejvyšší prioritu, neboť bez ní nemají ostatní části smysl.
+
 #### 3.1.2 Události a odpovědi
 
+Klasifikace signálu bude probíhat po všech předchozích akcích, přičemž uživatelským vstupem bude výběr konkrétního algoritmu (metoda klasifikace signálu) a předání vstupních dat. Výsledkem by měla být odpověď, která číslice má nejvyšší pravděpodobnost.
+
 #### 3.1.3 Funkční požadavky
+
+* Požadavek 1: Prostudovat možnosti implementace zmíněných algoritmů.
+* Požadavek 2: Vytvoření Java třídy pro každý z algoritmů, které budou řešit jejich obsluhu a využití již implementovaných metod pro předzpracování signálu.
+* Požadavek 3: Propojení zmíněných tříd s již stávajícími částmi systému tak, aby šli využívat stejným způsobem, jako již některé implementované metody klasifikace.
 
 ### 3.2 Testování implementovaných klasifikačních algoritmů
 
 #### 3.2.1 Popis a priorita
 
+Další důležitou částí programu je rozhraní pro otestování implementovaných algoritmů. Důležité je zjistit, který z algoritmů se v jakých situacích jeví jako nejpřesnější v odhadování myšleného čísla. Zároveň se nejedná pouze o výběr klasifikačního algoritmu, ale také o jeho kombinaci s metodou předzpracování signálu a hledání příznaku.
+
+Tato část programu má vysokou prioritu po implementaci zmíněných algoritmů klasifikace a je v podstatě konečným cílem projektu.
+
 #### 3.2.2 Události a odpovědi
 
+Uživatel by měl určit kombinaci algoritmu pro klasifikaci signálu a algoritmu pro jeho předzpracování a výstup by mu měl oznámit, která kombinace dosáhla nejlepších výsledků.
+
 #### 3.2.3 Funkční požadavky
+
+* Požadavek 1: Implementovat způsob ručního výběru klasifikačního algoritmu z předchozí části a algoritmu předzpracování signálu, metodu pro jejich postupné spuštění na testovacích datech a porovnání výsledků.
+* Požadavek 2: Ověřit, který z algoritmů poskytuje nejlepší výsledky.
 
 ### 3.3 Uživatelské rozhraní
 
 #### 3.3.1 Popis a priorita
 
+Návrh a implementace uživatelského rozhraní, které umožní pohodlněji testovat algoritmy z předchozí části. Rozhraní by mělo být poměrně jednoduché, přehledné a mělo by umožňovat nastavit všechny důležité parametry pro testování.
+
+Tato část programu má střední prioritu, jedná se v podstatě o nadstavbu toho, co je již implementováno v předchozí části, ale samozřejmě se jedná o poměrně důležitou součást, byť funkcionálně ne až tak kritickou.
+
 #### 3.3.2 Události a odpovědi
 
+Uživatel by měl být schopen pomocí rozhraní nastavit všechny potřebné parametry pro otestování algoritmů a po dokončení testů by se z něj měl dozvědět všechny důležité výsledky.
+
 #### 3.3.3 Funkční požadavky
+
+* Požadavek 1: Navrhnou přijatelné uživatelské rozhraní pro testování klasifikačních algoritmů.
+* Požadavek 2: Implementovat toto rozhraní a zajistit výše popsanou funkčnost.
 
 ## 4. Požadavky na vnější rozhraní
 
