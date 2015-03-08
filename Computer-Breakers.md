@@ -6,7 +6,7 @@ ___
 
 **Vladimír Láznička (vedoucí týmu)**
 
-E-maily: laznic@students.zcu.cz (univerzitní), mmedek94@gmail.com (soukromý)
+E-maily: laznic@students.zcu.cz (univerzitní), laznickav@hotmail.cz (soukromý)
 
 Skype: vladiak47
 ___
@@ -14,7 +14,7 @@ ___
 ___
 **Michal Medek**
 
-E-maily: mmedek@students.zcu.cz (univerzitní), laznickav@hotmail.cz (soukromý)
+E-maily: mmedek@students.zcu.cz (univerzitní), mmedek94@gmail.com (soukromý)
 
 Facebook: https://www.facebook.com/michal.medek.16
 
