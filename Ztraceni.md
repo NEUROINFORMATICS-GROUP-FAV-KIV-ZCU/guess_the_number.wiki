@@ -1,3 +1,12 @@
+
+## Hlavní nabídka:
+ - [Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Specifikace-po%C5%BEadavk%C5%AF)
+ - [Ganttův diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Gantt%C5%AFv-diagram)
+
+ - [Plán iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Pl%C3%A1n-iterac%C3%AD)
+
+___
+
 ## Kontakty na členy týmu:
 **Jitka Fürbacherová (šéf týmu)**
 
@@ -27,6 +36,3 @@ E-mail: vampolj@students.zcu.cz
 Facebook:[https://www.facebook.com/honza.vampol?fref=ts](https://www.facebook.com/honza.vampol?fref=ts)
 
 ___
-
-## Hlavní nabídka:
- [Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Specifikace-po%C5%BEadavk%C5%AF)
