@@ -11,6 +11,9 @@ E-maily: laznic@students.zcu.cz (univerzitní), laznickav@hotmail.cz (soukromý)
 Skype: vladiak47
 ___
 **Jaroslav Klaus**
+E-maily: jklaus@students.zcu.cz (univerzitní)
+
+Skype: morpheos9393
 ___
 **Michal Medek**
 
