@@ -55,7 +55,7 @@ Celkový projekt i jeho jednotlivé části je třeba předvést zadavateli.
 Jelikož nejsme bezchybní :-1: , je možné a pravděpodobné, že zadavatel bude mít k našemu projektu menší výhrady. Vyhrazujeme si tedy rezervní čas, během kterého tyto drobnosti opravíme.
 
 ### Finální předání práce zadavateli: 2 hodiny
-Na závěr projektu spokojeně předáme spokojenému zadavateli. :+1: 
+Na závěr projekt spokojeně předáme spokojenému zadavateli. :+1: 
 
 ___
 
