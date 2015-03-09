@@ -97,9 +97,9 @@ Ostatní členi týmu: 0,5 hodiny
 
 ### Sepsání specifikace a vytvoření wiki: 9,5 hodin
 
-Jitka Fürbacherová: 7 hodin
+Jitka Fürbacherová: 7,5 hodin
 
-Anežka Jáchymová: 2 hodiny
+Anežka Jáchymová: 3 hodiny
 
 Jan Vampol: 0,5 hodiny
 
