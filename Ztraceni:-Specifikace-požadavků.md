@@ -3,6 +3,21 @@ ___
 ### **Projekt:** _Předzpracování a klasifikace signálu pro aplikaci Hádání čísel_
 ___
 
+<table>
+
+    <thead>
+            <tr><td>Datum</td><td>Verze</td><td>Popis</td><td>Autor</td></tr>
+    </thead>
+
+    <tbody>
+          <tr><td>9. 3. 2015</td><td>1.0</td><td>Vytvoření specifikace požadavků</td><td> Jitka Fürbacherová</td></tr>
+    </tbody>
+
+</table>
+
+
+
+___
 ###Tým:  _Ztraceni_
 ___
 
