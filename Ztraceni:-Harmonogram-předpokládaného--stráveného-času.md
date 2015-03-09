@@ -21,26 +21,29 @@ Byly jsme informování, že jedno měření trvá 15 minut. Jelikož jsme v té
 ### Sepsání specifikace a vytvoření wiki: 10 hodin
 Do této části spadá sepsání prvotní specifikace až po získání podpisu zadavatele. Druhým bodem této části je vložení specifikace na wiki a seznámení se s tvorbou wiki stránek, která je pro nás nová.
 
-### Komunikace se zadavatelem během celého projektu: 15 hodin
+### Komunikace se zadavatelem během celého projektu: 12 hodin
 Do této části se nepočítá prvotní oslovení zadavatele a získání informací k sepsání specifikace požadavků verze 1.0.
 
 ### Tvorba plánu iterací: 4 hodiny
 Jelikož jsou iterace čtyři a na každou budeme tvořit plán společně přibližně hodinu, dostáváme sek číslu čtyři hodiny.
 
-### Editace wiki stránek během projektu: 30 hodin
+### Editace wiki stránek během projektu: 27 hodin
 Do této kapitoly spadá veškerá editace wiki stránek, kromě její tvorby a a částí uvedených již v předešlých odhadech.
 
-### Programování metod pro detekci artefaktů: 40 hodin
+### Programování metod pro detekci artefaktů: 38 hodin
 Do této části patří veškeré programování potřebné k vytvoření metod pro detekci artefaktů a zároveň psaní komentářů kódu, které si zadavatel vyžádal v anglickém jazyce.
 
 
-### Sjednocení offline a online dat: 40 hodin
+### Sjednocení offline a online dat: 38 hodin
 Do této kapitoly patří veškeré úkony, potřebné k tomu aby bylo možné sjednotit offline a online data. Jedná se tedy o návrh vhodného algoritmu a implementaci tohoto návrhu.
 
-### Začlenění naší práce do celkového projektu: 25 hodin
+### Generování filtrů na základě zadané frekvence: 19 hodin
+Konkrétně se jedná o generování filtrů pro  horní propust, dolní propust a pásmovou propust.
+
+### Začlenění naší práce do celkového projektu: 20 hodin
 Poté co budou požadavky uživatele naprogramovány, je třeba začlenit je do již existujícího projektu. Do této části patří také doplnění uživatelského rozhraní.
 
-### Testování: 40 hodin
+### Testování: 35 hodin
 Jedná se o testování jak celkového programu na konci semestru, tak o testování dílčích částí během vývoje našeho softwaru.
 
 ### Psaní dokumentace o námi vytvořených metodách: 20 hodin
