@@ -95,7 +95,7 @@ Ostatní členi týmu: 0,5 hodiny
 ### Měření EEG signálu: 0 hodin
 
 
-### Sepsání specifikace a vytvoření wiki: 9,5 hodin
+### Sepsání specifikace a vytvoření wiki: 11 hodin
 
 Jitka Fürbacherová: 7,5 hodin
 
