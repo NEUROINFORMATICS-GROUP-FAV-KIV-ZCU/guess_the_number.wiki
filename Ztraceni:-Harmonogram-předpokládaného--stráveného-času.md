@@ -1,3 +1,4 @@
+# Harmonogram předpokládaného stráveného času
 V první kapitole se nachází naše odhady, kolik hodin strávíme na jednotlivých částech projektu. V druhé kapitole pak uvádíme skutečně strávený čas spolu s informací, kteří členi se takto podíleli. V celé části dokumentu je vždy výsledný čas roven součtu hodin, které dané oblasti věnovali členi našeho týmu.
 ___
 
