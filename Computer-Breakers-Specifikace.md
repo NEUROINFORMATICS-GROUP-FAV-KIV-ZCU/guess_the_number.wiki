@@ -162,6 +162,8 @@ Cílem projektu je pak **příprava a implementace algoritmů pro klasifikaci si
 
 Funkce výsledného produktu spočívá v rozhraní, které umožní **využití několika daných klasifikačních algoritmů a jejich snadné porovnání na základě jejich efektivity**. Uživatel by měl být schopen pomocí uživatelského rozhraní zvolit kombinaci metod pro předzpracování signálu (_Waveletová transformace_, _Matching Pursuit_ nebo _Hilbert-Huangova transformace_) a metod pro klasifikaci signálu (_K Nearest Neighbours_, _Linear Discriminant Analysis_, _Support Vector Machines_ nebo _Korelace_) a provést jejich porovnání. Rozhraní by mělo zároveň umožnit **nastavit potřebné parametry** jako vstup souboru s daty nebo další informace potřebné prochod algoritmů.
 
+`doplnit o use-case diagram`
+
 ### 2.3 Třídy uživatelů
 
 Aplikace bude využívána **technickými pracovníky katedry KIV**, výsledek práce předpokládá poučeného a problematiky znalého uživatele.
