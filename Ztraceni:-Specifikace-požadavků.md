@@ -32,7 +32,7 @@ ___
 
 Člen - **Michal Veverka**, E-mail - mveverka@students.zcu.cz
 ___
-**Verze:** 1.0
+**Verze:** 1.1
 ___
 
 ###Obsah
