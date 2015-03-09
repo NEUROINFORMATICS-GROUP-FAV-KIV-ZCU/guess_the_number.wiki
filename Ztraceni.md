@@ -1,6 +1,7 @@
 
 ## Hlavní nabídka:
  - [Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Specifikace-po%C5%BEadavk%C5%AF)
+
  - [Ganttův diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Gantt%C5%AFv-diagram)
 
 - [WBE](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-WBE)
