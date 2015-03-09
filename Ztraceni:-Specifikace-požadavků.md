@@ -68,7 +68,7 @@ ___
 
 - [3.1 Funkční požadavky](#31-funk%C4%8Dn%C3%AD-po%C5%BEadavky)
 
-- [3.2 Popis](#32-popis)
+- [3.2 Priority](#32-priority)
 
 [**4. Požadavky na vnější rozhraní**](#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
 
