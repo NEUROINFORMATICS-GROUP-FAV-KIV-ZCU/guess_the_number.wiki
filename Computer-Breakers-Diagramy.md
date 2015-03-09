@@ -7,7 +7,7 @@
 <tr><td>verze 1</td><td>mmedek</td><td>09.03.15</td></tr>
 </table>
 
-![gantt_diagram](https://drive.google.com/file/d/0B12LsFmdp83VS1JaYTBnYjdJMUU/view?usp=sharing)
+https://drive.google.com/file/d/0B12LsFmdp83VS1JaYTBnYjdJMUU/view?usp=sharing
 ___
 
 ## UML diagram architektury programu
