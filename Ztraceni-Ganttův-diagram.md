@@ -1,1 +1,1 @@
-![Diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number.wiki.git/master/images/gant.jpg)
+[[images/gant.jpg]]
