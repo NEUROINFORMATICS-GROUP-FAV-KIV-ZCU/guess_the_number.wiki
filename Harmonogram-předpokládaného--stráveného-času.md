@@ -58,27 +58,40 @@ ___
 # Skutečně strávený čas
 
 ### Úvodní administrativní požadavky: 3 hodiny
+
 Jitka: 1 hod
+
 Anežka: 50 minut
+
 Jan: 35 minut
+
 Michal: 35 minut
 
 ### Seznámení se s projektem: 11 hodin
+
 Jitka: 2 hod
+
 Anežka: 2 hod
+
 Jan: 3,5 hod
+
 Michal: 3,5 hod
 
 ### Sepsání tohoto odhadu: 2 hodiny
+
 Jitka: 1,5
+
 Ostatní členi týmu: 0,5 hod
 
 ### Měření EEG signálu: 24 hodin
 
 
 ### Sepsání specifikace a vytvoření wiki: 10 hodin
+
 Jitka: 7 hod
+
 Anežka: 2 hod
+
 Jan: 0,5 hod
 
 ### Komunikace se zadavatelem během celého projektu: 10 hodin
