@@ -3,6 +3,8 @@
  - [Specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Specifikace-po%C5%BEadavk%C5%AF)
  - [Ganttův diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Gantt%C5%AFv-diagram)
 
+- [WBE](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-WBE)
+
  - [Plán iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni:-Pl%C3%A1n-iterac%C3%AD)
 
  - [Časový harmonogram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Harmonogram-p%C5%99edpokl%C3%A1dan%C3%A9ho--str%C3%A1ven%C3%A9ho-%C4%8Dasu)
