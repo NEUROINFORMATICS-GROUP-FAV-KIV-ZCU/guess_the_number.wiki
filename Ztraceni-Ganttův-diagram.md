@@ -1,1 +1,1 @@
-![Diagram](file:///C:/Users/Jitka/%C5%A1kola/2.letn%C3%AD%20semestr/ZSWI/gantt_diagram.jpg)
+![Diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number.wiki.git/master/images/gant.jpg)
