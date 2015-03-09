@@ -9,7 +9,7 @@ ___
 ### Úvodní administrativní požadavky: 3 hodiny
 Jedná se o výběr zadání, kontaktování zadavatele a vymyšlení jména týmu.
 
-### Seznámení se s projektem: 10 hodin
+### Seznámení se s projektem: 11 hodin
 Do této části spadá prvotní schůzka se zadavatelem (vymezení našeho zadání), seznámení se s laboratoří na takové úrovní, abychom mohli dále provádět potřebná měření sami. Také sem spadá základní seznámení s kódem již existujícího projektu.
 
 ### Sepsání tohoto odhadu: 3 hodiny
@@ -21,7 +21,7 @@ Byly jsme informování, že jedno měření trvá 15 minut. Jelikož jsme v té
 ### Sepsání specifikace a vytvoření wiki: 10 hodin
 Do této části spadá sepsání prvotní specifikace až po získání podpisu zadavatele. Druhým bodem této části je vložení specifikace na wiki a seznámení se s tvorbou wiki stránek, která je pro nás nová.
 
-### Komunikace se zadavatelem během celého projektu: 10 hodin
+### Komunikace se zadavatelem během celého projektu: 15 hodin
 Do této části se nepočítá prvotní oslovení zadavatele a získání informací k sepsání specifikace požadavků verze 1.0.
 
 ### Tvorba plánu iterací: 4 hodiny
@@ -30,14 +30,14 @@ Jelikož jsou iterace čtyři a na každou budeme tvořit plán společně přib
 ### Editace wiki stránek během projektu: 30 hodin
 Do této kapitoly spadá veškerá editace wiki stránek, kromě její tvorby a a částí uvedených již v předešlých odhadech.
 
-### Programování metod pro detekci artefaktů: 37 hodin
+### Programování metod pro detekci artefaktů: 40 hodin
 Do této části patří veškeré programování potřebné k vytvoření metod pro detekci artefaktů a zároveň psaní komentářů kódu, které si zadavatel vyžádal v anglickém jazyce.
 
 
-### Sjednocení offline a online dat: 32 hodin
+### Sjednocení offline a online dat: 40 hodin
 Do této kapitoly patří veškeré úkony, potřebné k tomu aby bylo možné sjednotit offline a online data. Jedná se tedy o návrh vhodného algoritmu a implementaci tohoto návrhu.
 
-### Začlenění naší práce do celkového projektu: 42 hodin
+### Začlenění naší práce do celkového projektu: 25 hodin
 Poté co budou požadavky uživatele naprogramovány, je třeba začlenit je do již existujícího projektu. Do této části patří také doplnění uživatelského rozhraní.
 
 ### Testování: 40 hodin
