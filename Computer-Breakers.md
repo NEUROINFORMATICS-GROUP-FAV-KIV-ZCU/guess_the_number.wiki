@@ -2,6 +2,19 @@
 
 Vítejte na wiki stránce týmu Computer Breakers!
 ___
+
+## Menu:
+
+* [Dokument specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Specifikace)
+
+* [Diagramy (Gannt atd.)](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Diagramy)
+
+* [Plány iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Iterace)
+
+* [Užitečné odkazy](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Odkazy)
+
+___
+
 ## Kontakty na členy týmu:
 
 **Vladimír Láznička (vedoucí týmu)**
@@ -28,14 +41,3 @@ ___
 E-maily: silhavyk@students.zcu.cz (univerzitní), karelsilhavy@gmail.com (soukromý)
 
 Skype: thor2112
-___
-
-## Menu:
-
-* [Dokument specifikace požadavků](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Specifikace)
-
-* [Diagramy (Gannt atd.)](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Diagramy)
-
-* [Plány iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Iterace)
-
-* [Užitečné odkazy](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Odkazy)
