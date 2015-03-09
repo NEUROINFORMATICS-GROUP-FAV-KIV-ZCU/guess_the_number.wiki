@@ -15,7 +15,7 @@ Hlavními cíly této iterace je sestavení týmu, výběr projektu, komunikace 
 <tr><td>3</td><td>Získání přístupu k repozitáři projektu</td><td>všichni</td><td>HOTOVO</td></tr>
 <tr><td>4</td><td>Nalezení a nastudování informací o algoritmech klasifikace signálu</td><td>všichni</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td></tr>
 <tr><td>4</td><td>Naučit se pracovat se systémem pro správu projektu</td><td>všichni</td><td>HOTOVO</td></tr>
-<tr><td>4</td><td>Sepsat prvotní verzi specifikace projektu</td><td>Vladimír Láznička</td><td>PROBÍHÁ</td></tr>
+<tr><td>4</td><td>Sepsat prvotní verzi specifikace projektu</td><td>Vladimír Láznička</td><td>HOTOVO</td></tr>
 <tr><td>4</td><td>Prozkoumat možnosti využití wiki stránek na GitHubu</td><td>Jaroslav Klaus</td><td>HOTOVO</td></tr>
 <tr><td>4</td><td>Sepsat rozpis prací a vytvořit Ganntův diagram</td><td>Vladimír Láznička, Michal Medek</td><td>PROBÍHÁ</td></tr>
 <tr><td>5</td><td>Připravit a naformátovat dokument specifikace pro tisk</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td></tr>
@@ -24,8 +24,23 @@ ___
 
 ## Iterace č. 2
 
-Hlavními cíly této iterace je vyhledání dostupných informací a principů, na kterých pracují algoritmy klasifikace signálu, a jejich nastudování. Tyto algoritmy se poté budou implementovat do stávající programové struktury projektu.
-
+Hlavními cíly této iterace je vyhledání dostupných informací a principů, na kterých pracují algoritmy pro předzpracování signálu a extrakci příznaků a posleéze i algoritmy pro klasifikaci signálu, a jejich nastudování. Tyto algoritmy se poté budou (po analýze) implementovat do stávající programové struktury projektu.
+<table>
+<thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
+<tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Waveletová transformace + Matching Pursuit</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Jaroslav Klaus + Karel Šilhavý</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Vladimír Láznička + Michal Medek</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>10</td></tr>
+<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>10</td></tr>
+<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>10</td></tr>
+<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>10</td></tr>
+<tr><td>4</td><td>Analýza programu (využití informací z předchozích částí; dohodnout se na způsobu implementace; společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>5</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>5</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>5</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>5</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>6</td><td>Doladění implementace algoritmů (zajištění snadného přístupu k metodám klasifikace pro funkčnost řešenou v další iteraci)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+</table>
 ___
 
 ## Iterace č. 3
