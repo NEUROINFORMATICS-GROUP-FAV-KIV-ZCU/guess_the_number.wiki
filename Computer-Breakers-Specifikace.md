@@ -164,8 +164,6 @@ Cílem aplikace _Hádání čísel_ je vyhodnocování naměřených _EEG_ sign�
 
 Cílem projektu je pak **příprava a implementace algoritmů pro klasifikaci signálu** z příznaků v jednotlivých epochách upravených pomocí algoritmů na předzpracování signálu (jsou již implementovány). Tyto algoritmy se pak následně budou **testovat na jejich úspěšnost** - jak často použitá metoda klasifikace dokáže správně klasifikovat osobou myšlené číslo. Na závěr bude doplněno **uživatelské rozhraní**, kterým bude moci uživatel pohodlně konfigurovat různé metody klasifikace.
 
-`doplnit o diagram relací mezi částmi systému`
-
 ### 2.2 Funkce produktu
 
 Funkce výsledného produktu spočívá v rozhraní, které umožní **využití několika daných klasifikačních algoritmů a jejich snadné porovnání na základě jejich úspěšnosti**. Uživatel by měl být schopen v uživatelském rozhraní zvolit kombinaci metod pro předzpracování signálu (_Waveletová transformace_, _Matching Pursuit_ nebo _Hilbert-Huangova transformace_) a metod pro klasifikaci signálu (_K Nearest Neighbours_, _Linear Discriminant Analysis_, _Support Vector Machines_ nebo _Korelace_) a provést jejich porovnání. Rozhraní by mělo zároveň umožnit **nastavit potřebné parametry** jako vstup souboru s daty nebo další informace potřebné pro chod algoritmů.
