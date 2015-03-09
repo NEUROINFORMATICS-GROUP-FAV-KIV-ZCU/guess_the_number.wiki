@@ -52,10 +52,10 @@ Celkový projekt i jeho jednotlivé části je třeba předvést zadavateli.
 
 
 ### Rezerva pro menší úpravu v případě, že si ji zadavatel vyžádá: 20 hodin
-Jelikož nejsme bezchybní, je možné a pravděpodobné, že zadavatel bude mít k našemu projektu menší výhrady. Vyhazujeme si tedy rezervní čas, během kterého tyto drobnosti opravíme.
+Jelikož nejsme bezchybní :-1: , je možné a pravděpodobné, že zadavatel bude mít k našemu projektu menší výhrady. Vyhrazujeme si tedy rezervní čas, během kterého tyto drobnosti opravíme.
 
 ### Finální předání práce zadavateli: 2 hodiny
-Na závěr projket spokojeně předáme spokojenému zadavateli. :+1: 
+Na závěr projektu spokojeně předáme spokojenému zadavateli. :+1: 
 
 ___
 
