@@ -10,7 +10,8 @@ ___
     </thead>
 
     <tbody>
-          <tr><td>9. 3. 2015</td><td>1.0</td><td>Vytvoření specifikace požadavků</td><td> Jitka Fürbacherová</td></tr>
+          <tr><td>8. 3. 2015</td><td>1.0</td><td>Vytvoření specifikace požadavků</td><td> Jitka Fürbacherová</td></tr>
+          <tr><td>9. 3. 2015</td><td>1.1</td><td>Editace specifikace požadavků</td><td>Anežka Jáchymová</td></tr>
     </tbody>
 
 </table>
@@ -97,7 +98,7 @@ ___
 
 Program Hádání čísel je jednoduchou aplikací pro demonstraci rozhraní mozek-počítač (BCI). Testovaná osoba sedí ve zvukotěsné komoře, kde je jí snímán elektroencefalografický (EEG) signál. Osoba si myslí číslo v rozmezí 1 – 9 a na monitoru se tato čísla zobrazují v náhodném pořadí. Úkolem aplikace je uhodnout myšlené číslo z naměřeného EEG signálu. 
 
-Naším úkolem je implementace algoritmů pro zlepšení detekce a odstranění artefaktů z EEG signálu a klasifikace mozkových odpovědí za účelem uhodnutí myšleného čísla a integrace algoritmů do aplikace Hádání čísel. Posledním úkolem je testování aplikace na reálných off-line a on-line datech.
+Naším úkolem je implementace algoritmů pro zlepšení detekce a odstranění artefaktů z EEG signálu  za účelem možného zvýšení přesnosti odhadu myšleného čísla a integrace algoritmů do aplikace Hádání čísel. Posledním úkolem je testování aplikace na reálných offline a online datech a sjednocení těchto dat.
 
 Celý projekt je vyvíjen zaměstnanci a studenty katedry informatiky Západočeské univerzity pro akademické účely. Žádná část projektu tedy nemá komerční charakter.
 
@@ -116,7 +117,7 @@ Specifikaci je psána tak, aby ji mohl pochopit i nepoučený a v této oblasti 
 
 ###1.4 Rozsah projektu
 
-Celý projekt je popsán již v kapitole 1.1 nyní bychom rádi zmínili oblast, kterou budeme vyvíjet my. Cílem naší části projektu je implementace základních algoritmů detekce EEG signálu a odstranění artefaktů z EEG signálu. Dále je třeba klasifikovat mozkové odpovědi tak, aby bylo možné uhodnout myšlené číslo.  Všechny tyto algoritmy je ještě nutné  integrovat do aplikace Hádání čísel. Naším dalším úkolem je testování aplikace na reálných online a offline datech. Offline data nám poskytl zadavatel a online data si musíme sami naměřit. Je třeba provést měření minimálně 20 dobrovolníkům. Jedno měření trvá 15-20 minut. Posledním úkolem je sjednocení dat promítaných online a uložených dat, kdy při ukládání dochází k mírnému pozměnění naměřených dat.
+Celý projekt je popsán již v kapitole 1.1 nyní bychom rádi zmínili oblast, kterou budeme vyvíjet my. Cílem naší části projektu je implementace základních algoritmů detekce artefaktů v EEG signálu a vyřazení epoch, které jsou zatíženy těmito artefakty. Všechny tyto algoritmy je nutné  integrovat do aplikace Hádání čísel. Naším dalším úkolem je testování aplikace na reálných online a offline datech. Offline data nám poskytl zadavatel a online data si musíme sami naměřit. Je třeba provést měření minimálně 20 dobrovolníkům. Jedno měření trvá 15-20 minut. Posledním úkolem je najít a opravit odlišnosti v klasifikaci online a offline dat, kdy program vrací odlišné výsledky pro stejná data načítaná jiným způsobem.
 
 ###1.5 Odkazy
 
@@ -126,13 +127,13 @@ Veškeré materiály, které nám byly k projektu poskytnuty se nachází na [gi
 
 ###2.1 Kontext systému
 
-Celý projekt slouží pro měření EEG signálu, který je segmentován na jednotlivé epochy za účelem uhodnutí myšleného čísla. Pro každou epochu se vyhodnocuje zda obsahuje P300.
+Celý projekt slouží pro zpracování EEG signálu z experimentu Hádání čísel. Signál je segmentován na jednotlivé epochy a pro každou epochu se vyhodnocuje, zda obsahuje P300.
 
 Měření probíhá tak, že je subjekt měření připraven a je mu na hlavu nasazena snímací čepice. Ta je pak připojena do zesilovače, který je propojen s velkým a malým notebookem. Na malém notebooku běží program, který na obrazovku promítá náhodné čísla 1 – 9. Synchronizovaně s malým notebookem se na velkém ukazují a ukládají data ze zesilovače.
 
 ###2.2 Funkce produktu
 
-Program bude schopen detekovat a odstraňovat artefakty z EEG signálu, tím se zvýší pravděpodobnost uhodnutí myšleného čísla při klasifikaci mozkových odpovědí dobrovolníka. Všechny tyto metody budou integrovány do již hotové, zadavatelem poskytnuté aplikace Hádání čísel. Aplikaci bude  otestována na offline i online datech, které si sami naměřímea sjednotíme. Naším úkolem je právě detekce p3 komponenty v měření EEG signálu.
+Program bude schopen detekovat artefakty z EEG signálu, tím by se měla zvýšit pravděpodobnost uhodnutí myšleného čísla při klasifikaci mozkových odpovědí dobrovolníka. Všechny tyto metody budou integrovány do již hotové, zadavatelem poskytnuté aplikace Hádání čísel. Aplikaci bude  otestována na offline i online datech, které si sami naměříme a sjednotíme. 
 
 ###2.3 Třídy uživatelů
 
@@ -143,12 +144,12 @@ Uživatelem projektu bude pracovník katedry informatiky Západočeské univerzi
 
 ###2.4 Provozní prostředí
 
-Celý projekt musí fungovat na notebooku, který je umístěn v laboratoři na NTIS ve třetím patře. Tento požadavek je nutnou a zároveň postačující podmínkou zadavatele. Program tedy musí fungovat na Windows s nainstalovanou javou JDK 1.6
+Celý projekt musí fungovat na notebooku, který má následující konfiguraci: Intel Core i7 2.70 GHz, RAM 4 GB, 64-bitový systém. Program musí fungovat na Windows s nainstalovanou javou JRE 1.6.
 
 
 ###2.5 Omezení návrhu a implementace
 
-Zadavatel výslovně vyžaduje javu JDK 1.6. Dalším požadavkem je psaní javadoc komentářů v anglickém jazyce a dodržování základních programovacích syntaktických konexí jako je například odsazování a volení vhodného pojmenování pro proměnné.
+Zadavatel výslovně vyžaduje javu JDK 1.6. Dalším požadavkem je psaní javadoc komentářů v anglickém jazyce a dodržování základních programovacích syntaktických konvencí jako je například odsazování a volení vhodného pojmenování pro proměnné.
 
 Pro vývoj celého projektu je vyžadován verzovací systém Git.
 
@@ -158,16 +159,17 @@ Zadavatel vyžaduje pouze komentáře v kódu, které musí být v anglickém ja
 
 ###2.7 Předpoklady a závislosti
 
-Jelikož pracujeme na stejném projektu s týmem Computer Breakers vzniká mezi námi teoretická závislost. Jelikož ale každý pracujeme na jiné části projektu, neměli bychom se vzájemně nijak ovlivňovat. Jedinným předpokladem úspěšného dokončení naší práce ze strany zadavatele je ponechání přístupu do laboratoře pro měření EEG signálu a komunikace s námi.
+Pracujeme na stejném projektu s týmem Computer Breakers, vzniká mezi námi teoretická závislost. Každý ale pracujeme na jiné části projektu, neměli bychom se proto vzájemně nijak ovlivňovat. Jedinným předpokladem úspěšného dokončení naší práce ze strany zadavatele je ponechání přístupu do laboratoře pro měření EEG signálu a komunikace s námi.
 
 ##3. Funkce systému
 
 ###3.1 Funkční požadavky
 
-- sjednocené načítaných offline a online dat
-- detekce artefaktů (amplitudová, gradientní metoda a korelace) 
-- generování filtrů na základě zadané frekvence - horní propust, dolní propust a 			   pásmovou
-- měření 20 lidí
+- sjednocení dat načítaných offline a online 
+- detekce artefaktů (amplitudová, gradientní metoda a korelace signálu se vzorovým artefaktem) 
+- generování filtrů na základě zadané frekvence - horní propust, dolní propust a pásmovou propust
+- měření 20 různých lidí
+- integrace do GUI
 
 
 ###3.2 Priority
@@ -178,7 +180,7 @@ Zadavatel považuje všechny části projektu za stejně důležité a splniteln
 
 ###4.1 Uživatelská rozhraní
 
-Je nutné doplnit již existující GUI o námi vytvořené metody. Zadavatel požaduje, abychom přidali do uživatelského rozhraní funkční prvky (záložky v menu a tlačítka) umožňující používání námi vytvořených metod.
+Zadavatel požaduje, abychom přidali do uživatelského rozhraní funkční prvky (záložky v menu a tlačítka) umožňující používání námi vytvořených metod.
 
 ###4.2 Hardwarová rozhraní
 
@@ -192,7 +194,7 @@ Softwarové rozhraní, které budeme používat je pouze rozhraní již existuj�
 
 ###5.1 Výkonnostní požadavky
 
-Jediným nutným a zároveň postačujícím požadavkem je, aby celá aplikace fungovala na notebooku umístěném v laboratoři zadavatele. Operačním systémem notebooku je Windows a je na něm nainstalovaná java JDK 1.6.
+Požadavkem zadavatele je, aby aplikace fungovala na notebooku s následující konfiguraci: Intel Core i7 2.70 GHz, RAM 4 GB, 64-bitový systém. Operačním systémem notebooku je windows a je na něm nainstalovaná java JRE 1.6.
 
 ###5.2 Bezpečnostní požadavky
 
@@ -204,10 +206,10 @@ Zadavatel trvá na dodržování základní programovací syntaktické konvence 
 
 ## Dodatek: Slovníček
 
+**artefakt** – naměřený EEG signál nepocházející z mozkové aktivity (způsobený např. mrkáním)
+
+**EEG signál** - elektrická aktivita centrálního nervového systému
+
+**epocha** - část EEG signálu v pevně daném okolí stimulu
+
 **konvence** - dohoda, úmluva
-
-**epocha** - část signálu obsahující naměřený stimul
-
-**EEG signál** - elektrická aktivita centrálního nervového systému
-
-**artefakt** - uměle vzniklá nebo pozměněná struktura buněk
