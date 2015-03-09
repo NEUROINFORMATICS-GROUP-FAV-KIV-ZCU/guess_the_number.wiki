@@ -116,7 +116,7 @@ Jan Vampol: 0,5 hodiny
 ### Začlenění naší práce do celkového projektu: 0 hodin
 
 
-### Testování: 40
+### Testování: 0 hodin
 
 
 ### Psaní dokumentace o námi vytvořených metodách: 0 hodin
