@@ -14,7 +14,7 @@ Vedoucí - Vladimír Láznička, E-mail - laznic@students.zcu.cz
 
 Člen - Karel Šilhavý, E-mail - silhavyk@students.zcu.cz
 ___
-**Verze:** 1.0 (WIP)
+**Verze:** 1.0
 
 ###Historie dokumentu
 
