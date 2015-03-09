@@ -86,7 +86,7 @@ ___
 
 - [5.3 Kvalitativní parametry](#53-kvalitativn%C3%AD-parametry)
 
-[Dodatek A: Slovníček](#dodatek-a-slovn%C3%AD%C4%8Dek)
+[Dodatek: Slovníček](#dodatek-slovn%C3%AD%C4%8Dek)
 ___
 
 ##1. Úvod
