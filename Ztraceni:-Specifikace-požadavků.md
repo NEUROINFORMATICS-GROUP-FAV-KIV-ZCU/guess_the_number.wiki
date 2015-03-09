@@ -1,23 +1,25 @@
 #SPECIFIKACE POŽADAVKŮ
 ___
-**Projekt:** Předzpracování a klasifikace signálu pro aplikaci Hádání čísel
+### **Projekt:** _Předzpracování a klasifikace signálu pro aplikaci Hádání čísel_
+___
 
-**Tým:** Ztraceni
+###Tým:  _Ztraceni_
+___
 
-**Členové:**
+###Členové:
 
-Šéf - Jitka Fürbacherová, E-mail - jitka@students.zcu.cz
+Šéf - **Jitka Fürbacherová**, E-mail - jitka@students.zcu.cz
 
-Člen - Anežka Jáchymová, E-mail - anezka@students.zcu.cz
+Člen - **Anežka Jáchymová**, E-mail - anezka@students.zcu.cz
 
-Člen - Jan Vampol, E-mail -  vampolj@students.zcu.cz
+Člen - **Jan Vampol**, E-mail -  vampolj@students.zcu.cz
 
-Člen - Michal Veverka, E-mail - mveverka@students.zcu.cz
+Člen - **Michal Veverka**, E-mail - mveverka@students.zcu.cz
 ___
 **Verze:** 1.0
 ___
 
-**Obsah**
+###Obsah
 
 [**1. Úvod**](#1-%C3%9Avod)
 
@@ -87,49 +89,110 @@ Celý projekt je vyvíjen zaměstnanci a studenty katedry informatiky Západoče
 
 ###1.2 Typografická konvence
 
+Vyžaduje se pouze dodržování základní programovací struktury, jako je například odsazování a psaní javadoc komentářů, které si zadavatel vyžádal v anglickém jazyce.
+
 ###1.3 Cílové publikum, návod ke čtení
+
+Cílové publikum pro tento projekt není nikterak široké. Práci bude číst samozřejmě náš zadavatel Ing. Tomáš Prokop spolu se svými kolegy z akademického výzkumného centra Západočeské univerzity. Jmenovitě je pak dalším čtenářem náš cvičící Ing. Jan Štěbeták. Pochopitelně také celý náš tým bude specifikaci během celého vývoje projektu pročítat.
+
+Tento dokument je členěn pomocí nadpisů na jednotlivé kapitoly, které jsou dále strukturovány do podkapitol prostřednictvím podnadpisů. Veškeré odkazy jsou zvýrazněny modře a důležité informace psány tučným písmem.
+
+Specifikaci je psána tak, aby ji mohl pochopit i nepoučený a v této oblasti nezkušený čtenář. Jednotlivé odstavce na sebe navazují jen velmi volně, proto je možné si snadno vybírat podle obsahu pouze cílové téma, které čtenáře zajímá.
 
 ###1.4 Rozsah projektu
 
+Celý projekt je popsán již v kapitole 1.1 nyní bychom rádi zmínili oblast, kterou budeme vyvíjet my. Cílem naší části projektu je implementace základních algoritmů detekce EEG signálu a odstranění artefaktů z EEG signálu. Dále je třeba klasifikovat mozkové odpovědi tak, aby bylo možné uhodnout myšlené číslo.  Všechny tyto algoritmy je ještě nutné  integrovat do aplikace Hádání čísel. Naším dalším úkolem je testování aplikace na reálných online a offline datech. Offline data nám poskytl zadavatel a online data si musíme sami naměřit. Je třeba provést měření minimálně 20 dobrovolníkům. Jedno měření trvá 15-20 minut. Posledním úkolem je sjednocení dat promítaných online a uložených dat, kdy při ukládání dochází k mírnému pozměnění naměřených dat.
+
 ###1.5 Odkazy
 
+Veškeré materiály, které nám byly k projektu poskytnuty se nachází na [githubu](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number).
 
 ##2. Obecný popis
 
 ###2.1 Kontext systému
 
+Celý projekt slouží pro měření EEG signálu, který je segmentován na jednotlivé epochy za účelem uhodnutí myšleného čísla. Pro každou epochu se vyhodnocuje zda obsahuje P300.
+
+Měření probíhá tak, že je subjekt měření připraven a je mu na hlavu nasazena snímací čepice. Ta je pak připojena do zesilovače, který je propojen s velkým a malým notebookem. Na malém notebooku běží program, který na obrazovku promítá náhodné čísla 1 – 9. Synchronizovaně s malým notebookem se na velkém ukazují a ukládají data ze zesilovače.
+
 ###2.2 Funkce produktu
+
+Program bude schopen detekovat a odstraňovat artefakty z EEG signálu, tím se zvýší pravděpodobnost uhodnutí myšleného čísla při klasifikaci mozkových odpovědí dobrovolníka. Všechny tyto metody budou integrovány do již hotové, zadavatelem poskytnuté aplikace Hádání čísel. Aplikaci bude  otestována na offline i online datech, které si sami naměřímea sjednotíme. Naším úkolem je právě detekce p3 komponenty v měření EEG signálu.
 
 ###2.3 Třídy uživatelů
 
+Celý projekt a tedy i tato specifikace je vyvíjen pro akademické účely a prezentace. Předpokládá se tedy poučený uživatel/čtenář.
+	
+Uživatelem projektu bude pracovník katedry informatiky Západočeské univerzity v Plzni. 
+
+
 ###2.4 Provozní prostředí
+
+Celý projekt musí fungovat na notebooku, který je umístěn v laboratoři na NTIS ve třetím patře. Tento požadavek je nutnou a zároveň postačující podmínkou zadavatele. Program tedy musí fungovat na Windows s nainstalovanou javou JDK 1.6
+
 
 ###2.5 Omezení návrhu a implementace
 
+Zadavatel výslovně vyžaduje javu JDK 1.6. Dalším požadavkem je psaní javadoc komentářů v anglickém jazyce a dodržování základních programovacích syntaktických konexí jako je například odsazování a volení vhodného pojmenování pro proměnné.
+
+Pro vývoj celého projektu je vyžadován verzovací systém Git.
+
 ###2.6 Uživatelská dokumentace
 
+Zadavatel vyžaduje pouze komentáře v kódu, které musí být v anglickém jazyce. Žádná další dokumentace není vyžadována.
+
 ###2.7 Předpoklady a závislosti
+
+Jelikož pracujeme na stejném projektu s týmem Computer Breakers vzniká mezi námi teoretická závislost. Jelikož ale každý pracujeme na jiné části projektu, neměli bychom se vzájemně nijak ovlivňovat. Jedinným předpokladem úspěšného dokončení naší práce ze strany zadavatele je ponechání přístupu do laboratoře pro měření EEG signálu a komunikace s námi.
 
 ##3. Funkce systému
 
 ###3.1 Funkční požadavky
 
+- sjednocené načítaných offline a online dat
+- detekce artefaktů (amplitudová, gradientní metoda a korelace) 
+- generování filtrů na základě zadané frekvence - horní propust, dolní propust a 			   pásmovou
+- měření 20 lidí
+
+
 ###3.2 Priority
+
+Zadavatel považuje všechny části projektu za stejně důležité a splnitelné v rámci naší semestrální práce. Náš tým s tímto postojem souhlasí.
 
 ##4.  Požadavky na vnější rozhraní
 
 ###4.1 Uživatelská rozhraní
 
+Je nutné doplnit již existující GUI o námi vytvořené metody. Zadavatel požaduje, abychom přidali do uživatelského rozhraní funkční prvky (záložky v menu a tlačítka) umožňující používání námi vytvořených metod.
+
 ###4.2 Hardwarová rozhraní
 
+K načítání online se využívá síťová architektura klient – server a protokol TCP.
+
 ###4.3 Softwarová rozhraní
+
+Softwarové rozhraní, které budeme používat je pouze rozhraní již existujícího programu.
 
 ##5.  Další parametrické (mimofunkční) požadavky
 
 ###5.1 Výkonnostní požadavky
 
+Jediným nutným a zároveň postačujícím požadavkem je, aby celá aplikace fungovala na notebooku umístěném v laboratoři zadavatele. Operačním systémem notebooku je Windows a je na něm nainstalovaná java JDK 1.6.
+
 ###5.2 Bezpečnostní požadavky
+
+Jelikož se jedná o projekt pro akademické účely, který nepracuje z žádnými citlivými daty, nejsou vyžadovány žádné bezpečnostní požadavky.
 
 ###5.3 Kvalitativní parametry
 
+Zadavatel trvá na dodržování základní programovací syntaktické konvence - odsazování, vhodně volené názvy proměnných, vhodně pojmenované metody, základní členění kódu. Dalším požadavkem je psaní komentářů kódu a javadoc v anglickém jazyce. Stejně tak i zmíněné názvy proměnných a metod budou v anglickém jazyce.
+
 ## Dodatek: Slovníček
+
+**konvence** - dohoda, úmluva
+
+**epocha** - část signálu obsahující naměřený stimul
+
+**EEG signál** - elektrická aktivita centrálního nervového systému
+
+**artefakt** - uměle vzniklá nebo pozměněná struktura buněk
