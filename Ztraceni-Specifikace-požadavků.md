@@ -131,6 +131,8 @@ Celý projekt slouží pro zpracování EEG signálu z experimentu Hádání č�
 
 Měření probíhá tak, že je subjekt měření připraven a je mu na hlavu nasazena snímací čepice. Ta je pak připojena do zesilovače, který je propojen s velkým a malým notebookem. Na malém notebooku běží program, který na obrazovku promítá náhodné čísla 1 – 9. Synchronizovaně s malým notebookem se na velkém ukazují a ukládají data ze zesilovače.
 
+[[images/zapojeni.jpg]]
+
 ###2.2 Funkce produktu
 
 Program bude schopen detekovat artefakty z EEG signálu, tím by se měla zvýšit pravděpodobnost uhodnutí myšleného čísla při klasifikaci mozkových odpovědí dobrovolníka. Všechny tyto metody budou integrovány do již hotové, zadavatelem poskytnuté aplikace Hádání čísel. Aplikaci bude  otestována na offline i online datech, které si sami naměříme a sjednotíme. 
