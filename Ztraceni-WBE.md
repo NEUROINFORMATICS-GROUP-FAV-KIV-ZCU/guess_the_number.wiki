@@ -1,1 +1,1 @@
-wbe
+[[images/WBE.jpg]]
