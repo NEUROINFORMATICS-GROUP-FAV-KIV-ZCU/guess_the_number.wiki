@@ -131,7 +131,7 @@ Celý projekt slouží pro zpracování EEG signálu z experimentu Hádání č�
 
 Měření probíhá tak, že je subjekt měření připraven a je mu na hlavu nasazena snímací čepice. Ta je pak připojena do zesilovače, který je propojen s velkým a malým notebookem. Na malém notebooku běží program, který na obrazovku promítá náhodné čísla 1 – 9. Synchronizovaně s malým notebookem se na velkém ukazují a ukládají data ze zesilovače.
 
-![Diagram systému](C:\Users\Anežka\Desktop\zswi2.jpg)
+![Diagram systému](http://postimg.org/image/tbz4aqa8n/)
 
 ###2.2 Funkce produktu
 
