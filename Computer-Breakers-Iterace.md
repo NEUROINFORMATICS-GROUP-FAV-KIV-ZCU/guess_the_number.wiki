@@ -17,8 +17,8 @@ Hlavními cíly této iterace je sestavení týmu, výběr projektu, komunikace 
 <tr><td>4</td><td>Naučit se pracovat se systémem pro správu projektu</td><td>všichni</td><td>HOTOVO</td></tr>
 <tr><td>4</td><td>Sepsat prvotní verzi specifikace projektu</td><td>Vladimír Láznička</td><td>HOTOVO</td></tr>
 <tr><td>4</td><td>Prozkoumat možnosti využití wiki stránek na GitHubu</td><td>Jaroslav Klaus</td><td>HOTOVO</td></tr>
-<tr><td>4</td><td>Sepsat rozpis prací a vytvořit Ganntův diagram</td><td>Vladimír Láznička, Michal Medek</td><td>PROBÍHÁ</td></tr>
-<tr><td>5</td><td>Připravit a naformátovat dokument specifikace pro tisk</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td></tr>
+<tr><td>4</td><td>Sepsat rozpis prací a vytvořit Ganntův diagram</td><td>Vladimír Láznička, Michal Medek</td><td>HOTOVO</td></tr>
+<tr><td>5</td><td>Připravit a naformátovat dokument specifikace pro tisk</td><td>Karel Šilhavý</td><td>HOTOVO</td></tr>
 </table>
 ___
 
