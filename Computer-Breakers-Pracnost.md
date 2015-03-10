@@ -14,7 +14,7 @@ ___
 
 <table>
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td>0.5</td></tr>
 </table>
 
 ___
