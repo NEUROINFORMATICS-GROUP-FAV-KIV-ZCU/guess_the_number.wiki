@@ -1,8 +1,11 @@
 # Plány pro jednotlivé iterace
-_Pozn.: tabulky úkolů mají uvedenou prioritu od 1 až do N. Ta naznačuje, kdy je třeba dané úkoly provést ve vztahu k ostatním úkolům. Pokud mají úkoly prioritu stejnou, znamená to, že je lze provádět souběžně nebo v libovolném pořadí._
+
+_Pozn. k tabulkám: tabulky úkolů mají uvedenou prioritu od 1 až do N. Ta naznačuje, kdy je třeba dané úkoly provést ve vztahu k ostatním úkolům. Pokud mají úkoly prioritu stejnou, znamená to, že je lze provádět souběžně nebo v libovolném pořadí._
+
+_Pozn. k časovému odhadu: na základě hrubého odhadu je stanovena přibližná pracnost 10h za týden na jednoho člena týmu. Každá iterace trvá běžně 2 týdny, každý by tedy měl strávit na jejím řešením cca 20h. Pokud je na jeden úkol přiřazeno více členů týmu, jedná se o čas, který by na něm měl strávit každý zvlášť._
 ___
 
-## Iterace č. 1
+## Iterace č. 1 (konec 10. března)
 
 Hlavními cíly této iterace je sestavení týmu, výběr projektu, komunikace se zadavatelem a postupné sepsaní specifikace. Dále je zapotřebí zavést používání všech potřebných nástrojů pro práci na projektu, zejména pak verzovací systém repozitáře.
 
@@ -22,39 +25,58 @@ Hlavními cíly této iterace je sestavení týmu, výběr projektu, komunikace 
 </table>
 ___
 
-## Iterace č. 2
+## Iterace č. 2 (konec 24. března)
 
-Hlavními cíly této iterace je vyhledání dostupných informací a principů, na kterých pracují algoritmy pro předzpracování signálu a extrakci příznaků a posleéze i algoritmy pro klasifikaci signálu, a jejich nastudování. Tyto algoritmy se poté budou (po analýze) implementovat do stávající programové struktury projektu.
+Hlavními cíly této iterace je vyhledání dostupných informací a principů, na kterých pracují algoritmy pro předzpracování signálu a extrakci příznaků a posléze i algoritmy pro klasifikaci signálu, a jejich nastudování. Následně proběhne návrh programové části a sepsání dokumentu objektové analýzy. V průběhu druhé iterace je již možné doplňovat obecnější části kódu.
+
 <table>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+<tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>2</td></tr>
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Waveletová transformace + Matching Pursuit</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Jaroslav Klaus + Karel Šilhavý</td><td>NEZAHÁJENO</td><td>4</td></tr>
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Vladimír Láznička + Michal Medek</td><td>NEZAHÁJENO</td><td>4</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>10</td></tr>
-<tr><td>4</td><td>Analýza programu (využití informací z předchozích částí; dohodnout se na způsobu implementace; společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
-<tr><td>5</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>8</td></tr>
-<tr><td>5</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>8</td></tr>
-<tr><td>5</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>8</td></tr>
-<tr><td>5</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy, vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>8</td></tr>
-<tr><td>6</td><td>Doladění implementace algoritmů (zajištění snadného přístupu k metodám klasifikace pro funkčnost řešenou v další iteraci)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+<tr><td>4</td><td>Návrh programu a sepsaní dokumentu objektové analýzy (využití informací z předchozích částí; dohodnout se na způsobu implementace; případné společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
 </table>
 ___
 
-## Iterace č. 3
+## Iterace č. 3 (konec 14. dubna)
 
-Hlavními cíly této iterace je implementace testování algoritmů z iterace předchozí a návrh a tvorba uživatelského rozhraní pro tyto testy.
+Hlavními cíly této iterace je implementace klasifikačních algoritmů dle návrhu z předchozí iterace a následné úpravy pro testování. Testování algoritmů samotné je pak druhou částí této iterace, bude také zapotřebí provést přípravu, která určí, jakým způsobem bude testování probíhat a jaké mají být jeho výstupy. Případný zbývající čas bude určen na doladění dosud zpracovaných částí projektu (bude časem doplněno jako konkrétní úkol podle potřeby) a přípravu návrhu uživatelského rozhraní.
 
+<table>
+<thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
+<tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>8</td></tr>
+<tr><td>2</td><td>Doladění implementace algoritmů (např. zajištění snadného přístupu k metodám klasifikace pro jejich testování)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>3</td><td>Návrh způsobu testování klasifikačních algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>4</td><td>Testování klasifikačních algoritmů a získání potřebných výsledků (případná implementace struktur, které umožní snazší otestování a získání výsledků)</td><td>všichni</td><td>NEZAHÁJENO</td><td>6</td>
+<tr><td>5</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+</table>
 ___
 
-## Iterace č. 4
+## Iterace č. 4 (konec 28. dubna)
 
-Hlavními cíly této iterace je ověření správné funkčnosti a stability implementovaných řešení a postupné psaní dokumentace projektu.
+Hlavními cíly této iterace je implementace uživatelského rozhraní, ověření správné funkčnosti a stability aplikace a vytvoření testovacího protokolu.
 
+<table>
+<thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
+<tr><td>1</td><td>Implementace uživatelského rozhraní (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
+<tr><td>1</td><td>Příprava testovacích scénářů (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
+<tr><td>2</td><td>Otestování aplikace (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
+<tr><td>3</td><td>Vytvoření testovacího protokolu (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
+</table>
 ___
 
-## Iterace č. 5
+## Iterace č. 5 (konec 12. května)
 
-Cílem této iterace je dokončení dokumentace projektu (programátorská, uživatelská atd.) a příprava na finální odevzdání.
+Cílem této iterace je sepsání veškeré zbývající dokumentace projektu (programátorská, uživatelská atd.) a příprava na finální odevzdání.
+
+<table>
+<thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
