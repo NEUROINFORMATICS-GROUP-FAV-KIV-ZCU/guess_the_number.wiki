@@ -6,7 +6,8 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 
 <table>
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Prozkoumání stávající aplikace</td><td>Společné sezení 11. 3.</td><td>1,5</td></tr>
+<tr><td>Úprava iterací</td><td>Přesuny, připsání datumu, sepsání úkolů 3. až 4. iterace</td><td>0,5</td></tr>
 </table>
 
 ___
