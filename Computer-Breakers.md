@@ -13,6 +13,8 @@ ___
 
 * [Pracnost na úkolech](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Pracnost)
 
+* [Informace hodící se pro vývoj a dokumentaci](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Informace)
+
 * [Užitečné odkazy](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Odkazy)
 
 ___
