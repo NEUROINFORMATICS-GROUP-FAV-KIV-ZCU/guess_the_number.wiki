@@ -33,7 +33,7 @@ Hlavními cíly této iterace je vyhledání dostupných informací a principů,
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
 <tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>2</td></tr>
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Waveletová transformace + Matching Pursuit</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Jaroslav Klaus + Karel Šilhavý</td><td>NEZAHÁJENO</td><td>4</td></tr>
-<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Vladimír Láznička + Michal Medek</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu)</td><td>Vladimír Láznička + Michal Medek</td><td>PROBÍHÁ</td><td>4</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>10</td></tr>
