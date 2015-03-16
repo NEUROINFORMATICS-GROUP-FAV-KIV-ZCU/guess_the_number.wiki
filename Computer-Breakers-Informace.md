@@ -28,3 +28,22 @@ Obsah souboru **.gitignore** by měl být pro náš projekt takový (pokud na n�
 
 Pozn.: soubor by měl být umístěn v kořenovém adresáři projektu.
 ___
+
+## Detaily ke struktuře programu a vztahu mezi jednotlivými třídami
+
+### Třída _MainFrame_:
+Tady budeme řešit **uživatelské rozhraní a obecně použití našich klasifikátorů**. Důležitá je pro nás proměnná _private final IERPClassifier classifier_, do které pak v **konstruktoru** třídy přiřadíme instanci konkrétního klasifikátoru (momentálně je tam instance _MLPClassifier_). Klasifikátoru se pak předá "trénovací soubor", cesta k němu je v proměnné _Const.TRAINING_FILE_NAME_. Dál se založí instance třídy pro **extrakci příznaku** a ta se příslušným **setem** přiřadí instanci klasifikační třídy.
+
+Až budeme vytvářet GUI, kde bude možnost si vybírat kombinaci klasifikátoru a metody pro extrakci příznaku, budeme tyto dvě proměnné přiřazovat dynamicky. Ohledně vytváření GUI - v metodě _private JMenuBar createMenu()_ si pak vytvoříme přidáme vlastní _JMenuItem_, co nám bude otevírat nějaké naše okno s nastavením.
+
+### Třídy klasifikátorů:
+Každý klasifikátor (celkem budou 4) bude reprezentován třídou dědící od _ERPClassifierAdapter_. Pokud bude implementace konkrétního klasifikačního algoritmu vyžadovat větší prostor než jednu metodu, **bude se pro něj vytvářet další extra třída**, jejíž metody se pak budou volat z té zmíněné.
+
+Důležitá je pro nás zejména metoda _public double classify(double[][] epoch)_, která přijme dvourozměrné pole reprezentující **1 epochu** získanou z naměřeného signálu. První index značí **kanál** a na druhém se pak nachází konkrétní **hodnota napětí**. V této metodě se  bude jednak volat metoda ze třídy na **extrahování příznaku** (předá se jí zmíněná epocha), která vrátí **vektor příznaku** (více o něm v rozpisu tříd pro extrakci příznaku) a ten se pak zpracuje příslušným algoritmem pro klasifikaci. Metoda pak bude vracet **1 double** představující skóre pro zpracovaný příznak.
+
+Dále bude zapotřebí metoda _public void train(List<double[][]> epochs, List<Double> targets, int numberOfIter, IFeatureExtraction fe)_, která bude spouštět trénovaní algoritmu. **List s epochami** je asi celkem zřejmý, _List<Double> targets_ pak obsahuje *předpokládané výsledky klasifikace pro každou epochu*, podle kterých trénování algoritmu proběhne, _int numberOfIter_ je pak počet iterací, pro který bude trénování probíhat (čím více iterací, tím lépe natrénovaný algoritmus), a nakonec parametr s *instancí třídy pro extrahování příznaku* je asi také jasný. Trénování jako takové závisí na konkrétním algoritmu, jeho implementace bude popsána časem.
+
+Ostatní metody ve třídě jsou celkem zřejmé a v podstatě je stačí použít z již implementovaných klasifikátorů.
+
+### Třídy pro extrakci příznaku:
+_doplnit_
