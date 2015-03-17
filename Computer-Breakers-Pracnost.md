@@ -17,7 +17,8 @@ ___
 
 <table>
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
-<tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td></td><td>0.5</td></tr>
+<tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td>1</td><td>0.5</td></tr>
+<tr><td>Prozkoumání WT a MP</td><td> - </td><td>2</td><td>1</td></tr>
 </table>
 
 ___
