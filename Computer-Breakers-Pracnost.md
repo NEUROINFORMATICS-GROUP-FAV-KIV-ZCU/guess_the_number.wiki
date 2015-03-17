@@ -5,26 +5,26 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 ## Vladimír Láznička
 
 <table>
-<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
-<tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>1,5</td></tr>
-<tr><td>Úprava iterací</td><td>Přesuny, připsání datumu, sepsání úkolů 3. až 4. iterace</td><td>0,5</td></tr>
-<tr><td>Schůzka se zadavatelem</td><td>Vysvětlení některých věcí ohledně aplikace (+ použití HHT metody pro extrakci příznaku)</td><td>1,0</td></tr>
-<tr><td>Sepsání informací o struktuře aplikace</td><td>Obecný popis tříd a metod pro vývoj</td><td>0,5</td></tr>
+<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
+<tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>1,5</td></tr>
+<tr><td>Úprava iterací</td><td>Přesuny, připsání datumu, sepsání úkolů 3. až 4. iterace</td><td>2</td><td>0,5</td></tr>
+<tr><td>Schůzka se zadavatelem</td><td>Vysvětlení některých věcí ohledně aplikace (+ použití HHT metody pro extrakci příznaku)</td><td>2</td><td>1,0</td></tr>
+<tr><td>Sepsání informací o struktuře aplikace</td><td>Obecný popis tříd a metod pro vývoj</td><td>2</td><td>0,5</td></tr>
 </table>
 
 ___
 ## Jaroslav Klaus
 
 <table>
-<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
-<tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td>0.5</td></tr>
+<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
+<tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td></td><td>0.5</td></tr>
 </table>
 
 ___
 ## Michal Medek
 
 <table>
-<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
+<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
 <tr><td></td><td></td><td></td></tr>
 </table>
 
@@ -32,6 +32,6 @@ ___
 ## Karel Šilhavý
 
 <table>
-<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Strávený čas [h]</td></thead>
-<tr><td></td><td></td><td></td></tr>
+<thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
+<tr><td></td><td></td><td></td><td></td></tr>
 </table>
