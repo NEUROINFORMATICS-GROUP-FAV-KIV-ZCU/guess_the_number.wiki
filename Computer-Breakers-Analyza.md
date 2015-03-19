@@ -19,35 +19,35 @@ ___
 
 [1. Úvod](#1-%C3%9Avod)
 
-+ [1.1 Účel systému](#11-p%C5%99edm%C4%9Bt-specifikace)
++ [1.1 Účel systému](#11-%C3%9A%C4%8Del-syst%C3%A9mu)
 
-+ [1.2 Slovníček definic, pojmů a zkratek](#12-typografick%C3%A9-konvence)
++ [1.2 Slovníček definic, pojmů a zkratek](#12-slovn%C3%AD%C4%8Dek-definic-pojm%C5%AF-a-zkratek)
 
-+ [1.3 Odkazy na další dokumenty](#13-c%C3%ADlov%C3%A9-publikum-n%C3%A1vod-ke-%C4%8Dten%C3%AD)
++ [1.3 Odkazy na další dokumenty](#13-odkazy-na-dal%C5%A1%C3%AD-dokumenty)
 
-[2. Kontext a architektura systému](#2-obecn%C3%BD-popis)
+[2. Kontext a architektura systému](#2-kontext-a-architektura-syst%C3%A9mu)
 
 + [2.1 Kontext systému](#21-kontext-syst%C3%A9mu)
 
-+ [2.2 Architektura systému, přehled podsystémů](#22-funkce-produktu)
++ [2.2 Architektura systému, přehled podsystémů](#22-architektura-syst%C3%A9mu-p%C5%99ehled-podsyst%C3%A9m%C5%AF)
 
-+ [2.3 Zvolená technologie, programovací jazyk ad., důvody](#23-t%C5%99%C3%ADdy-u%C5%BEivatel%C5%AF)
++ [2.3 Zvolená technologie, programovací jazyk ad., důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-ad-d%C5%AFvody)
 
-[3. Typy informací zpracovávané systémem](#3-funkce-syst%C3%A9mu)
+[3. Typy informací zpracovávané systémem](#3-typy-informac%C3%AD-zpracov%C3%A1van%C3%A9-syst%C3%A9mem)
 
-[4. Návrh systému](#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
+[4. Návrh systému](#4-n%C3%A1vrh-syst%C3%A9mu)
 
-+ [4.1 Přehled tříd](#41-u%C5%BEivatelsk%C3%A1-rozhran%C3%AD)
++ [4.1 Přehled tříd](#41-p%C5%99ehled-t%C5%99%C3%ADd)
 
-+ [4.2 Třída xxx](#42-hardwarov%C3%A1-rozhran%C3%AD)
++ [4.2 Třída xxx](#42-t%C5%99%C3%ADda-xxx)
 
- + [4.2.1 Konstruktory](#421)
+ + [4.2.1 Konstruktory](#421-konstruktory)
 
- + [4.2.2 Metody](#422)
+ + [4.2.2 Metody](#422-metody)
 
- + [4.2.3 Atributy](#423)
+ + [4.2.3 Atributy](#423-atributy)
 
-[5. Přiřazení tříd/modulů programátorům](#5-dal%C5%A1%C3%AD-parametrick%C3%A9-mimofunk%C4%8Dn%C3%AD-po%C5%BEadavky)
+[5. Přiřazení tříd/modulů programátorům](#5-p%C5%99i%C5%99azen%C3%AD-t%C5%99%C3%ADdmodul%C5%AF-program%C3%A1tor%C5%AFm)
 
 ___
 
