@@ -10,7 +10,8 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Úprava iterací</td><td>Přesuny, připsání datumu, sepsání úkolů 3. až 4. iterace</td><td>2</td><td>0,5</td></tr>
 <tr><td>Schůzka se zadavatelem</td><td>Vysvětlení některých věcí ohledně aplikace (+ použití HHT metody pro extrakci příznaku)</td><td>2</td><td>1,0</td></tr>
 <tr><td>Sepsání informací o struktuře aplikace</td><td>Obecný popis tříd a metod pro vývoj</td><td>2</td><td>0,5</td></tr>
-<tr><td>Hilber-Huangova transformace (in progress)</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>3,5</td></tr>
+<tr><td>Hilber-Huangova transformace</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>3,5 (in progress)</td></tr>
+<tr><td>Dokument objektového návrhu</td><td>Sepsání dokumentu</td><td>2</td><td>1,0 (in progress)</td></tr>
 </table>
 
 ___
