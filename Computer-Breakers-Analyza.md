@@ -67,11 +67,38 @@ Tento dokument slouží ke znázornění návrhu systému a analýze jeho část
 
 ### 2.1 Kontext systému
 
+Na následujícím digramu je znázorněn kontext systému a jeho využití uživatelem.
+
+![Use-Case diagram](https://cloud.githubusercontent.com/assets/7311292/6747298/7165ff42-ced7-11e4-979d-bac99fb9cb41.png)
+
 ### 2.2 Architektura systému, přehled podsystémů
+
+Aktuální systém se obecně skládá z následujících částí / podsystémů:
+
+* Uživatelské rozhraní programu
+* Komunikační rozhraní pro vstup dat (TCP protokol)
+* Zpracování vstupních dat
+* Třídy s algoritmy pro extrakci příznaku ze signálu a následnou klasifikaci
+* Rozhraní pro trénování zmíněných algoritmů a jejich testování
+* Třídy pro dodatečnou práci s daty (výpočty, konstantní atributy atd.)
+
+Z **uživatelského rozhraní** se vyvolávají jednotlivé požadavky na činnost systému, což typicky bývá výběr zdroje dat, který je pak obsloužen **komunikačním rozhraním**. Přijatá data jsou poté **zpracována** a signál rozdělen na jednotlivé _epochy_, které se předávají třídám pro **extrakci příznaku a klasifikaci** (algoritmy pro klasifikaci také vyžadují vytvoření **trénovacích dat**). Výsledky klasifikace jsou pak zase vráceny na uživatelské rozhraní. Část pro **trénování algoritmů** lze pak spouštět mimo hlavní část programu, přičemž využívá již vytvořených **vstupních souborů pro trénování**, které aplikuje na algoritmy obsažené v části s třídami klasifikace.
+
+Předmětem našeho projektu je pak část **uživatelského rozhraní** a práce se **třídami pro extrakci příznaku a klasifikaci**, tyto části tedy budou popsány v kapitole _Návrh systému_.
 
 ### 2.3 Zvolená technologie, programovací jazyk ad., důvody
 
+Systém je dle požadavků specifikace vyvíjen v programovacím jazyce Java s JDK 1.6. Další požadavky na technologie jsou od toho odvíjeny.
+
 ## 3. Typy informací zpracovávané systémem
+
+Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
+
+* konfigurační soubory tříd a kinhoven na extrakci příznaku a klasifikaci ve formátu _XML_
+* soubory s naměřenými daty (pro offline testování aplikace) označené koncovkami _.avg_, _.vhdr_ a _.vmrk_
+* soubor s daty pro trénování klasifikačních algoritmů - _set2_
+
+Mezi výstupní data pak patří **logy aplikace** a výstupy procesu **trénování klasifikačních algoritmů** (typycky mají koncovku _.txt_).
 
 ## 4. Návrh systému
 
