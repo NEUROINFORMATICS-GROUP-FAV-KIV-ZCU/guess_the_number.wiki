@@ -21,7 +21,8 @@ ___
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
 <tr><td>Prozkoumání GitHub Wiki</td><td> - </td><td>1</td><td>0.5</td></tr>
 <tr><td>Prozkoumání WT a MP</td><td> - </td><td>2</td><td>2</td></tr>
-<tr><td>Spuštění trénování v Unixu</td><td>Aplikace nebyla schopna najít set2.eeg</td><td>2</td><td>3</td></tr>
+<tr><td>Spuštění trénování v Unixu</td><td>Aplikace nebyla schopna najít set2.eeg</td><td>2</td>
+<tr><td>Tvorba Use Case Diagramu</td><td> - </td><td>2</td><td>1.5</td></tr>
 </table>
 
 ___
