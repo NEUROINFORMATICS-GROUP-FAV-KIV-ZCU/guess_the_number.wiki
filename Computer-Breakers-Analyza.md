@@ -39,14 +39,85 @@ ___
 
 + [4.1 Přehled tříd](#41-p%C5%99ehled-t%C5%99%C3%ADd)
 
-+ [4.2 Třída xxx](#42-t%C5%99%C3%ADda-xxx)
++ [4.2 Třída HilbertHuangTransformationFeatureExtraction](#42-t%C5%99%C3%ADda-hilberthuangtransformationfeatureextraction)
 
  + [4.2.1 Konstruktory](#421-konstruktory)
 
  + [4.2.2 Metody](#422-metody)
 
-[5. Přiřazení tříd/modulů programátorům](#5-p%C5%99i%C5%99azen%C3%AD-t%C5%99%C3%ADdmodul%C5%AF-program%C3%A1tor%C5%AFm)
++ [4.3 Třída WaveletTransformFeatureExtraction](#43-t%C5%99%C3%ADda-wavelettransformfeatureextraction)
 
+ + [4.3.1 Konstruktory](#431-konstruktory)
+
+ + [4.3.2 Metody](#432-metody)
+
++ [4.4 Třída MatchingPursuitFeatureExtraction](#44-t%C5%99%C3%ADda-matchingpursuitfeatureextraction)
+
+ + [4.4.1 Konstruktory](#441-konstruktory)
+
+ + [4.4.2 Metody](#442-metody)
+
++ [4.5 Třída KNNClassifier](#45-t%C5%99%C3%ADda-knnclassifier)
+
+ + [4.5.1 Konstruktory](#451-konstruktory)
+
+ + [4.5.2 Metody](#452-metody)
+
++ [4.6 Třída LDAClassifier](#46-t%C5%99%C3%ADda-ldaclassifier)
+
+ + [4.6.1 Konstruktory](#461-konstruktory)
+
+ + [4.6.2 Metody](#462-metody)
+
++ [4.7 Třída SVMClassifier](#47-t%C5%99%C3%ADda-svmclassifier)
+
+ + [4.7.1 Konstruktory](#471-konstruktory)
+
+ + [4.7.2 Metody](#472-metody)
+
++ [4.8 Třída CorrelationClassifier](#48-t%C5%99%C3%ADda-correlationclassifier)
+
+ + [4.8.1 Konstruktory](#481-konstruktory)
+
+ + [4.8.2 Metody](#482-metody)
+
++ [4.9 Třída KNearestNeighbours](#49-t%C5%99%C3%ADda-knearestneighbours)
+
+ + [4.9.1 Konstruktory](#491-konstruktory)
+
+ + [4.9.2 Metody](#492-metody)
+
++ [4.10 Třída LinearDiscriminantAnalysis](#410-t%C5%99%C3%ADda-lineardiscriminantanalysis)
+
+ + [4.10.1 Konstruktory](#4101-konstruktory)
+
+ + [4.10.2 Metody](#4102-metody)
+
++ [4.11 Třída SupportVectorMachines](#411-t%C5%99%C3%ADda-supportvectormachines)
+
+ + [4.11.1 Konstruktory](#4111-konstruktory)
+
+ + [4.11.2 Metody](#4112-metody)
+
++ [4.12 Třída Correlation](#412-t%C5%99%C3%ADda-correlation)
+
+ + [4.12.1 Konstruktory](#4121-konstruktory)
+
+ + [4.12.2 Metody](#4122-metody)
+
++ [4.13 Třída MainFrame](#413-t%C5%99%C3%ADda-mainframe)
+
+ + [4.13.1 Konstruktory](#4131-konstruktory)
+
+ + [4.13.2 Metody](#4132-metody)
+
++ [4.14 Třída ClassificationSelector](#414-t%C5%99%C3%ADda-classificationselector)
+
+ + [4.14.1 Konstruktory](#4141-konstruktory)
+
+ + [4.14.2 Metody](#4142-metody)
+
+[5. Přiřazení tříd/modulů programátorům](#5-p%C5%99i%C5%99azen%C3%AD-t%C5%99%C3%ADdmodul%C5%AF-program%C3%A1tor%C5%AFm)
 ___
 
 ## 1. Úvod
@@ -224,3 +295,20 @@ Metoda vracející *velikost vektoru extrahovaného příznaku*.
 #### 4.14.2 Metody
 
 ## 5. Přiřazení tříd/modulů programátorům
+
+<table>
+<thead><td>Třída</td><td>Programátor</td></thead>
+<tr><td>HilbertHuangTransformationFeatureExtraction</td><td>Michal Medek / Vladimír Láznička</td></tr>
+<tr><td>WaveletTransformFeatureExtraction</td><td>Jaroslav Klaus</td></tr>
+<tr><td>MatchingPursuitFeatureExtraction</td><td>Karel Šilhavý</td></tr>
+<tr><td>KNNClassifier</td><td>Vladimír Láznička</td></tr>
+<tr><td>LDAClassifier</td><td>Jaroslav Klaus</td></tr>
+<tr><td>SVMClassifier</td><td>Michal Medek</td></tr>
+<tr><td>CorrelationClassifier</td><td>Karel Šilhavý</td></tr>
+<tr><td>KNearestNeighbours</td><td>Vladimír Láznička</td></tr>
+<tr><td>LinearDiscriminantAnalysis</td><td>Jaroslav Klaus</td></tr>
+<tr><td>SupportVectorMachines</td><td>Michal Medek</td></tr>
+<tr><td>Correlation</td><td>Karel Šilhavý</td></tr>
+<tr><td>MainFrame</td><td>Vladimír Láznička</td></tr>
+<tr><td>ClassificationSelector</td><td>Michal Medek</td></tr>
+</table>
