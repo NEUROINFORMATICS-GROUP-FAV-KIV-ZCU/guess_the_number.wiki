@@ -14,8 +14,10 @@ ___
 
 <table>
 <thead><td>Úprava</td><td>Kdo</td><td>Datum</td></thead>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Verze 1</td><td>Jaroslav Klaus</td><td>22. 3. 2015</td></tr>
 </table>
+
+![classdiagram](https://cloud.githubusercontent.com/assets/7311292/6771507/0df4ac6e-d0e0-11e4-8dde-e80abffe24d9.png)
 
 ___
 
