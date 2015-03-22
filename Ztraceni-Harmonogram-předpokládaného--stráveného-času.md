@@ -92,8 +92,15 @@ Jitka Fürbacherová: 1,5 hodiny
 
 Ostatní členi týmu: 0,5 hodiny
 
-### Měření EEG signálu: 0 hodin
+### Měření EEG signálu: 13 hodin
 
+Jitka Fürbacherová: 2,5 hodiny
+
+Anežka Jáchymová: 3,5 hodiny
+
+Jan Vampol: 3,5 hodiny
+
+Michal Veverka: 3,5 hodiny
 
 ### Sepsání specifikace a vytvoření wiki: 11 hodin
 
@@ -106,7 +113,7 @@ Jan Vampol: 0,5 hodiny
 ### Komunikace se zadavatelem během celého projektu: 0 hodin
 
 
-### Tvorba plánu iterací: 0 hodiny
+### Tvorba plánu iterací: 2 hodiny
 
 ### Editace wiki stránek během projektu: 0 hodin
 
