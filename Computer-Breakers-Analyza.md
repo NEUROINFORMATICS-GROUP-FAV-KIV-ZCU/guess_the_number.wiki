@@ -185,6 +185,8 @@ Systém vyvíjený v rámci tohoto projektu má za úkol zprostředkovat postup 
 
 Schéma systému je znázorněno na následujícím diagramu:
 
+![Class diagram](https://cloud.githubusercontent.com/assets/7311292/6771507/0df4ac6e-d0e0-11e4-8dde-e80abffe24d9.png)
+
 ### 4.1 Přehled tříd
 
 **Balík _icp.application.classification_:**
