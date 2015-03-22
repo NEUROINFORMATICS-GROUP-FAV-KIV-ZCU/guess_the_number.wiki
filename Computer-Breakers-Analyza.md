@@ -45,8 +45,6 @@ ___
 
  + [4.2.2 Metody](#422-metody)
 
- + [4.2.3 Atributy](#423-atributy)
-
 [5. Přiřazení tříd/modulů programátorům](#5-p%C5%99i%C5%99azen%C3%AD-t%C5%99%C3%ADdmodul%C5%AF-program%C3%A1tor%C5%AFm)
 
 ___
@@ -61,7 +59,17 @@ Tento dokument slouží ke znázornění návrhu systému a analýze jeho část
 
 ### 1.2 Slovníček definic, pojmů a zkratek
 
+<table>
+<thead><td>Zkratka / Výraz</td><td>Popis</td></thead>
+<tr><td>EEG</td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
+<tr><td>Epocha</td><td>Pevně dané okolí stimulu v měřeném signálu.</td></tr>
+<tr><td>Komponenta P300</td><td>Typ ERP komponenty vznikající při rozhodovacím procesu mozku.</td></tr>
+<tr><td>ERP</td><td>"Event related potencial" - zaznamenaná odpověď mozku na nějakou vnímatelnou událost.</td></tr>
+</table>
+
 ### 1.3 Odkazy na další dokumenty
+
+ * https://docs.google.com/document/d/1gimpqBbgiPabslO3duygEv6Q5XNT2SdJE5AbaxqCkUI/edit?invite=CMu5uIMM – odkaz na dokument s popisem algoritmů pro extrakci příznaku signálu a jeho klasifikaci. Obsahuje odkazy na další dokumenty nebo internetové zdroje.
 
 ## 2. Kontext a architektura systému
 
@@ -102,14 +110,117 @@ Mezi výstupní data pak patří **logy aplikace** a výstupy procesu **trénov�
 
 ## 4. Návrh systému
 
+Systém vyvíjený v rámci tohoto projektu má za úkol zprostředkovat postup pro **extrakci příznaku** ze získaných epoch a následnou **klasifikaci vektoru příznaku**. Úprava stávající aplikace proběhne v balíku _icp.application.classification_, kam budou přidány třídy zajišťující výše zmíněnou funkčnost. Tyto třídy budou sloužit jako **samostatné moduly**, nemělo by být zapotřebí provádět úpravy na okolních již implementovaných třídách. Uživatelské rozhraní poté bude upraveno přidáním potřebné funkčnosti do třídy _MainFrame_ v balíku _icp.online.gui_ a vytvořením nové třídy řešící vytvořené nových ovládacích prvků.
+
+Schéma systému je znázorněno na následujícím diagramu:
+
 ### 4.1 Přehled tříd
 
-### 4.2 Třída xxx
+**Balík _icp.application.classification_:**
+* HilbertHuangTransformationFeatureExtraction
+* WaveletTransformFeatureExtraction
+* MatchingPursuitFeatureExtraction
+* KNNClassifier
+* LDAClassifier
+* SVMClassifier
+* CorrelationClassifier
+* KNearestNeighbours
+* LinearDiscriminantAnalysis
+* SupportVectorMachines
+* Correlation
+
+**Balík _icp.online.gui_:**
+* MainFrame
+* ClassificationSelector
+
+### 4.2 Třída HilbertHuangTransformationFeatureExtraction
+
+Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k přípravě vektoru příznaku pomocí algoritmu *Hilbert-Huangovi transformace* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
 
 #### 4.2.1 Konstruktory
 
+Žádný není specifikován (zděděný od třídy _Object_).
+
 #### 4.2.2 Metody
 
-#### 4.2.3 Atributy
+* public double[] extractFeatures(double[][] epoch)
+
+Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *vektor extrahovaného příznaku* a tuto hodnotu pak vrátí.
+
+* public int getFeatureDimension()
+
+Metoda vracející *velikost vektoru extrahovaného příznaku*.
+
+### 4.3 Třída WaveletTransformFeatureExtraction
+
+#### 4.3.1 Konstruktory
+
+#### 4.3.2 Metody
+
+### 4.4 Třída MatchingPursuitFeatureExtraction
+
+#### 4.4.1 Konstruktory
+
+#### 4.4.2 Metody
+
+### 4.5 Třída KNNClassifier
+
+#### 4.5.1 Konstruktory
+
+#### 4.5.2 Metody
+
+### 4.6 Třída LDAClassifier
+
+#### 4.6.1 Konstruktory
+
+#### 4.6.2 Metody
+
+### 4.7 Třída SVMClassifier
+
+#### 4.7.1 Konstruktory
+
+#### 4.7.2 Metody
+
+### 4.8 Třída CorrelationClassifier
+
+#### 4.8.1 Konstruktory
+
+#### 4.8.2 Metody
+
+### 4.9 Třída KNearestNeighbours
+
+#### 4.9.1 Konstruktory
+
+#### 4.9.2 Metody
+
+### 4.10 Třída LinearDiscriminantAnalysis
+
+#### 4.10.1 Konstruktory
+
+#### 4.10.2 Metody
+
+### 4.11 Třída SupportVectorMachines
+
+#### 4.11.1 Konstruktory
+
+#### 4.11.2 Metody
+
+### 4.12 Třída Correlation
+
+#### 4.12.1 Konstruktory
+
+#### 4.12.2 Metody
+
+### 4.13 Třída MainFrame
+
+#### 4.13.1 Konstruktory
+
+#### 4.13.2 Metody
+
+### 4.14 Třída ClassificationSelector
+
+#### 4.14.1 Konstruktory
+
+#### 4.14.2 Metody
 
 ## 5. Přiřazení tříd/modulů programátorům
