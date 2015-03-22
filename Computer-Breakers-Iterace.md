@@ -1,8 +1,8 @@
 # Plány pro jednotlivé iterace
 
-_Pozn. k tabulkám: tabulky úkolů mají uvedenou prioritu od 1 až do N. Ta naznačuje, kdy je třeba dané úkoly provést ve vztahu k ostatním úkolům. Pokud mají úkoly prioritu stejnou, znamená to, že je lze provádět souběžně nebo v libovolném pořadí._
+_Pozn. k tabulkám: tabulky úkolů mají uvedenou prioritu od 1 až do N. Ta naznačuje, kdy je třeba dané úkoly začít ve vztahu k ostatním úkolům. Pokud mají úkoly prioritu stejnou, znamená to, že je lze začít souběžně nebo v libovolném pořadí._
 
-_Pozn. k časovému odhadu: na základě hrubého odhadu je stanovena přibližná pracnost 10h za týden na jednoho člena týmu. Každá iterace trvá běžně 2 týdny, každý by tedy měl strávit na jejím řešením cca 20h. Pokud je na jeden úkol přiřazeno více členů týmu, jedná se o čas, který by na něm měl strávit každý zvlášť._
+_Pozn. k časovému odhadu: na základě hrubého odhadu je stanovena přibližná pracnost 10h za týden na jednoho člena týmu. Každá iterace trvá běžně 2 týdny, každý by tedy měl strávit na jejím řešení cca 20h. Pokud je na jeden úkol přiřazeno více členů týmu, jedná se o čas, který by na něm měl strávit každý zvlášť._
 ___
 
 ## Iterace č. 1 (konec 10. března)
