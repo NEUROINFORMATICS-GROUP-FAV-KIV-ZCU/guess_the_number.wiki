@@ -4,7 +4,7 @@
 
  - [Ganttův diagram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni Gantt%C5%AFv-diagram)
 
-- [WBE](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni WBE)
+- [WBS](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni WBS)
 
 - [Plán iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni Pl%C3%A1n-iterac%C3%AD)
 
