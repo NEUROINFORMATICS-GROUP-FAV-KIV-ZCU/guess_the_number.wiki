@@ -38,7 +38,7 @@ Hlavními cíly této iterace je vyhledání dostupných informací a principů,
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>NEZAHÁJENO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>10</td></tr>
-<tr><td>4</td><td>Návrh programu a sepsaní dokumentu objektové analýzy (využití informací z předchozích částí; dohodnout se na způsobu implementace; případné společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>4</td><td>Návrh programu a sepsaní dokumentu objektové analýzy (využití informací z předchozích částí; dohodnout se na způsobu implementace; případné společné sezení)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
 </table>
 ___
 
