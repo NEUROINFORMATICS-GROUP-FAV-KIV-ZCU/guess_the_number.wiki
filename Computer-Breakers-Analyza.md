@@ -341,9 +341,17 @@ Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.9 Třída KNearestNeighbours
 
+Tato třída bude obsahovat implementaci algoritmu _K Nearest Neighbours_ a bude poskytovat své metody příslušnému klasifikátoru.
+
 #### 4.9.1 Konstruktory
 
+* public KNearestNeighbours(int k)
+
+Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude probíhat klasifikace, a vykoná potřebné operace pro použití implementovaných metod.
+
 #### 4.9.2 Metody
+
+Bude dále specifikováno.
 
 ### 4.10 Třída LinearDiscriminantAnalysis
 
