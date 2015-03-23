@@ -357,7 +357,7 @@ Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude
 
 #### 4.9.2 Metody
 
-Bude dále specifikováno.
+Bude postupně specifikováno.
 
 ### 4.10 Třída LinearDiscriminantAnalysis
 
@@ -379,11 +379,31 @@ Bude dále specifikováno.
 
 ### 4.13 Třída MainFrame
 
+Třída _MainFrame_ je již stávající aplikací implementována, naším cílem bude **přidat odkaz a vytvořit instanci pro naší vlastní část GUI** (třída _GUIForParameters_)
+
 #### 4.13.1 Konstruktory
+
+* public MainFrame()
+
+Již implementovaný kontruktor, nemělo by být zapotřebí do něj zasahovat.
 
 #### 4.13.2 Metody
 
-### 4.14 Třída ClassificationSelector
+* public void setClassifier(IERPClassifier classifier)
+
+Metoda pro **nastavení konkrétního klasifikátoru**, bude volána v rámci nějaké akce na novém GUI. Zároveň bude zapotřebí zrušit parametr _final_ u atributu pro uchování klasifikátoru. 
+
+Pozn.: v konstruktoru je aktuálně přiřazen jeden z již implementovaných klasifikátorů... ten bude nastaven defaultně pro případ, že uživatel pomocí GUI, žádný nezvolí.
+
+* public void setFeatureExtraction(IFeatureExtraction fe)
+
+Metoda pro **nastavení konkrétní instance třídy pro extrakci příznaku danému klasifikátoru**. Bude z ní zavolána metoda _public void setFeatureExtraction(IFeatureExtraction fe)_ z daného klasifikátoru.
+
+Pozn.: podobně jako u klasifikátoru je i u extrakce příznaku jedna z jichž implementovaných tříd přiřazena defaultně v konstruktoru.
+
+### 4.14 Třída GUIForParameters
+
+Bude doplněno po zpracování návrhu GUI.
 
 #### 4.14.1 Konstruktory
 
