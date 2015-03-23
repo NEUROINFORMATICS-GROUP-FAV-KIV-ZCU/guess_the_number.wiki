@@ -26,7 +26,7 @@ ___
 <tr><td>Spuštění trénování v Unixu</td><td>Aplikace nebyla schopna najít set2.eeg</td><td>2</td><td>3</td></tr>
 <tr><td>Tvorba Use Case Diagramu</td><td> - </td><td>2</td><td>1.5</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1.0</td></tr>
-<tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1.0</td></tr>
+<tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1.0 (in progress)</td></tr>
 </table>
 
 ___
