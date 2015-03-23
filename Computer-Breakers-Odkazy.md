@@ -23,3 +23,7 @@
  + [Wikipedia](http://en.wikipedia.org/wiki/Support_vector_machine)
 
 1. Korelace
+
+## Užitečná videa
+
+* [Výukové video o klasifikaci ERP vln](http://videolectures.net/bbci2014_blankertz_signal_processing/)
