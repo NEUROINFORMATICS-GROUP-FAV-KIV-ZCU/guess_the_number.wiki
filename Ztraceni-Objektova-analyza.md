@@ -1,7 +1,5 @@
 # OBJEKTOVÝ NÁVRH APLIKACE
 
-## pro 
-
 ## Předzpracování a klasifikace signálu pro aplikaci Hádání čísel
 
 ###Tým:  _Ztraceni_
