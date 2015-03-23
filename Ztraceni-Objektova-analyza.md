@@ -38,9 +38,9 @@ ___
 
 + [2.2.2 icp.algorithm.math](#222-icpalgorithmmath)
 
-+ [2.2.3 icp.application.classfication](#223-icpapplicationclassfication)
++ [2.2.3 icp.application.classfication](#223-icpapplicationclassification)
 
-+ [2.2.4 icp.application.classfication.test](#224-icpapplicationclassficationtest)
++ [2.2.4 icp.application.classfication.test](#224-icpapplicationclassificationtest)
 
 + [2.2.5 icp.online.app](#225-icponlineapp)
 
@@ -48,11 +48,11 @@ ___
 
 + [2.2.7 icp.online.gui](#227-icponlinegui)
 
-+ [2.2.8 icp.online.tcip](#228-icponlinetcip)
++ [2.2.8 icp.online.tcpip](#228-icponlinetcip)
 
-+ [2.2.9 icp.online.tcip.objects](#229-icponlinetcipobjects)
++ [2.2.9 icp.online.tcpip.objects](#229-icponlinetcipobjects)
 
-+ [2.3 Zvolená technologie, programovací jazyk ad., důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-ad-d%C5%AFvody)
++ [2.3 Zvolená technologie, programovací jazyk, důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-d%C5%AFvody)
 
 [3. Typy informací zpracovávané systémem](#3-typy-informac%C3%AD-zpracov%C3%A1van%C3%A9-syst%C3%A9mem)
 
