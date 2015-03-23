@@ -49,6 +49,8 @@ marker - označuje dobu, ve které byl vyslán stimul
 ###2.1.	Kontext systému
 Program Hádání čísel je vyvíjen především pro akademické účely. Jeho úkolem je zpracování EEG dat a uhodnutí myšleného čísla. Na následujícím obrázku jsou vidět možné případy užití programu (obr. 1):
 
+[[images/Use_case_diagram.jpg]]
+
 ###2.2.	Architektura systému, přehled podsystémů
 Jelikož celý náš projekt bude součástí programu Hádání čísel, popisuje tato část objektového návrhu právě program, dodaný zadavatelem projektu. Celý program obsahuje následující balíky a podbalíky:
 
@@ -80,6 +82,8 @@ Obsahuje třídy pro příjem a práci s online daty. Pro jejich příjem je pou
 Obsahuje entitní třídy pro reprezentaci online dat. Více v sekci 3.2 Online data.
 	
 Zjednodušený UML diagram tříd je vidět na následujícím obrázku (obr. 2):
+
+[[images/UML.jpg]]
  
 Obrázek 2. UML diagram tříd programu Hádání čísel (v diagramu chybí z důvodu nepřehlednosti některé třídy)
 
