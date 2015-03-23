@@ -87,11 +87,11 @@ ___
 
 
 
-##1. Úvod
+## 1. Úvod
 
 Tento dokument popisuje návrh softwarového systému, který je cílem našeho projektu. Jedná se o doplnění funkčnosti do programu Hádání čísel, který nám poskytl zadavatel projektu. V dokumentu je popsán základní účel programu a našeho zadání, možné případy užití programu, návrh implementace a připojení našeho řešení do celého systému.
 
-###1.1.	Účel systému
+### 1.1 Účel systému
 
 Program Hádání čísel je jednoduchá aplikace pro demonstraci rozhraní mozek-počítač (BCI). Testovaná osoba sedí ve zvukotěsné komoře, kde je jí snímán elektroencefalografický (EEG) signál. Osoba si myslí číslo v rozmezí 1 – 9 a na monitoru se tato čísla zobrazují v náhodném pořadí. Úkolem aplikace je uhodnout myšlené číslo z naměřeného EEG signálu.
 
@@ -99,7 +99,7 @@ Naším úkolem je implementace algoritmů pro zlepšení detekce a odstranění
 
 Celý projekt je vyvíjen zaměstnanci a studenty katedry informatiky Západočeské univerzity pro akademické účely. Žádná část projektu tedy nemá komerční charakter.
 
-###1.2.	 Slovníček definic, pojmů a zkratek
+### 1.2 Slovníček definic, pojmů a zkratek
 
 **artefakt** - naměřený EEG signál nepocházející z mozkové aktivity (způsobený fyzickou aktivitou např. mrkáním, nebo technickou příčinou)
 
@@ -109,20 +109,20 @@ Celý projekt je vyvíjen zaměstnanci a studenty katedry informatiky Západoče
 
 **marker** - označuje dobu, ve které byl vyslán stimul
 
-###1.3.	Odkazy na další dokumenty
+### 1.3 Odkazy na další dokumenty
 
 [[1] VisionRecorder manual](http://campus.uni-muenster.de/fileadmin/einrichtung/biomag/EEG-Labor/VisionRecorderManual.doc)
 
-##2. Kontext a architektura systému
+## 2. Kontext a architektura systému
 
-###2.1.	Kontext systému
+### 2.1 Kontext systému
 
 Program Hádání čísel je vyvíjen především pro akademické účely. Jeho úkolem je zpracování EEG dat a uhodnutí myšleného čísla. Na následujícím obrázku jsou vidět možné případy užití programu (obr. 1):
 
 [[images/Use_case_diagram.jpg]] **Obrázek 1. Use case diagram programu Hádání čísel**
 
 
-###2.2.	Architektura systému, přehled podsystémů
+### 2.2 Architektura systému, přehled podsystémů
 
 Jelikož celý náš projekt bude součástí programu Hádání čísel, popisuje tato část objektového návrhu právě program, dodaný zadavatelem projektu. Celý program obsahuje následující balíky a podbalíky:
 
