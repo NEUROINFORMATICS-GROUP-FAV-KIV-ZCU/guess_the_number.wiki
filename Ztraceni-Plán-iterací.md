@@ -22,16 +22,36 @@
 
 ## 2. iterace
 
-- návrh řešení sjednoceni offline a online dat
+- návrh řešení sjednoceni offline a online dat (Jan Vampol -splněno)
 
-- analýza navrženého řešení
+- analýza navrženého řešení (Michal Veverka - splněno - zbývá ještě prodiskutovat návrh se zadavatelem - v následující iteraci)
 
-- změření EEG signálu 6 dobrovolníků
+- změření EEG signálu 6 dobrovolníků (Anežka Jáchymová, Jitka Fürbacherová - splněno)
 
-- prostudování zadaných metod detekce artefaktů
+- prostudování zadaných metod detekce artefaktů (všichni - splněno)
 
-- komunikace se zadavatelem¨
+- komunikace se zadavatelem (Jitka Fürbacherová - splněno)
 
-- upgrade wiki stránek
+- upgrade wiki stránek (Jitka Fürbacherová - splněno)
 
-- tvorba plánu třetí iterace 
+- tvorba plánu třetí iterace (všichni - splněno)
+
+## 3. iterace
+
+implementace amplitudové metody (Jan Vampol)
+
+testování amplitudové metody (Anežka Jáchymová)
+
+implementace metody korelace (Michal Veverka)
+
+testování metody korelace (Jitka Fürbacherová)
+
+implementace gradientní metody (Michal Veverka)
+
+testování gradientní metody (Anežka Jáchymová)
+
+měření EEG signálu dalším 6 dobrovolníkům (všichni)
+
+prodiskutování návrhu sjednocení online a offline dat se zadavatelem (Jan Vampol)
+
+upgrade wiki stránek (Jitka Fürbacherová)
