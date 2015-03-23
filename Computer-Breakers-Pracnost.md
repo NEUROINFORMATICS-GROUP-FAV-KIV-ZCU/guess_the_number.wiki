@@ -37,7 +37,7 @@ ___
 <tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>1,5</td></tr>
 <tr><td>Hilber-Huangova transformace</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>1,5 (in progress)</td></tr>
 <tr><td>SVM algoritmus</td><td>Princip, možnosti implementace</td><td>2</td><td>3,0</td></tr>
-<tr><td>SVM algoritmus implementace</td><td>Konkrétní implementace</td><td>2</td><td>1,5</td></tr>
+<tr><td>SVM algoritmus implementace</td><td>Konkrétní implementace</td><td>2</td><td>1,5 (in progress)</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1,0</td></tr>
 </table>
 
