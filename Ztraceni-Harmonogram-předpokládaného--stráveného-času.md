@@ -22,6 +22,7 @@ Byly jsme informování, že jedno měření trvá 15 minut. Jelikož jsme v té
 ### Sepsání specifikace a vytvoření wiki: 10 hodin
 Do této části spadá sepsání prvotní specifikace až po získání podpisu zadavatele. Druhým bodem této části je vložení specifikace na wiki a seznámení se s tvorbou wiki stránek, která je pro nás nová.
 
+
 ### Komunikace se zadavatelem během celého projektu: 12 hodin
 Do této části se nepočítá prvotní oslovení zadavatele a získání informací k sepsání specifikace požadavků verze 1.0.
 
@@ -92,15 +93,15 @@ Jitka Fürbacherová: 1,5 hodiny
 
 Ostatní členi týmu: 0,5 hodiny
 
-### Měření EEG signálu: 13 hodin
+### Měření EEG signálu: 20 hodin
 
-Jitka Fürbacherová: 2,5 hodiny
+Jitka Fürbacherová: 5 hodiny
 
-Anežka Jáchymová: 3,5 hodiny
+Anežka Jáchymová: 5 hodiny
 
-Jan Vampol: 3,5 hodiny
+Jan Vampol: 5 hodiny
 
-Michal Veverka: 3,5 hodiny
+Michal Veverka: 5 hodiny
 
 ### Sepsání specifikace a vytvoření wiki: 11 hodin
 
@@ -110,19 +111,42 @@ Anežka Jáchymová: 3 hodiny
 
 Jan Vampol: 0,5 hodiny
 
-### Komunikace se zadavatelem během celého projektu: 0 hodin
+### Sepsání dokumentu objektové analýzy: 8 hodin
 
+Jan Vampol: 3.5 hodiny
 
-### Tvorba plánu iterací: 2 hodiny
+Michal Veverka: 3.5 hodiny
+
+### Komunikace se zadavatelem během celého projektu: 3 hodiny
+
+Jitka Fürbacherová: 1 hodina
+
+Jan Vampol: 0,5 hodiny
+
+Michal Veverka: 1 hodina
+
+Anežka Jáchymová: 1 hodina
+
+### Tvorba plánu iterací: 3 hodiny
+všichni: 3 hodiny
 
 ### Editace wiki stránek během projektu: 0 hodin
 
+Jitka Fürbacherová: 1,5 hodiny
 
-### Programování metod pro detekci artefaktů: 0 hodin
+### Programování metod pro detekci artefaktů: 9 hodin
 
+Jan Vampol: 3 hodiny
 
-### Sjednocení offline a online dat: 0 hodin
+Michal Veverka: 5 hodin
 
+Anežka Jáchymová: 1 hodina
+
+### Sjednocení offline a online dat: 4 hodiny
+
+Jan Vampol: 2 hodiny
+
+Michal Veverka: 1 hodina
 
 ### Začlenění naší práce do celkového projektu: 0 hodin
 
