@@ -361,9 +361,15 @@ Bude postupně specifikováno.
 
 ### 4.10 Třída LinearDiscriminantAnalysis
 
+Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis_ a bude poskytovat své metody příslušnému klasifikátoru.
+
 #### 4.10.1 Konstruktory
 
+* Doplní se po dalším prozkoumání
+
 #### 4.10.2 Metody
+
+* Doplní se po dalším prozkoumání
 
 ### 4.11 Třída SupportVectorMachines
 
