@@ -152,7 +152,7 @@ Na následujícím digramu je znázorněn kontext systému a jeho využití uži
 
 ### 2.2 Architektura systému, přehled podsystémů
 
-Aktuální systém se obecně skládá z následujících částí / podsystémů:
+Aktuální systém se obecně skládá z následujících částí:
 
 * Uživatelské rozhraní programu
 * Komunikační rozhraní pro vstup dat (TCP protokol)
@@ -173,7 +173,7 @@ Systém je dle požadavků specifikace vyvíjen v programovacím jazyce Java s J
 
 Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
-* konfigurační soubory tříd a kinhoven na extrakci příznaku a klasifikaci ve formátu _XML_
+* konfigurační soubory tříd a knihoven na extrakci příznaku a klasifikaci ve formátu _XML_
 * soubory s naměřenými daty (pro offline testování aplikace) označené koncovkami _.avg_, _.vhdr_ a _.vmrk_
 * soubor s daty pro trénování klasifikačních algoritmů - _set2_
 
@@ -238,9 +238,47 @@ Metoda vracející *velikost vektoru extrahovaného příznaku*.
 
 ### 4.5 Třída KNNClassifier
 
+Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _KNearestNeighbours_ pro klasifikaci extrahovaného příznaku.
+
 #### 4.5.1 Konstruktory
 
+* public KNNClassifier()
+
+Bezparametrický konstruktor volající ten parametrický, kterému předá **defaultní počet nejbližších sousedních prvků** (uložený jako konstantní hodnota mezi atributy třídy).
+
+* public KNNClassifier(int k)
+
+Konstruktor, který bude přejímat počet nejbližších sousedních prvků pro klasifikaci příznaku. Bude vytvářet instanci třídy _KNearestNeighbours_ s tím, že jí předá počet nejbližších sousedních prvků.
+
 #### 4.5.2 Metody
+
+* public void setFeatureExtraction(IFeatureExtraction fe)
+
+Metoda pro nastavení **instance třídy pro extrakci příznaku** tomuto klasifikátoru.
+
+* public double classify(double[][] epoch)
+
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _KNearestNeighbours_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+
+* public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
+
+Metoda zajišťující **natrénování algoritmu K Nearest Neighbours** a vytvoření souboru, podle kterého bude probíhat klasifikace.
+
+* public ClassificationStatistics test(List<double[][]> epochs, List<Double> targets)
+
+Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vrací objekt typu _ClassificationStatistics_ obsahující potřebné výsledky.
+
+* public void save(String file)
+
+Metoda pro uložení výsledku klasifikace do souboru.
+
+* public void load(String file)
+
+Metoda pro načtení dat ze souboru pro klasifikaci.
+
+* public void load(InputStream is)
+
+Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.6 Třída LDAClassifier
 
