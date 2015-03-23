@@ -48,9 +48,9 @@ ___
 
 + [2.2.7 icp.online.gui](#227-icponlinegui)
 
-+ [2.2.8 icp.online.tcpip](#228-icponlinetcip)
++ [2.2.8 icp.online.tcpip](#228-icponlinetcpip)
 
-+ [2.2.9 icp.online.tcpip.objects](#229-icponlinetcipobjects)
++ [2.2.9 icp.online.tcpip.objects](#229-icponlinetcpipobjects)
 
 + [2.3 Zvolená technologie, programovací jazyk, důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-d%C5%AFvody)
 
