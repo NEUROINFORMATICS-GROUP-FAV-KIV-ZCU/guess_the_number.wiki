@@ -36,7 +36,7 @@ ___
 
 + [2.2.1 icp](#221-icp)
 
-+ [2.2.2 icp.algorithm.math(#222-icp.algorithm.math)
++ [2.2.2 icp.algorithm.math](#222-icp.algorithm.math)
 
 + [2.2.3 icp.application.classfication](#223-icp.application.classfication)
 
