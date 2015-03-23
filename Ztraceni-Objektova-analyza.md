@@ -36,21 +36,21 @@ ___
 
 + [2.2.1 icp](#221-icp)
 
-+ [2.2.2 icp.algorithm.math](#222-icp.algorithm.math)
++ [2.2.2 icp.algorithm.math](#222-icpalgorithmmath)
 
-+ [2.2.3 icp.application.classfication](#223-icp.application.classfication)
++ [2.2.3 icp.application.classfication](#223-icpapplicationclassfication)
 
-+ [2.2.4 icp.application.classfication.test](#224-icp.application.classfication.test)
++ [2.2.4 icp.application.classfication.test](#224-icpapplicationclassficationtest)
 
-+ [2.2.5 icp.online.app](#225-icp.online.app)
++ [2.2.5 icp.online.app](#225-icponlineapp)
 
-+ [2.2.6 icp.online.app.dataobjects](#226-icp.online.app.dataobjects)
++ [2.2.6 icp.online.app.dataobjects](#226-icponlineappdataobjects)
 
-+ [2.2.7 icp.online.gui](#227-icp.online.gui)
++ [2.2.7 icp.online.gui](#227-icponlinegui)
 
-+ [2.2.8 icp.online.tcip](#228-icp.online.tcip)
++ [2.2.8 icp.online.tcip](#228-icponlinetcip)
 
-+ [2.2.9 icp.online.tcip.objects](#229-icp.online.tcip.objects)
++ [2.2.9 icp.online.tcip.objects](#229-icponlinetcipobjects)
 
 + [2.3 Zvolená technologie, programovací jazyk ad., důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-ad-d%C5%AFvody)
 
@@ -60,23 +60,23 @@ ___
 
 + [4.1 Přehled tříd](#41-p%C5%99ehled-t%C5%99%C3%ADd)
 
-+ [4.2 ROZHRANÍ IARTIFACTDETECTION](#42-ROZHRANI-IARTIFACTDETECTION)
++ [4.2 ROZHRANÍ IARTIFACTDETECTION](#42-rozhrani-iartifactdetection)
 
  + [4.2.1 Metody](#421-metody)
 
-+ [4.3 Třída AMPLITUDEARTIFACTDET](#43-t%C5%99%C3%ADda-AMPLITUDEARTIFACTDET)
++ [4.3 Třída AMPLITUDEARTIFACTDET](#43-t%C5%99%C3%ADda-amplitudeartifactdet)
 
  + [4.3.1 Konstruktory](#431-konstruktory)
 
-+ [4.4 Třída GRADIENTARTIFACTDET](#44-t%C5%99%C3%ADda-GRADIENTARTIFACTDET)
++ [4.4 Třída GRADIENTARTIFACTDET](#44-t%C5%99%C3%ADda-gradientartifactdet)
 
  + [4.4.1 Konstruktory](#441-konstruktory)
 
-+ [4.5 Třída KCORRELATIONARTIFACTDET](#45-t%C5%99%C3%ADda-CORRELATIONARTIFACTDET)
++ [4.5 Třída CORRELATIONARTIFACTDET](#45-t%C5%99%C3%ADda-correlationartifactdet)
 
  + [4.5.1 Konstruktory](#451-konstruktory)
 
-+ [4.6 Třída FREQUENCEFILTER](#46-t%C5%99%C3%ADda-FREQUENCEFILTER)
++ [4.6 Třída FREQUENCEFILTER](#46-t%C5%99%C3%ADda-frequencefilter)
 
  + [4.6.1 Konstruktory](#461-konstruktory)
 
