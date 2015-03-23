@@ -311,11 +311,11 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _SupportVectorMachinesAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDyscriminantAnalysis_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
-Metoda zajišťující **natrénování algoritmu Support Vector Machines** a vytvoření souboru, podle kterého bude probíhat klasifikace.
+Metoda zajišťující **natrénování algoritmu Linear Discriminant Analysis** a vytvoření souboru, podle kterého bude probíhat klasifikace.
 
 * public ClassificationStatistics test(List<double[][]> epochs, List<Double> targets)
 
@@ -341,9 +341,31 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 * Doplní se po dalším prozkoumání
 
-#### 4.7.2 Metody
+#### 4.6.2 Metody
 
-* Doplní se po dalším prozkoumání
+* public double classify(double[][] epoch)
+
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _SupportVectorMachinesAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+
+* public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
+
+Metoda zajišťující **natrénování algoritmu Support Vector Machines** a vytvoření souboru, podle kterého bude probíhat klasifikace.
+
+* public ClassificationStatistics test(List<double[][]> epochs, List<Double> targets)
+
+Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vrací objekt typu _ClassificationStatistics_ obsahující potřebné výsledky.
+
+* public void save(String file)
+
+Metoda pro uložení výsledku klasifikace do souboru.
+
+* public void load(String file)
+
+Metoda pro načtení dat ze souboru pro klasifikaci.
+
+* public void load(InputStream is)
+
+Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.8 Třída CorrelationClassifier
 
