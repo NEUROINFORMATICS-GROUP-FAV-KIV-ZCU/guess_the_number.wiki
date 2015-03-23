@@ -39,7 +39,7 @@ ___
 
 + [4.1 Přehled tříd](#41-p%C5%99ehled-t%C5%99%C3%ADd)
 
-+ [4.2 Třída HilbertHuangTransformationFeatureExtraction](#42-t%C5%99%C3%ADda-hilberthuangtransformationfeatureextraction)
++ [4.2 Třída HilbertHuangTransformFeatureExtraction](#42-t%C5%99%C3%ADda-hilberthuangtransformfeatureextraction)
 
  + [4.2.1 Konstruktory](#421-konstruktory)
 
@@ -57,19 +57,19 @@ ___
 
  + [4.4.2 Metody](#442-metody)
 
-+ [4.5 Třída KNNClassifier](#45-t%C5%99%C3%ADda-knnclassifier)
++ [4.5 Třída KNearestNeighboursClassifier](#45-t%C5%99%C3%ADda-knearestneighboursclassifier)
 
  + [4.5.1 Konstruktory](#451-konstruktory)
 
  + [4.5.2 Metody](#452-metody)
 
-+ [4.6 Třída LDAClassifier](#46-t%C5%99%C3%ADda-ldaclassifier)
++ [4.6 Třída LinearDiscriminantAnalysisClassifier](#46-t%C5%99%C3%ADda-lineardiscriminantanalysisclassifier)
 
  + [4.6.1 Konstruktory](#461-konstruktory)
 
  + [4.6.2 Metody](#462-metody)
 
-+ [4.7 Třída SVMClassifier](#47-t%C5%99%C3%ADda-svmclassifier)
++ [4.7 Třída SupportVectorMachonesClassifier](#47-t%C5%99%C3%ADda-svmclassifier)
 
  + [4.7.1 Konstruktory](#471-konstruktory)
 
@@ -81,25 +81,25 @@ ___
 
  + [4.8.2 Metody](#482-metody)
 
-+ [4.9 Třída KNearestNeighbours](#49-t%C5%99%C3%ADda-knearestneighbours)
++ [4.9 Třída KNearestNeighboursAlgorithms](#49-t%C5%99%C3%ADda-knearestneighboursalgorithms)
 
  + [4.9.1 Konstruktory](#491-konstruktory)
 
  + [4.9.2 Metody](#492-metody)
 
-+ [4.10 Třída LinearDiscriminantAnalysis](#410-t%C5%99%C3%ADda-lineardiscriminantanalysis)
++ [4.10 Třída LinearDiscriminantAnalysisAlgorithms](#410-t%C5%99%C3%ADda-lineardiscriminantanalysisalgorithms)
 
  + [4.10.1 Konstruktory](#4101-konstruktory)
 
  + [4.10.2 Metody](#4102-metody)
 
-+ [4.11 Třída SupportVectorMachines](#411-t%C5%99%C3%ADda-supportvectormachines)
++ [4.11 Třída SupportVectorMachinesAlgorithms](#411-t%C5%99%C3%ADda-supportvectormachinesalgorithms)
 
  + [4.11.1 Konstruktory](#4111-konstruktory)
 
  + [4.11.2 Metody](#4112-metody)
 
-+ [4.12 Třída Correlation](#412-t%C5%99%C3%ADda-correlation)
++ [4.12 Třída CorrelationAlgorithms](#412-t%C5%99%C3%ADda-correlationalgorithms)
 
  + [4.12.1 Konstruktory](#4121-konstruktory)
 
@@ -371,13 +371,13 @@ Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis
 
 * Doplní se po dalším prozkoumání
 
-### 4.11 Třída SupportVectorMachines
+### 4.11 Třída SupportVectorMachinesAlgorithms
 
 #### 4.11.1 Konstruktory
 
 #### 4.11.2 Metody
 
-### 4.12 Třída Correlation
+### 4.12 Třída CorrelationAlgorithms
 
 #### 4.12.1 Konstruktory
 
