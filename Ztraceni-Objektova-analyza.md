@@ -52,7 +52,7 @@ ___
 
 + [2.2.9 icp.online.tcpip.objects](#229-icponlinetcpipobjects)
 
-+ [2.3 Zvolená technologie, programovací jazyk, důvody](23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-d%C5%AFvody)
++ [2.3 Zvolená technologie, programovací jazyk, důvody](#23-zvolen%C3%A1-technologie-programovac%C3%AD-jazyk-d%C5%AFvody)
 
 [3. Typy informací zpracovávané systémem](#3-typy-informac%C3%AD-zpracov%C3%A1van%C3%A9-syst%C3%A9mem)
 
