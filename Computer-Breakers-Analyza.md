@@ -206,7 +206,7 @@ Schéma systému je znázorněno na následujícím diagramu:
 * MainFrame
 * ClassificationSelector
 
-### 4.2 Třída HilbertHuangTransformationFeatureExtraction
+### 4.2 Třída HilbertHuangTransformFeatureExtraction
 
 Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k přípravě vektoru příznaku pomocí algoritmu *Hilbert-Huangovi transformace* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
 
@@ -254,19 +254,19 @@ Třída implementující již připravené rozhraní _IFeatureExtraction_. Slou�
 
 Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
 
-### 4.5 Třída KNNClassifier
+### 4.5 Třída KNearestNeighboursClassifier
 
-Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _KNearestNeighbours_ pro klasifikaci extrahovaného příznaku.
+Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _KNearestNeighboursAlgorithms_ pro klasifikaci extrahovaného příznaku.
 
 #### 4.5.1 Konstruktory
 
-* public KNNClassifier()
+* public KNearestNeighboursClassifier()
 
 Bezparametrický konstruktor volající ten parametrický, kterému předá **defaultní počet nejbližších sousedních prvků** (uložený jako konstantní hodnota mezi atributy třídy).
 
-* public KNNClassifier(int k)
+* public KNearestNeighboursClassifier(int k)
 
-Konstruktor, který bude přejímat počet nejbližších sousedních prvků pro klasifikaci příznaku. Bude vytvářet instanci třídy _KNearestNeighbours_ s tím, že jí předá počet nejbližších sousedních prvků.
+Konstruktor, který bude přejímat počet nejbližších sousedních prvků pro klasifikaci příznaku. Bude vytvářet instanci třídy _KNearestNeighboursAlgorithms_ s tím, že jí předá počet nejbližších sousedních prvků.
 
 #### 4.5.2 Metody
 
@@ -276,7 +276,7 @@ Metoda pro nastavení **instance třídy pro extrakci příznaku** tomuto klasif
 
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _KNearestNeighbours_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _KNearestNeighboursAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
@@ -298,9 +298,9 @@ Metoda pro načtení dat ze souboru pro klasifikaci.
 
 Metoda pro načtení dat v případě on-line použití aplikace.
 
-### 4.6 Třída LDAClassifier
+### 4.6 Třída LinearDiscriminantAnalysisClassifier
 
-Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _LinearDiscriminantAnalysis_ pro klasifikaci extrahovaného příznaku.
+Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _LinearDiscriminantAnalysisAlgorithms_ pro klasifikaci extrahovaného příznaku.
 
 
 #### 4.6.1 Konstruktory
@@ -311,7 +311,7 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysis_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysisAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
@@ -345,13 +345,13 @@ Metoda pro načtení dat v případě on-line použití aplikace.
 
 #### 4.8.2 Metody
 
-### 4.9 Třída KNearestNeighbours
+### 4.9 Třída KNearestNeighboursAlgorithms
 
 Tato třída bude obsahovat implementaci algoritmu _K Nearest Neighbours_ a bude poskytovat své metody příslušnému klasifikátoru.
 
 #### 4.9.1 Konstruktory
 
-* public KNearestNeighbours(int k)
+* public KNearestNeighboursAlgorithms(int k)
 
 Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude probíhat klasifikace, a vykoná potřebné operace pro použití implementovaných metod.
 
@@ -359,7 +359,7 @@ Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude
 
 Bude postupně specifikováno.
 
-### 4.10 Třída LinearDiscriminantAnalysis
+### 4.10 Třída LinearDiscriminantAnalysisAlgorithms
 
 Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis_ a bude poskytovat své metody příslušnému klasifikátoru.
 
