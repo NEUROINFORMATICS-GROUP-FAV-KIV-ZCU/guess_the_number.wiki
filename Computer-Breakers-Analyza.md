@@ -244,9 +244,15 @@ Metoda vracející *velikost příznakového vektoru*.
 
 ### 4.4 Třída MatchingPursuitFeatureExtraction
 
+Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k přípravě vektoru příznaku pomocí algoritmu *MatchingPursuit* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
+
 #### 4.4.1 Konstruktory
 
+Žádný není specifikován (zděděný od třídy Object).
+
 #### 4.4.2 Metody
+
+Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
 
 ### 4.5 Třída KNNClassifier
 
