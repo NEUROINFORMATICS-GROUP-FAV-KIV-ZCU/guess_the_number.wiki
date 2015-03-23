@@ -38,20 +38,20 @@
 
 ## 3. iterace
 
-implementace amplitudové metody (Jan Vampol)
+- implementace amplitudové metody (Jan Vampol)
 
-testování amplitudové metody (Anežka Jáchymová)
+- testování amplitudové metody (Anežka Jáchymová)
 
-implementace metody korelace (Michal Veverka)
+- implementace metody korelace (Michal Veverka)
 
-testování metody korelace (Jitka Fürbacherová)
+- testování metody korelace (Jitka Fürbacherová)
 
-implementace gradientní metody (Michal Veverka)
+- implementace gradientní metody (Michal Veverka)
 
-testování gradientní metody (Anežka Jáchymová)
+- testování gradientní metody (Anežka Jáchymová)
 
-měření EEG signálu dalším 6 dobrovolníkům (všichni)
+- měření EEG signálu dalším 6 dobrovolníkům (všichni)
 
-prodiskutování návrhu sjednocení online a offline dat se zadavatelem (Jan Vampol)
+- prodiskutování návrhu sjednocení online a offline dat se zadavatelem (Jan Vampol)
 
-upgrade wiki stránek (Jitka Fürbacherová)
+-  upgrade wiki stránek (Jitka Fürbacherová)
