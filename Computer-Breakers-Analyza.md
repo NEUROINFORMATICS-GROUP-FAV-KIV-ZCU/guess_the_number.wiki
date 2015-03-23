@@ -311,11 +311,11 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysisAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _SupportVectorMachinesAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
-Metoda zajišťující **natrénování algoritmu Linear Discriminant Analysis** a vytvoření souboru, podle kterého bude probíhat klasifikace.
+Metoda zajišťující **natrénování algoritmu Support Vector Machines** a vytvoření souboru, podle kterého bude probíhat klasifikace.
 
 * public ClassificationStatistics test(List<double[][]> epochs, List<Double> targets)
 
@@ -335,9 +335,15 @@ Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.7 Třída SVMClassifier
 
+Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je **zprostředkovat algoritmus a metody třídy** _SupportVectorMachinesAlgorithms_ pro klasifikaci extrahovaného příznaku. Bude využívat knihovny _libsvm_.
+
 #### 4.7.1 Konstruktory
 
+* Doplní se po dalším prozkoumání
+
 #### 4.7.2 Metody
+
+* Doplní se po dalším prozkoumání
 
 ### 4.8 Třída CorrelationClassifier
 
@@ -372,10 +378,15 @@ Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis
 * Doplní se po dalším prozkoumání
 
 ### 4.11 Třída SupportVectorMachinesAlgorithms
+Třída, která bude obsahovat implementaci algoritmu _Support Vector Machines_ a bude poskytovat své metody příslušnému klasifikátoru.
 
 #### 4.11.1 Konstruktory
 
+* Doplní se po dalším prozkoumání
+
 #### 4.11.2 Metody
+
+* Doplní se po dalším prozkoumání
 
 ### 4.12 Třída CorrelationAlgorithms
 
