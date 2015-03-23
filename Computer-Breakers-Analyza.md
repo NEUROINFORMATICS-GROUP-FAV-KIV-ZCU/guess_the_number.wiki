@@ -226,9 +226,21 @@ Metoda vracející *velikost vektoru extrahovaného příznaku*.
 
 ### 4.3 Třída WaveletTransformFeatureExtraction
 
+Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k extrakci příznaků pomocí algoritmu *Diskrétní waveletové transformace* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
+
 #### 4.3.1 Konstruktory
 
+Žádný není specifikován (zděděný od třídy _Object_).
+
 #### 4.3.2 Metody
+
+* public double[] extractFeatures(double[][] epoch)
+
+Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
+
+* public int getFeatureDimension()
+
+Metoda vracející *velikost příznakového vektoru*.
 
 ### 4.4 Třída MatchingPursuitFeatureExtraction
 
