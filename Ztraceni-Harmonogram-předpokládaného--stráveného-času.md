@@ -130,9 +130,11 @@ Anežka Jáchymová: 1 hodina
 ### Tvorba plánu iterací: 3 hodiny
 všichni: 3 hodiny
 
-### Editace wiki stránek během projektu: 0 hodin
+### Editace wiki stránek během projektu: 3 hodiny
 
-Jitka Fürbacherová: 1,5 hodiny
+Jitka Fürbacherová: 2,5 hodiny
+
+Anežka Jáchymová: 1 hodina
 
 ### Programování metod pro detekci artefaktů: 9 hodin
 
