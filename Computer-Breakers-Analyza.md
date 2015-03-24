@@ -369,9 +369,15 @@ Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.8 Třída CorrelationClassifier
 
+Bude doplněno.
+
 #### 4.8.1 Konstruktory
 
+Bude doplněno.
+
 #### 4.8.2 Metody
+
+Bude doplněno.
 
 ### 4.9 Třída KNearestNeighboursAlgorithms
 
