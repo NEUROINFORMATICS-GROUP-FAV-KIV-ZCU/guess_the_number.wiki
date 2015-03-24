@@ -418,9 +418,15 @@ Třída, která bude obsahovat implementaci algoritmu _Support Vector Machines_ 
 
 ### 4.12 Třída CorrelationAlgorithms
 
+Bude doplněno.
+
 #### 4.12.1 Konstruktory
 
+Bude doplněno.
+
 #### 4.12.2 Metody
+
+Bude doplněno.
 
 ### 4.13 Třída MainFrame
 
