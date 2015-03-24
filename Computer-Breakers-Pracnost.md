@@ -47,7 +47,10 @@ ___
 
 <table>
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
-<tr><td>Vlkádání a formátování textu do šablony</td><td>2</td><td>1</td></tr>
-<tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>1</td></tr>
+<tr><td>Vlkádání a formátování textu do šablony</td><td>Specifikace požadavků</td><td>1</td></tr>
+<tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>2</td></tr>
+<tr><td>Matching Pursuit</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>2</td></tr>
+<tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1,0</td></tr>
+<tr><td>Vlkádání a formátování textu do šablony</td><td>Objektový návrh</td><td>1</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </table>
