@@ -51,3 +51,63 @@ Pro každou ze 3 metod extrakce příznaku (WT, MP a HHT) bude vytvořena tříd
 Způsob zápisu konkrétních hodnot do tohoto vektoru se bude zase lišit podle konkrétního způsobu extrakce, nicméně obecně vzato se jedná o postupné zpracovávání pole _double[][] epoch_, kde se v rámci prvního indexu prochází podle počtu kanálů (pro nás 3) a jednotlivé jeho "řádky" se pak řeší daným algoritmem a jeho metodami. Pro lepší představu se podívejte do již vytvořených tříd pro extrakci.
 
 Poslední metoda - _public int getFeatureDimension()_ - pak slouží k vrácení velikosti vektoru příznaku, který se bude získávat výše zmíněnou metodou. Třídy pro extrakci budou umístěna v balíku _icp.application.classification_ spolu se třídami pro klasifikaci.
+
+___
+
+## Úspěšnost klasifikace pro kombinace extraktorů příznaků a klasifikátorů
+
+### MLPClassifier a WaveletTransformFeatureExtraction
+* **Wavelet Coiflet 6**
+
+Úspěšnost 35.294%
+* **Wavelet Coiflet 12**
+
+Úspěšnost  35.294%
+* **Wavelet Coiflet 18**
+
+Úspěšnost 34.313%
+* **Wavelet Coiflet 24**
+
+Úspěšnost 13.725%
+* **Wavelet Coiflet 30**
+
+Úspěšnost 42.156%
+* **Wavelet Daubechies 4**
+
+Úspěšnost 35.294%
+* **Wavelet Daubechies 6**
+
+Úspěšnost 42.156%
+* **Wavelet Daubechies 8**
+
+Úspěšnost 54.901%
+* **Wavelet Daubechies 10**
+
+Úspěšnost 33.333%
+* **Wavelet Daubechies 12**
+
+Úspěšnost 40.196%
+* **Wavelet Daubechies 14**
+
+Úspěšnost 33.333%
+* **Wavelet Daubechies 16**
+
+Úspěšnost 50%
+* **Wavelet Daubechies 18**
+
+Úspěšnost 40.196%
+* **Wavelet Daubechies 20**
+
+Úspěšnost 31.372%
+* **Wavelet Haar**
+
+Úspěšnost 49.019%
+* **Wavelet Symmlet 4**
+
+Úspěšnost 47.058%
+* **Wavelet Symmlet 6**
+
+Úspěšnost 48.039%
+* **Wavelet Symmlet 8**
+
+Úspěšnost 38.235%
