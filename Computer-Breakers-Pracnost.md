@@ -28,8 +28,7 @@ ___
 <tr><td>Tvorba Use Case Diagramu</td><td> - </td><td>2</td><td>1.5</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1.0</td></tr>
 <tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1.0</td></tr>
-<tr><td>LDA</td><td>Hledání knihovny</td><td>3</td><td>0.5</td></tr>
-<tr><td>LDA</td><td>Zkoumání knihovny a algoritmu</td><td>3</td><td>2.5</td></tr>
+<tr><td>LDA - mllib</td><td>Hledání knihovny + Zkoumání knihovny a algoritmu</td><td>3</td><td>3 (in progress)</td></tr>
 </table>
 
 ___
