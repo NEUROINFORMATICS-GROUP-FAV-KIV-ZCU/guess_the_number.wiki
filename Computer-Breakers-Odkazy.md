@@ -10,7 +10,7 @@
  + [Implementace v Javě - video č. 1](https://www.youtube.com/watch?v=koPhesRroLY)
  + [Implementace v Javě - video č. 2](https://www.youtube.com/watch?v=oujTYcv9YMU)
  + [Dokument z ČVUT v češtině](http://cmp.felk.cvut.cz/cmp/courses/recognition/zapis_prednasky/zapis_01/4/rpz4.pdf)
-+ [Dokumentace ke třídě z knihovny WEKA](http://weka.sourceforge.net/doc.stable/weka/core/neighboursearch/LinearNNSearch.html)
+ + [Dokumentace ke třídě z knihovny WEKA](http://weka.sourceforge.net/doc.stable/weka/core/neighboursearch/LinearNNSearch.html)
 
 1. Linear Discriminant Analysis
 
