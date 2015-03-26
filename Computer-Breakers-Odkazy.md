@@ -23,7 +23,7 @@
 
  + [Wikipedia](http://en.wikipedia.org/wiki/Support_vector_machine)
  + [Využití WEKY v JAVĚ](https://weka.wikispaces.com/Use+WEKA+in+your+Java+code)
- + [JavaML do ToWekaUtils](http://java-ml.sourceforge.net/api/0.1.5/net/sf/javaml/tools/weka/ToWekaUtils.html)
+ + [JavaML do WEKA přes třídu ToWekaUtils](http://java-ml.sourceforge.net/api/0.1.5/net/sf/javaml/tools/weka/ToWekaUtils.html)
  + [Knihovna WEKA](http://weka.sourceforge.net/doc.stable/allclasses-noframe.html)
  + [LibSVM with WEKA použití v kódu](http://stackoverflow.com/questions/5223982/how-to-use-libsvm-with-weka-in-my-java-code)
  + [Dokumenty o LibSVM + základní funkce SVM](http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf)
