@@ -1,6 +1,10 @@
 #Odkazy užitečné pro vývoj projektu
 
-##Algoritmy klasifikace signálu:
+## Knihovny:
+
+1. [Java Machine Learning Library](http://java-ml.sourceforge.net/) - obsahuje dokumentaci, implementaci knihoven i zdrojové kódy
+
+## Algoritmy klasifikace signálu:
 
 1. K Nearest Neighbours
 
