@@ -26,9 +26,10 @@ ___
 <tr><td>Prozkoumání Waveletové transformace</td><td>Zjištění informací + implementace</td><td>2</td><td>6</td></tr>
 <tr><td>Spuštění trénování v Unixu</td><td>Aplikace nebyla schopna najít set2.eeg</td><td>2</td><td>3</td></tr>
 <tr><td>Tvorba Use Case Diagramu</td><td> - </td><td>2</td><td>1.5</td></tr>
-<tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1.0</td></tr>
-<tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1.0</td></tr>
-<tr><td>LDA - mllib</td><td>Hledání knihovny + Zkoumání knihovny a algoritmu + Přizpůsobení knihovny (velký trénovací soubor, pomalá klasifikace, 19% přesnost = nefunguje)</td><td>3</td><td>6 (in progress)</td></tr>
+<tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1</td></tr>
+<tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1</td></tr>
+<tr><td>LDA - mllib</td><td>Hledání knihovny + Zkoumání knihovny a algoritmu + Přizpůsobení knihovny (velký trénovací soubor, pomalá klasifikace, 19% přesnost = nefunguje)</td><td>3</td><td>6</td></tr>
+<tr><td>LDA</td><td>Implementace</td><td>3</td><td>3.5 (in progress)</td></tr>
 </table>
 
 ___
