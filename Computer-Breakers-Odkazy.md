@@ -15,6 +15,7 @@
  + [Implementace v Javě - video č. 2](https://www.youtube.com/watch?v=oujTYcv9YMU)
  + [Dokument z ČVUT v češtině](http://cmp.felk.cvut.cz/cmp/courses/recognition/zapis_prednasky/zapis_01/4/rpz4.pdf)
  + [Dokumentace ke třídě z knihovny WEKA](http://weka.sourceforge.net/doc.stable/weka/core/neighboursearch/LinearNNSearch.html)
+ + [Dokumentace ke třídě BallTree z knihovny WEKA](http://weka.sourceforge.net/doc.dev/weka/core/neighboursearch/BallTree.html) - obsahuje i metodu pro hledání nejbližších K sousedů pro předanou instanci
 
 1. Linear Discriminant Analysis
 
