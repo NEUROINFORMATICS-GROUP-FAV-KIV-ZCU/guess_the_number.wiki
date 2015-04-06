@@ -81,7 +81,7 @@ ___
 
  + [4.8.2 Metody](#482-metody)
 
-+ [4.9 Třída KNearestNeighboursAlgorithms](#49-t%C5%99%C3%ADda-knearestneighboursalgorithms)
++ [4.9 Třída KNearestNeighborsLocal](#49-t%C5%99%C3%ADda-knearestneighborslocal)
 
  + [4.9.1 Konstruktory](#491-konstruktory)
 
