@@ -288,15 +288,11 @@ Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vra
 
 * public void save(String file)
 
-Metoda pro uložení výsledku klasifikace do souboru.
+Metoda pro uložení výsledku trénování klasifikátoru do souboru.
 
 * public void load(String file)
 
-Metoda pro načtení dat ze souboru pro klasifikaci.
-
-* public void load(InputStream is)
-
-Metoda pro načtení dat v případě on-line použití aplikace.
+Metoda pro načtení natrénovaných dat ze souboru pro klasifikaci.
 
 ### 4.6 Třída LinearDiscriminantAnalysisClassifier
 
@@ -379,7 +375,7 @@ Bude doplněno.
 
 Bude doplněno.
 
-### 4.9 Třída KNearestNeighboursAlgorithms
+### 4.9 Třída KNearestNeighborsLocal
 
 Tato třída bude obsahovat implementaci algoritmu _K Nearest Neighbours_ a bude poskytovat své metody příslušnému klasifikátoru.
 
@@ -387,12 +383,20 @@ Tato třída bude obsahovat implementaci algoritmu _K Nearest Neighbours_ a bude
 
 * public KNearestNeighboursAlgorithms(int k)
 
-Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude probíhat klasifikace, a vykoná potřebné operace pro použití implementovaných metod.
+Kontruktor přejme počet nejbližších sousedních prvků, podle kterých bude probíhat klasifikace, a inicializuje kolekci pro uložení jednotlivých trénovacích prvků (instance třídy Neighbor).
 
 #### 4.9.2 Metody
 
-Bude postupně specifikováno.
+* public void addNeighbor(double[] vector, double classValue)
 
+Metoda pro vkládání trénovacích prvků (instance třídy Neighbor), bude volána během trénování klasifikátoru. Přejímá vektor s příznaky a jeho příslušnou klasifikační třídu (target).
+
+* public double getScore(double[] featureVector)
+
+Metoda zajišťující samotnou klasifikaci předávaného vektoru s příznaky. Nejprve si zavolá soukromé metody třídy na vypočtení euklidovských vzdáleností mezi předaným vektorem a vektry v kolekci natrénovaných dat a seřazení těchto trénovacích vektorů podle vypočtené vzdálenosti. Následně provede vyhodnocení podle nastaveného počtu nejbližších sousedů a určí výsledné skóre jako poměr mezi target a non-target sousedy.
+
+* Gettery a settery pro soukromé atributy pro případnou práci s objektem klasifikátoru.
+ 
 ### 4.10 Třída LinearDiscriminantAnalysisAlgorithms
 
 Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis_ a bude poskytovat své metody příslušnému klasifikátoru.
