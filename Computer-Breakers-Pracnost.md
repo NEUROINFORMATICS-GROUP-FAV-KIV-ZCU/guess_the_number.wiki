@@ -18,6 +18,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>KNN algoritmus</td><td>Vlastní implementace</td><td>3</td><td>5,5 (in progress)</td></tr>
 <tr><td>Tutoriály pro knihovnu WEKA</td><td>Použití klasifikátorů knihovny a dalších tříd</td><td>3</td><td>1,5</td></tr>
 <tr><td>Využití KNN klasifikace z knihovny WEKA</td><td>Použití implementace</td><td>3</td><td>1,5 (in progress)</td></tr>
+<tr><td>Informativní schůzka se zadavatelem 7. 4.</td><td>Informace ohledně efektivity klasifikátorů a jejich testování</td><td>3</td><td>0,5</td></tr>
 </table>
 
 ___
