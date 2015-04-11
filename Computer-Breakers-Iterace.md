@@ -33,7 +33,7 @@ Hlavními cíly této iterace je vyhledání dostupných informací a principů,
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
 <tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>2</td></tr>
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Waveletová transformace + Matching Pursuit</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Jaroslav Klaus + Karel Šilhavý</td><td>PROBÍHÁ</td><td>4</td></tr>
-<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Vladimír Láznička + Michal Medek</td><td>PROBÍHÁ</td><td>4</td></tr>
+<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Vladimír Láznička</td><td>PROBÍHÁ</td><td>4</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>HOTOVO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>PROBÍHÁ</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>PROBÍHÁ</td><td>10</td></tr>
@@ -49,12 +49,12 @@ Hlavními cíly této iterace je implementace klasifikačních algoritmů dle n�
 <table>
 <tr><td>0</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>10</td></tr>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička</td><td>PROBÍHÁ</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička + Michal Medek</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>2</td><td>Doladění implementace algoritmů (např. zajištění snadného přístupu k metodám klasifikace pro jejich testování)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
-<tr><td>3</td><td>Návrh způsobu testování klasifikačních algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>NEZAHÁJENO</td><td>4</td></tr>
+<tr><td>3</td><td>Návrh způsobu testování klasifikačních algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
 <tr><td>4</td><td>Testování klasifikačních algoritmů a získání potřebných výsledků (případná implementace struktur, které umožní snazší otestování a získání výsledků)</td><td>všichni</td><td>NEZAHÁJENO</td><td>6</td>
 <tr><td>5</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>všichni</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>2</td></tr>
 </table>
