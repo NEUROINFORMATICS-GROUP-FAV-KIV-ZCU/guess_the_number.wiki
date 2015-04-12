@@ -193,12 +193,12 @@ Schéma systému je znázorněno na následujícím diagramu:
 * HilbertHuangTransformationFeatureExtraction
 * WaveletTransformFeatureExtraction
 * MatchingPursuitFeatureExtraction
-* KNNClassifier
-* LDAClassifier
+* KNearestNeighborsClassifier
+* LinearDiscriminantAnalysisClassifier
 * SVMClassifier
 * CorrelationClassifier
-* KNearestNeighbours
-* LinearDiscriminantAnalysis
+* KNearestNeighboursLocal
+* LinearDiscriminantAnalysisAlgorithms
 * SupportVectorMachines
 * Correlation
 
@@ -226,31 +226,31 @@ Metoda vracející *velikost vektoru extrahovaného příznaku*.
 
 ### 4.3 Třída WaveletTransformFeatureExtraction
 
-Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k extrakci příznaků pomocí algoritmu *Diskrétní waveletové transformace* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
+Třída implementující již připravené rozhraní _IFeatureExtraction_. **Slouží k extrakci příznaků** pomocí algoritmu *Diskrétní waveletové transformace* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
 
 #### 4.3.1 Konstruktory
 
 * public WaveletTransformFeatureExtraction()
 
-Konstruktor, který nastaví defaultní jméno waveletu.
+   Konstruktor, který **nastaví defaultní jméno waveletu**.
 
 * public WaveletTransformFeatureExtraction(int name)
 
-Nastaví jméno waveletu získané jako parametr.
+   **Nastaví jméno waveletu získané jako parametr**.
 
 #### 4.3.2 Metody
 
 * public double[] extractFeatures(double[][] epoch)
 
-Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
+   Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
 
 * public int getFeatureDimension()
 
-Metoda vracející *velikost příznakového vektoru*.
+   Metoda vracející **velikost příznakového vektoru**.
 
 * public void setWaveletName(int name)
 
-Metoda nastavující jméno waveletu.
+   Metoda **nastavující jméno waveletu**.
 
 ### 4.4 Třída MatchingPursuitFeatureExtraction
 
@@ -313,37 +313,37 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 * public LinearDiscriminantAnalysisClassifier()
 
-Bezparamterický konstruktor, který vytvoří novou instanci třídy _LinearDiscriminantAnalysisAlgorithms_.
+   Bezparamterický konstruktor, který **vytvoří novou instanci třídy _LinearDiscriminantAnalysisAlgorithms_**.
 
 #### 4.6.2 Metody
 
 * public void setFeatureExtraction(IFeatureExtraction fe)
 
-Nastavuje klasifikátoru metodu pro extrakci příznaku, kterou dostane jako parametr.
+   **Nastavuje klasifikátoru metodu pro extrakci příznaku**, kterou dostane jako parametr.
 
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného z předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysisAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+   Metoda zajišťující **klasifikaci příznakového vektoru** extrahovaného z předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysisAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
-Metoda zajišťující **natrénování algoritmu Linear Discriminant Analysis** a vytvoření souboru, podle kterého bude probíhat klasifikace.
+   Metoda zajišťující **natrénování algoritmu Linear Discriminant Analysis** a vytvoření souboru, podle kterého bude probíhat klasifikace.
 
 * public ClassificationStatistics test(List<double[][]> epochs, List<Double> targets)
 
-Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vrací objekt typu _ClassificationStatistics_ obsahující potřebné výsledky.
+   Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vrací objekt typu _ClassificationStatistics_ obsahující potřebné výsledky.
 
 * public void save(String file)
 
-Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro uložení natrénovaného klasifikátoru do souboru.
+   Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro **uložení natrénovaného klasifikátoru do souboru**.
 
 * public void load(String file)
 
-Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro načtení dat ze souboru pro klasifikaci.
+   Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro **načtení dat ze souboru pro klasifikaci**.
 
 * public void load(InputStream is)
 
-Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro načtení dat v případě on-line použití aplikace.
+   Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro **načtení dat v případě on-line použití aplikace**.
 
 ### 4.7 Třída SVMClassifier
 
@@ -415,61 +415,99 @@ Metoda zajišťující samotnou klasifikaci předávaného vektoru s příznaky.
  
 ### 4.10 Třída LinearDiscriminantAnalysisAlgorithms
 
-Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis_ a bude poskytovat své metody příslušnému klasifikátoru.
+Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis_ a bude **poskytovat své metody příslušnému klasifikátoru**.
 
 #### 4.10.1 Konstruktory
 
 * public LinearDiscriminantAnalysisAlgorithms()
 
-Bezparametrický konstruktor pro vytvoření instance této třídy.
+   Bezparametrický konstruktor pro **vytvoření instance této třídy**.
 
 #### 4.10.2 Metody
 
 * public void train(List<double[][]> input, List<Double> targets, IFeatureExtraction fe)
 
-Metoda, která volá další metody potřebné pro natrénování klasifikátoru.
+   Metoda, která volá další metody potřebné pro **natrénování klasifikátoru**.
 
 * public double classify(double[] featureVector)
 
-Metoda pro klasifikaci **příznakového vektoru**, která vrací **double** pravděpodobnost, a jakou je daný vektor **target** nebo **non-target**.
+   Metoda pro **klasifikaci _příznakového vektoru_**, která **vrací _double_ pravděpodobnost, s jakou je daný vektor *target* nebo _non-target_**.
 
 * public void save(String file)
 
-Metoda pro uložení natrénovaných dat klasifikátoru potřebných pro klasifikaci do souboru.
+   Metoda pro **uložení natrénovaných dat klasifikátoru** potřebných pro klasifikaci do souboru.
 
 * public void load(String file)
 
-Metoda pro načtení natrénovaných dat klasifikátoru potřebných pro klasifikaci ze souboru.
+   Metoda pro **načtení natrénovaných dat klasifikátoru** potřebných pro klasifikaci ze souboru.
 
 * private void init()
 
-Metoda volaná metodou **train**, která inicializuje privátní proměnné třídy potřebné pro natrénování klasifikátoru.
+   Metoda volaná metodou _train_, která **inicializuje privátní proměnné třídy** potřebné pro natrénování klasifikátoru.
 
 * private int[] determineSizeOfInput()
 
-Metoda, která zjistí velikost matice s trénovacími daty.
+   Metoda, která **zjistí velikost matice s trénovacími daty**.
 
 * private void createInputAndTargetMatrix(List<double[][]> input, List<Double> targets, IFeatureExtraction fe)
 
-Metoda, která z předaných parametrů vytvoří struktury potřebné k natrénování klasifikátoru.
+   Metoda, která **z předaných parametrů vytvoří struktury potřebné k natrénování klasifikátoru**.
 
 * private double[] determineClasses()
 
-Metoda, která ze struktury **targets** zjistí, jaké jsou různé cíle.
+   Metoda, která **ze struktury *targets* zjistí, jaké jsou různé cíle**.
 
 * private int determineClassCount()
 
-Metoda, která zjistí, kolik je různých cílů.
+   Metoda, která **zjistí, kolik je různých cílů**.
 
 * private void calculateW()
 
-Metoda pro vytvoření pomocných struktur a vytvoření matice **W**, která obsahuje koeficienty _Lineární diskriminační analýzy_.
+   Metoda pro **vytvoření pomocných struktur a vytvoření matice _W_**, která obsahuje koeficienty _Lineární diskriminační analýzy_.
 
 * private double calculateMean(Matrix group, int i, int j)
 
-Metoda, která spočte průměr pro jeden sloupec matice, ale pouze pro ty řádky, které odpovídají právě zpracovávané třídě.
+   Metoda, která **spočte průměr pro jeden sloupec matice**, ale pouze pro ty řádky, které odpovídají právě zpracovávané třídě.
 
-* TODO
+* private double calculateCovariance(Matrix group, int i, int j)
+
+   Metoda, která **vypočítá kovarianci pro jeden sloupec matice**, ale pouze pro ty řádky, které odpovídají právě zpracovávané třídě.
+
+* private Matrix calculateGroup(Matrix group, int i)
+
+   Metoda **zjistí, které řádky odpovídají právě zpracovávané třídě**.
+
+* private void calculateNGroup(Matrix group, int i)
+
+   Metoda **spočítá, kolik řádků patří zpracovávané třídě**.
+
+* private void createW(int i)
+
+   Metoda, která **pro zpracovávanou třídu vytvoří část matice _W_**.
+
+* private Matrix multiplyVectorWithMatrix(Matrix v, Matrix m)
+
+   Metoda pro **násobení matice vektorem**.
+
+* private void calculateL()
+
+   Metoda, která **spočítá matici _L_ pro právě klasifikovaný vektor**.
+
+* private void calculateP()
+
+   Metoda, která **spočítá pravděpodobnostní matici _P_ pro právě klasifikovaný vektor**.
+
+* private Matrix createExpL()
+
+   Metoda, která **vytvoří matici _expL_**, která **má prvkek (i, j) s hodnotou _e^L(i, j)_**.
+
+* private void createSumL(Matrix expL, Matrix sumL)
+
+   **Vytvoří matici, která má prvky rovny součtům jednotlivých řádků matice _L_**.
+
+* private void createRepmatL(Matrix repmatL, Matrix sumL)
+
+   **Vytvoří matici, která bude mít vedle sebe dvě matice _sumL_**.
 
 ### 4.11 Třída SupportVectorMachinesAlgorithms
 Třída, která bude obsahovat implementaci algoritmu _Support Vector Machines_ a bude poskytovat své metody příslušnému klasifikátoru.
@@ -534,11 +572,11 @@ Bude doplněno po zpracování návrhu GUI.
 <tr><td>WaveletTransformFeatureExtraction</td><td>Jaroslav Klaus</td></tr>
 <tr><td>MatchingPursuitFeatureExtraction</td><td>Karel Šilhavý</td></tr>
 <tr><td>KNNClassifier</td><td>Vladimír Láznička</td></tr>
-<tr><td>LDAClassifier</td><td>Jaroslav Klaus</td></tr>
+<tr><td>LinearDiscriminantAnalysisClassifier</td><td>Jaroslav Klaus</td></tr>
 <tr><td>SVMClassifier</td><td>Michal Medek</td></tr>
 <tr><td>CorrelationClassifier</td><td>Karel Šilhavý</td></tr>
 <tr><td>KNearestNeighbours</td><td>Vladimír Láznička</td></tr>
-<tr><td>LinearDiscriminantAnalysis</td><td>Jaroslav Klaus</td></tr>
+<tr><td>LinearDiscriminantAnalysisAlgorithms</td><td>Jaroslav Klaus</td></tr>
 <tr><td>SupportVectorMachines</td><td>Michal Medek</td></tr>
 <tr><td>Correlation</td><td>Karel Šilhavý</td></tr>
 <tr><td>MainFrame</td><td>Vladimír Láznička</td></tr>
