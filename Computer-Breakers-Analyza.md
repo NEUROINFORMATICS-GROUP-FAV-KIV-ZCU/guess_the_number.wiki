@@ -248,6 +248,10 @@ Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozmě
 
 Metoda vracející *velikost příznakového vektoru*.
 
+* public void setWaveletName(int name)
+
+Metoda nastavující jméno waveletu.
+
 ### 4.4 Třída MatchingPursuitFeatureExtraction
 
 Třída implementující již připravené rozhraní _IFeatureExtraction_. Slouží k přípravě vektoru příznaku pomocí algoritmu *MatchingPursuit* z poskytnuté knihovny. Rozhraní stanovuje metody, které bude třída obsahovat.
@@ -307,13 +311,19 @@ Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu a
 
 #### 4.6.1 Konstruktory
 
-* Doplní se po dalším prozkoumání
+* public LinearDiscriminantAnalysisClassifier()
+
+Bezparamterický konstruktor, který vytvoří novou instanci třídy _LinearDiscriminantAnalysisAlgorithms_.
 
 #### 4.6.2 Metody
 
+* public void setFeatureExtraction(IFeatureExtraction fe)
+
+Nastavuje klasifikátoru metodu pro extrakci příznaku, kterou dostane jako parametr.
+
 * public double classify(double[][] epoch)
 
-Metoda zajišťující klasifikaci vektoru příznaku extrahovaného s předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDyscriminantAnalysis_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
+Metoda zajišťující klasifikaci vektoru příznaku extrahovaného z předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. S tímto polem se pak dále pracuje pomocí metod třídy _LinearDiscriminantAnalysisAlgorithms_, která nakonec vrátí výsledek představující **skóre daného příznaku**. Tento výsledek je pak vrácen i touto metodou.
 
 * public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
 
@@ -325,15 +335,15 @@ Metoda zpřístupňující **testovací rozhraní pro tento klasifikátor**. Vra
 
 * public void save(String file)
 
-Metoda pro uložení výsledku klasifikace do souboru.
+Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro uložení natrénovaného klasifikátoru do souboru.
 
 * public void load(String file)
 
-Metoda pro načtení dat ze souboru pro klasifikaci.
+Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro načtení dat ze souboru pro klasifikaci.
 
 * public void load(InputStream is)
 
-Metoda pro načtení dat v případě on-line použití aplikace.
+Metoda, která volá metodu třídy _LinearDiscriminantAnalysisAlgorithms_ pro načtení dat v případě on-line použití aplikace.
 
 ### 4.7 Třída SVMClassifier
 
@@ -409,11 +419,57 @@ Tato třída bude obsahovat implementaci algoritmu _Linear Discriminant Analysis
 
 #### 4.10.1 Konstruktory
 
-* Doplní se po dalším prozkoumání
+* public LinearDiscriminantAnalysisAlgorithms()
+
+Bezparametrický konstruktor pro vytvoření instance této třídy.
 
 #### 4.10.2 Metody
 
-* Doplní se po dalším prozkoumání
+* public void train(List<double[][]> input, List<Double> targets, IFeatureExtraction fe)
+
+Metoda, která volá další metody potřebné pro natrénování klasifikátoru.
+
+* public double classify(double[] featureVector)
+
+Metoda pro klasifikaci **příznakového vektoru**, která vrací **double** pravděpodobnost, a jakou je daný vektor **target** nebo **non-target**.
+
+* public void save(String file)
+
+Metoda pro uložení natrénovaných dat klasifikátoru potřebných pro klasifikaci do souboru.
+
+* public void load(String file)
+
+Metoda pro načtení natrénovaných dat klasifikátoru potřebných pro klasifikaci ze souboru.
+
+* private void init()
+
+Metoda volaná metodou **train**, která inicializuje privátní proměnné třídy potřebné pro natrénování klasifikátoru.
+
+* private int[] determineSizeOfInput()
+
+Metoda, která zjistí velikost matice s trénovacími daty.
+
+* private void createInputAndTargetMatrix(List<double[][]> input, List<Double> targets, IFeatureExtraction fe)
+
+Metoda, která z předaných parametrů vytvoří struktury potřebné k natrénování klasifikátoru.
+
+* private double[] determineClasses()
+
+Metoda, která ze struktury **targets** zjistí, jaké jsou různé cíle.
+
+* private int determineClassCount()
+
+Metoda, která zjistí, kolik je různých cílů.
+
+* private void calculateW()
+
+Metoda pro vytvoření pomocných struktur a vytvoření matice **W**, která obsahuje koeficienty _Lineární diskriminační analýzy_.
+
+* private double calculateMean(Matrix group, int i, int j)
+
+Metoda, která spočte průměr pro jeden sloupec matice, ale pouze pro ty řádky, které odpovídají právě zpracovávané třídě.
+
+* TODO
 
 ### 4.11 Třída SupportVectorMachinesAlgorithms
 Třída, která bude obsahovat implementaci algoritmu _Support Vector Machines_ a bude poskytovat své metody příslušnému klasifikátoru.
