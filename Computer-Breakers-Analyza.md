@@ -230,7 +230,13 @@ Třída implementující již připravené rozhraní _IFeatureExtraction_. Slou�
 
 #### 4.3.1 Konstruktory
 
-Žádný není specifikován (zděděný od třídy _Object_).
+* public WaveletTransformFeatureExtraction()
+
+Konstruktor, který nastaví defaultní jméno waveletu.
+
+* public WaveletTransformFeatureExtraction(int name)
+
+Nastaví jméno waveletu získané jako parametr.
 
 #### 4.3.2 Metody
 
