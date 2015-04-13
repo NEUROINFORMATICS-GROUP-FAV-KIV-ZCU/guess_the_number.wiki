@@ -11,6 +11,8 @@
 - [Časový harmonogram](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni Harmonogram-p%C5%99edpokl%C3%A1dan%C3%A9ho--str%C3%A1ven%C3%A9ho-%C4%8Dasu)
 
 - [Objektový návrh aplikace](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni-Objektova-analyza)
+
+- [Plán iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni-Pl%C3%A1n-testov%C3%A1n%C3%AD)
 ___
 
 ## Kontakty na členy týmu:
