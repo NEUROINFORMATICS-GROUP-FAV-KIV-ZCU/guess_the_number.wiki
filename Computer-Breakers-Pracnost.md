@@ -14,7 +14,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Dokument objektového návrhu</td><td>Sepsání dokumentu</td><td>2</td><td>4,5</td></tr>
 <tr><td>KNN algoritmus</td><td>Princip, možnosti implementace</td><td>2 + 3</td><td>2,0 + 6,0</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1,0</td></tr>
-<tr><td>Hilber-Huangova transformace</td><td>Implementace třídy pro extrakci příznaku</td><td>3</td><td>8,0 (in progress)</td></tr>
+<tr><td>Hilber-Huangova transformace</td><td>Implementace třídy pro extrakci příznaku</td><td>3</td><td>10,0</td></tr>
 <tr><td>KNN algoritmus</td><td>Vlastní implementace</td><td>3</td><td>6,0</td></tr>
 <tr><td>Tutoriály pro knihovnu WEKA</td><td>Použití klasifikátorů knihovny a dalších tříd</td><td>3</td><td>1,5</td></tr>
 <tr><td>Využití KNN klasifikace z knihovny WEKA</td><td>Použití implementace</td><td>3</td><td>1,5</td></tr>
