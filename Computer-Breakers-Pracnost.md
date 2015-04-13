@@ -44,7 +44,7 @@ ___
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
 <tr><td>Tvorba Ganttova diagramu</td><td>Seznámení s aplikací ganttproject a tvorba vlastního diagramu</td><td>1</td><td>1,5</td></tr>
 <tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>1,5</td></tr>
-<tr><td>Hilber-Huangova transformace</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>1,5 (in progress)</td></tr>
+<tr><td>Hilber-Huangova transformace</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>1,5</td></tr>
 <tr><td>SVM algoritmus</td><td>Princip, možnosti implementace</td><td>2</td><td>4,5</td></tr>
 <tr><td>SVM algoritmus implementace pomocí třídy ToWekaUtils na základě šablony JavaML klasifikátoru</td><td>Implementace - velmi nepřehledné, navíc se špatnými výsledky</td><td>2-3</td><td>3,5</td></tr>
 <tr><td>SVM algoritmus implementace II</td><td> WEKA klasifikátor, JavaML dataset - nemožnost serializace klasifikátoru - nelze</td><td>3</td><td>3,5</td></tr>
