@@ -49,8 +49,8 @@ Hlavními cíly této iterace je implementace klasifikačních algoritmů dle n�
 <table>
 <tr><td>0</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>10</td></tr>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička + Michal Medek</td><td>PROBÍHÁ</td><td>8</td></tr>
-<tr><td>1</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>PROBÍHÁ</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička + Michal Medek</td><td>HOTOVO</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>2</td><td>Doladění implementace algoritmů (např. zajištění snadného přístupu k metodám klasifikace pro jejich testování)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
