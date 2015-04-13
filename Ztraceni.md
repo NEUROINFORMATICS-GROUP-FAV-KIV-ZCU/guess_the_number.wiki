@@ -12,7 +12,7 @@
 
 - [Objektový návrh aplikace](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni-Objektova-analyza)
 
-- [Plán iterací](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni-Pl%C3%A1n-testov%C3%A1n%C3%AD)
+- [Plán testování](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Ztraceni-Pl%C3%A1n-testov%C3%A1n%C3%AD)
 ___
 
 ## Kontakty na členy týmu:
