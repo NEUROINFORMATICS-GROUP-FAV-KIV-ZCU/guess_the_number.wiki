@@ -47,8 +47,9 @@ ___
 <tr><td>Hilber-Huangova transformace</td><td>Způsob využití poskytnuté knihovny</td><td>2</td><td>1,5 (in progress)</td></tr>
 <tr><td>SVM algoritmus</td><td>Princip, možnosti implementace</td><td>2</td><td>4,5</td></tr>
 <tr><td>SVM algoritmus implementace pomocí třídy ToWekaUtils na základě šablony JavaML klasifikátoru</td><td>Implementace - velmi nepřehledné, navíc se špatnými výsledky</td><td>2-3</td><td>3,5</td></tr>
-<tr><td>SVM algoritmus implementace II</td><td> WEKA klasifikátor, JavaML dataset - nemožnost serializace klasifikátoru - nelze</td><td>2-3</td><td>3,5</td></tr>
-<tr><td>SVM algoritmus implementace WEKA</td><td>Implementace a tvorba datasetu WEKA</td><td>2-3</td><td>9,5</td></tr>
+<tr><td>SVM algoritmus implementace II</td><td> WEKA klasifikátor, JavaML dataset - nemožnost serializace klasifikátoru - nelze</td><td>3</td><td>3,5</td></tr>
+<tr><td>SVM algoritmus implementace WEKA</td><td>Implementace a tvorba datasetu WEKA</td><td>3</td><td>18</td></tr>
+<tr><td>KNN klasifikátor WEKA</td><td></td><td>2</td><td>1,5</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1,0</td></tr>
 </table>
 
