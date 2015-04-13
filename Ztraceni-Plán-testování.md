@@ -18,9 +18,9 @@ ___
 
 + [2.2. Testování na reálných datech](#22-testov%C3%A1n%C3%AD-na-re%C3%A1ln%C3%BDch-datech)
 
-- [2.2.1 Detekce artefaktu](#221-detekce-artefaktu)
+ - [2.2.1 Detekce artefaktu](#221-detekce-artefaktu)
 
-- [2.2.2 Vliv na funkčnost aplikace](#222-vliv-na-funk%C4%8Dnost-aplikace)
+ - [2.2.2 Vliv na funkčnost aplikace](#222-vliv-na-funk%C4%8Dnost-aplikace)
 ___
 
 Testování implementovaných metod jsme si rozdělili na dvě části. Nejprve otestujeme aplikaci pomocí jednotkových testů a poté přejdeme k praktickému testování funkčnosti a účelnosti navržených metod.
