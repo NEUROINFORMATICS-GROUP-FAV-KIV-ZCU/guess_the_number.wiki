@@ -36,7 +36,7 @@ Hlavními cíly této iterace je vyhledání dostupných informací a principů,
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Vladimír Láznička</td><td>PROBÍHÁ</td><td>4</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>HOTOVO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>10</td></tr>
-<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>PROBÍHÁ</td><td>10</td></tr>
+<tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>HOTOVO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Korelace</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Karel Šilhavý</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>10</td></tr>
 <tr><td>4</td><td>Návrh programu a sepsaní dokumentu objektové analýzy (využití informací z předchozích částí; dohodnout se na způsobu implementace; případné společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>4</td></tr>
 </table>
@@ -51,7 +51,7 @@ Hlavními cíly této iterace je implementace klasifikačních algoritmů dle n�
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
 <tr><td>1</td><td>Implementace algoritmů - <b>K Nearest Neighbours</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Vladimír Láznička + Michal Medek</td><td>HOTOVO</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Linear Discriminant Analysis</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>8</td></tr>
-<tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>PROBÍHÁ</td><td>8</td></tr>
+<tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>HOTOVO</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>2</td><td>Doladění implementace algoritmů (např. zajištění snadného přístupu k metodám klasifikace pro jejich testování)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
 <tr><td>3</td><td>Návrh způsobu testování klasifikačních algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
