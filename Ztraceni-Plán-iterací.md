@@ -38,20 +38,37 @@
 
 ## 3. iterace
 
-- implementace amplitudové metody (Jan Vampol)
+- implementace amplitudové metody (Jan Vampol-splněno)
 
-- testování amplitudové metody (Anežka Jáchymová)
+- testování amplitudové metody (Anežka Jáchymová-přesunuto do další iterace)
 
-- implementace metody korelace (Michal Veverka)
+- implementace metody korelace (Michal Veverka-splněno)
 
-- testování metody korelace (Jitka Fürbacherová)
+- testování metody korelace (Jitka Fürbacherová-přesunuto do další iterace)
 
-- implementace gradientní metody (Michal Veverka)
+- implementace gradientní metody (Michal Veverka-splněno)
 
-- testování gradientní metody (Anežka Jáchymová)
+- testování gradientní metody (Anežka Jáchymová-přesunuto do další iterace)
 
-- měření EEG signálu dalším 6 dobrovolníkům (všichni)
+- měření EEG signálu dalším 6 dobrovolníkům (všichni-splněno)
 
-- prodiskutování návrhu sjednocení online a offline dat se zadavatelem (Jan Vampol)
+- prodiskutování návrhu sjednocení online a offline dat se zadavatelem (Jan Vampol-splněno)
 
--  upgrade wiki stránek (Jitka Fürbacherová)
+- upgrade wiki stránek (Jitka Fürbacherová-splněno)
+
+
+##  4. iterace
+
+- implementace junit testů k vytvořeným metodám (Anežka Jáchymová, Jitka Fürbacherová)
+
+- ověření funkčnosti metod pro detekci artefaktů (Michal Veverka)
+
+- detailní porovnání online a offline dat (Jan Vampol)
+
+- sestavení plánu další iterace (všichni)
+
+- upgrade wiki stránek (Jitka Fürbacherová)
+
+- komunikace se zadavatelem (Jan Vampol)
+
+- naměření EEG signálu 4 dobrovolníkům (Anežka Jáchymová, Jitka Fürbacherová - splněno) 
