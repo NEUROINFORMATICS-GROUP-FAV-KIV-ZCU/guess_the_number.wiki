@@ -33,7 +33,7 @@ Hlavními cíly této iterace je vyhledání dostupných informací a principů,
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
 <tr><td>1</td><td>Průzkum kódu aktuální aplikace (společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>2</td></tr>
 <tr><td>2</td><td>Algoritmy pro předzpracování - <b>Waveletová transformace + Matching Pursuit</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Jaroslav Klaus + Karel Šilhavý</td><td>PROBÍHÁ</td><td>4</td></tr>
-<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Vladimír Láznička</td><td>PROBÍHÁ</td><td>4</td></tr>
+<tr><td>2</td><td>Algoritmy pro předzpracování - <b>Hilbert-Huangova transformace</b> (zhruba princip; zjistit, co budeme potřebovat, abychom mohli algoritmus zapojit do programu + vyřešit zapojení do programu)</td><td>Vladimír Láznička</td><td>HOTOVO</td><td>4</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>K Nearest Neighbours</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Vladimír Láznička</td><td>HOTOVO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Linear Discriminant Analysis</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>10</td></tr>
 <tr><td>3</td><td>Algoritmy pro klasifikaci - <b>Support Vector Machines</b> (princip; využití pro klasifikaci epoch; možnosti implementace)</td><td>Michal Medek</td><td>HOTOVO</td><td>10</td></tr>
@@ -54,22 +54,24 @@ Hlavními cíly této iterace je implementace klasifikačních algoritmů dle n�
 <tr><td>1</td><td>Implementace algoritmů - <b>Support Vector Machines</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Michal Medek</td><td>HOTOVO</td><td>8</td></tr>
 <tr><td>1</td><td>Implementace algoritmů - <b>Korelace</b> (implementace na základě předchozí analýzy; vytvoření potřebných programových struktur)</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>8</td></tr>
 <tr><td>2</td><td>Doladění implementace algoritmů (např. zajištění snadného přístupu k metodám klasifikace pro jejich testování)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
-<tr><td>3</td><td>Návrh způsobu testování klasifikačních algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>PROBÍHÁ</td><td>4</td></tr>
-<tr><td>4</td><td>Testování klasifikačních algoritmů a získání potřebných výsledků (případná implementace struktur, které umožní snazší otestování a získání výsledků)</td><td>všichni</td><td>NEZAHÁJENO</td><td>6</td>
+<tr><td>3</td><td>Návrh způsobu testování algoritmů a získání výsledků (případné společné sezení)</td><td>všichni</td><td>HOTOVO</td><td>4</td></tr>
+<tr><td>4</td><td>Testování algoritmů a získání potřebných výsledků</td><td>všichni</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>6</td>
 <tr><td>5</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>všichni</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>2</td></tr>
 </table>
 ___
 
 ## Iterace č. 4 (konec 28. dubna)
 
-Hlavními cíly této iterace je implementace uživatelského rozhraní, ověření správné funkčnosti a stability aplikace a vytvoření testovacího protokolu.
+Hlavními cíly této iterace je otestování efektivity a funkčnosti implementovaných algoritmů při různých nastaveních a případné úpravy. Dalším krokem je pak návrh a implementace uživatelského rozhraní, ověření správné funkčnosti a stability aplikace a vytvoření testovacího protokolu.
 
 <table>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>1</td><td>Implementace uživatelského rozhraní (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
-<tr><td>1</td><td>Příprava testovacích scénářů (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
-<tr><td>2</td><td>Otestování aplikace (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
-<tr><td>3</td><td>Vytvoření testovacího protokolu (?)</td><td>?</td><td>NEZAHÁJENO</td><td>?</td></tr>
+<tr><td>0</td><td>Testování algoritmů a získání potřebných výsledků + případné úpravy v kódu, pokud bude potřeba</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>NEZAHÁJENO</td><td>4 až 8</td>
+<tr><td>0</td><td>Sepisování výsledků do připraveného dokumentu</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>NEZAHÁJENO</td><td>1 až 2</td>
+<tr><td>1</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>Jaroslav Klaus + Vladimír Láznička</td><td>NEZAHÁJENO</td><td>3</td></tr>
+<tr><td>2</td><td>Implementace uživatelského rozhraní</td><td>Jaroslav Klaus (ostatní se mohou přidat)</td><td>NEZAHÁJENO</td><td>6</td></tr>
+<tr><td>3</td><td>Domluva ohledně testování aplikace přes vytvořené GUI</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+<tr><td>4</td><td>Otestování aplikace přes vytvořené GUI (opravy nalezených problémů)</td><td>Michal Medek + Karel Šilhavý</td><td>NEZAHÁJENO</td><td>5</td></tr>
 </table>
 ___
 
