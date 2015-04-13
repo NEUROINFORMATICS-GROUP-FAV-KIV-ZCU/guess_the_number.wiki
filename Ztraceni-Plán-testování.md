@@ -8,6 +8,20 @@ ___
 ___
 **Verze:** 1.0
 ___
+###Obsah
+
+[1. JUnit testy](#1-junit-testy)
+
+[2. Testování navržených algoritmů ](#2-testov%C3%A1n%C3%AD-navr%C5%BEen%C3%BDch-algoritm%C5%AF)
+
++ [2.1. Testování na uměle vytvořených datech](#21-testov%C3%A1n%C3%AD-na-um%C4%9Ble-vytvo%C5%99en%C3%BDch-datech)
+
++ [2.2. Testování na reálných datech](#22-testov%C3%A1n%C3%AD-na-re%C3%A1ln%C3%BDch-datech)
+
++ [2.2.1 Detekce artefaktu](#221-detekce-artefaktu)
+
++ [2.2.2 Vliv na funkčnost aplikace](#222-vliv-nafunk%C4%8Dnost-aplikace)
+___
 
 Testování implementovaných metod jsme si rozdělili na dvě části. Nejprve otestujeme aplikaci pomocí jednotkových testů a poté přejdeme k praktickému testování funkčnosti a účelnosti navržených metod.
 
