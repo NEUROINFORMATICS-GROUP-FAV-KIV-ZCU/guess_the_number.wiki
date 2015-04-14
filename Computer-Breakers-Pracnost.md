@@ -67,6 +67,6 @@ ___
 <tr><td>Matching Pursuit</td><td>Implementace třídy pro extrakci příznaku</td><td>3</td><td>2,5</td></tr>
 <tr><td>Korelace signálu</td><td>Princip, možnosti implementace</td><td>3</td><td>6,0</td></tr>
 <tr><td>Informativní schůzka se zadavatelem 13. 4.</td><td>Informace o vhodném nastavení parametrů pro MP a Korelaci</td><td>3</td><td>0,5</td></tr>
-<tr><td>Korelace signálu</td><td>Implementace</td><td>3</td><td>1,0 (in progress)</td></tr>
+<tr><td>Korelace signálu</td><td>Implementace</td><td>3</td><td>7,0</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </table>
