@@ -16,6 +16,9 @@ _Sem dávejte různé výsledky z vašich analýz a poznatky, co jste objevili b
 
 * [Návrh GUI](#n%C3%A1vrh-gui)
 
+___
+
+
 ## Obsah souboru .gitignore
 
 Obsah souboru **.gitignore** by měl být pro náš projekt takový (pokud na něco dalšího narazíme, bude to přidáno):
