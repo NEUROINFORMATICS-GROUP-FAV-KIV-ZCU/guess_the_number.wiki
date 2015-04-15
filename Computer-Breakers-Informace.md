@@ -2,6 +2,20 @@
 
 _Sem dávejte různé výsledky z vašich analýz a poznatky, co jste objevili během vývoje._
 
+##Rozcestník:
+
+* [Obsah souboru .gitignore](#obsah-souboru-gitignore)
+
+* [Detaily ke struktuře programu a vztahu mezi jednotlivými třídami](#detaily-ke-struktu%C5%99e-programu-a-vztahu-mezi-jednotliv%C3%BDmi-t%C5%99%C3%ADdami)
+
+ * [Třída MainFrame](#t%C5%99%C3%ADda-mainframe)
+
+ * [Třídy klasifikátorů](#t%C5%99%C3%ADdy-klasifik%C3%A1tor%C5%AF)
+
+ * [Třídy pro extrakci příznaku](#t%C5%99%C3%ADdy-pro-extrakci-p%C5%99%C3%ADznaku)
+
+* [Návrh GUI](#n%C3%A1vrh-gui)
+
 ## Obsah souboru .gitignore
 
 Obsah souboru **.gitignore** by měl být pro náš projekt takový (pokud na něco dalšího narazíme, bude to přidáno):
@@ -54,60 +68,6 @@ Poslední metoda - _public int getFeatureDimension()_ - pak slouží k vrácení
 
 ___
 
-## Úspěšnost klasifikace pro kombinace extraktorů příznaků a klasifikátorů
+## Návrh GUI
 
-### MLPClassifier a WaveletTransformFeatureExtraction
-* **Wavelet Coiflet 6**
-
-Úspěšnost 35.294%
-* **Wavelet Coiflet 12**
-
-Úspěšnost  35.294%
-* **Wavelet Coiflet 18**
-
-Úspěšnost 34.313%
-* **Wavelet Coiflet 24**
-
-Úspěšnost 13.725%
-* **Wavelet Coiflet 30**
-
-Úspěšnost 42.156%
-* **Wavelet Daubechies 4**
-
-Úspěšnost 35.294%
-* **Wavelet Daubechies 6**
-
-Úspěšnost 42.156%
-* **Wavelet Daubechies 8**
-
-Úspěšnost 54.901%
-* **Wavelet Daubechies 10**
-
-Úspěšnost 33.333%
-* **Wavelet Daubechies 12**
-
-Úspěšnost 40.196%
-* **Wavelet Daubechies 14**
-
-Úspěšnost 33.333%
-* **Wavelet Daubechies 16**
-
-Úspěšnost 50%
-* **Wavelet Daubechies 18**
-
-Úspěšnost 40.196%
-* **Wavelet Daubechies 20**
-
-Úspěšnost 31.372%
-* **Wavelet Haar**
-
-Úspěšnost 49.019%
-* **Wavelet Symmlet 4**
-
-Úspěšnost 47.058%
-* **Wavelet Symmlet 6**
-
-Úspěšnost 48.039%
-* **Wavelet Symmlet 8**
-
-Úspěšnost 38.235%
+Ve třídě `MainFrame` se přidělá do `MenuBar` nové `FileMenu` (např. nazvané `Settings`), ve kterém bude `MenuItem` _Feature Extractor_ a _Classifier_. Po kliknutí na jednu z položek se otevře dialogové okno s možnostmi výběru klasifikátoru nebo extraktoru a jeho parametrů. Klasifikátor a / nebo extraktor se nastaví do používaných proměnných ve třídě `MainFrame` a do nové proměnné `boolean changed` se nastaví, zda proběhla nějaká změna a tudíž je potřeba klasifikátor natrénovat.
