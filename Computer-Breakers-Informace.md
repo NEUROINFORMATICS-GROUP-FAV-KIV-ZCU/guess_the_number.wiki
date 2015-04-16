@@ -74,3 +74,9 @@ ___
 ## Návrh GUI
 
 Ve třídě `MainFrame` se přidělá do `MenuBar` nové `FileMenu` (např. nazvané `Settings`), ve kterém bude `MenuItem` _Feature Extractor_ a _Classifier_. Po kliknutí na jednu z položek se otevře dialogové okno s možnostmi výběru klasifikátoru nebo extraktoru a jeho parametrů. Klasifikátor a / nebo extraktor se nastaví do používaných proměnných ve třídě `MainFrame` a do nové proměnné `boolean changed` se nastaví, zda proběhla nějaká změna a tudíž je potřeba klasifikátor natrénovat.
+
+## Doplnění funkčnosti pro GUI (VL)
+
+Do MainFrame přidat dvě metody: _setCurrentClassifier(IERPClassifier classifier)_ a _setCurrentFeatureExtraction(IFeatureExtraction fe)_. Ty budou přepínat konkrétní algoritmy, jakmile GUI komponenta pro jejich přepínání (prostřednictvím nějaké své metody na tlačítku) pošle příkaz.
+
+Pro nastavování parametrů pro tyto algoritmy bude zapotřebí k příslušné části GUI implementovat část, která bude kontrolovat jejich **správné zadání**. Příklad - chci nastavit rozmezí vzorků, pro které budu provádět extrakci epochy - první index nesmí mít vyšší hodnotu než ten poslední. Pro nastavení parametrů se použije **parametrický konstruktor / settery implementované v jednotlivých třídách obsahující klasifikátory / extraktory**. Při změně parametrů se bude klasifikátor / extraktor zakládat znovu, je třeba jej stejně natrénovat, není tedy nutné mít pro všechno settery, když zmíněné parametry budou v kontruktoru.
