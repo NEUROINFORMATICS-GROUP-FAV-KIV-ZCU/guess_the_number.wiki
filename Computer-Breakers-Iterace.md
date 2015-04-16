@@ -66,9 +66,9 @@ Hlavními cíly této iterace je otestování efektivity a funkčnosti implement
 
 <table>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>0</td><td>Testování algoritmů a získání potřebných výsledků + případné úpravy v kódu, pokud bude potřeba</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>NEZAHÁJENO</td><td>4 až 8</td>
-<tr><td>0</td><td>Sepisování výsledků do připraveného dokumentu</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>NEZAHÁJENO</td><td>1 až 2</td>
-<tr><td>1</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>Jaroslav Klaus + Vladimír Láznička</td><td>NEZAHÁJENO</td><td>3</td></tr>
+<tr><td>0</td><td>Testování algoritmů a získání potřebných výsledků + případné úpravy v kódu, pokud bude potřeba</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>PROBÍHÁ</td><td>4 až 8</td>
+<tr><td>0</td><td>Sepisování výsledků do připraveného dokumentu</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>PROBÍHÁ</td><td>1 až 2</td>
+<tr><td>1</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>Jaroslav Klaus + Vladimír Láznička</td><td>PROBÍHÁ</td><td>3</td></tr>
 <tr><td>2</td><td>Implementace uživatelského rozhraní</td><td>Jaroslav Klaus (ostatní se mohou přidat)</td><td>NEZAHÁJENO</td><td>6</td></tr>
 <tr><td>3</td><td>Domluva ohledně testování aplikace přes vytvořené GUI</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
 <tr><td>4</td><td>Otestování aplikace přes vytvořené GUI (opravy nalezených problémů)</td><td>Michal Medek + Karel Šilhavý</td><td>NEZAHÁJENO</td><td>5</td></tr>
