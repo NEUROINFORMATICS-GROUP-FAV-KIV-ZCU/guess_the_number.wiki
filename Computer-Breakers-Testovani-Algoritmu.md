@@ -196,61 +196,61 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=8, Wavelet=Daubechies 10**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>634</td><td>53</td><td>51.9607843137255</td></tr>
+<tr><td>2</td><td>465</td><td>40</td><td>39.21568627450981</td></tr>
+<tr><td>3</td><td>632</td><td>55</td><td>53.92156862745098</td></tr>
+<tr><td>4</td><td>324</td><td>23</td><td>22.54901960784314</td></tr>
+<tr><td>5</td><td>542</td><td>48</td><td>47.05882352941176</td></tr>
 </table>
 
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=9, Wavelet=Daubechies 12**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>507</td><td>42</td><td>41.17647058823529</td></tr>
+<tr><td>2</td><td>396</td><td>30</td><td>29.411764705882355</td></tr>
+<tr><td>3</td><td>577</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>4</td><td>269</td><td>19</td><td>18.627450980392158</td></tr>
+<tr><td>5</td><td>233</td><td>17</td><td>16.666666666666664</td></tr>
 </table>
 
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=10, Wavelet=Daubechies 14**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>494</td><td>40</td><td>39.21568627450981</td></tr>
+<tr><td>2</td><td>419</td><td>34</td><td>33.33333333333333</td></tr>
+<tr><td>3</td><td>428</td><td>33</td><td>32.35294117647059</td></tr>
+<tr><td>4</td><td>558</td><td>47</td><td>46.07843137254902</td></tr>
+<tr><td>5</td><td>470</td><td>36</td><td>35.294117647058826</td></tr>
 </table>
 
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=11, Wavelet=Daubechies 16**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>169</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>2</td><td>314</td><td>23</td><td>22.54901960784314</td></tr>
+<tr><td>3</td><td>279</td><td>18</td><td>17.647058823529413</td></tr>
+<tr><td>4</td><td>182</td><td>9</td><td>8.823529411764707</td></tr>
+<tr><td>5</td><td>454</td><td>34</td><td>33.33333333333333</td></tr>
 </table>
 
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=12, Wavelet=Daubechies 18**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>542</td><td>48</td><td>47.05882352941176</td></tr>
+<tr><td>2</td><td>475</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>3</td><td>629</td><td>54</td><td>52.94117647058824</td></tr>
+<tr><td>4</td><td>587</td><td>50</td><td>49.01960784313725</td></tr>
+<tr><td>5</td><td>500</td><td>40</td><td>39.21568627450981</td></tr>
 </table>
 
 1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=13, Wavelet=Daubechies 20**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>466</td><td>39</td><td>38.23529411764706</td></tr>
+<tr><td>2</td><td>597</td><td>50</td><td>49.01960784313725</td></tr>
+<tr><td>3</td><td>524</td><td>44</td><td>43.13725490196079</td></tr>
+<tr><td>4</td><td>564</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>5</td><td>568</td><td>47</td><td>46.07843137254902</td></tr>
 </table>
 
 * Shrnutí:
