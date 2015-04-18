@@ -22,6 +22,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Příprava na testování algoritmů</td><td>Počáteční sepsání dokumentu testování, referenční testování defaultního nastavení</td><td>3</td><td>3,0</td></tr>
 <tr><td>Domluva a zápis úkolů na 4. iteraci</td><td>-</td><td>3</td><td>1,0</td></tr>
 <tr><td>Návrh GUI</td><td>Spojení prvků GUI s jednotlivými funkcemi programu</td><td>4</td><td>1,5</td></tr>
+<tr><td>Testování extrakce přes WT</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>4</td><td>1,5 (in progress)</td></tr>
 </table>
 
 ___
