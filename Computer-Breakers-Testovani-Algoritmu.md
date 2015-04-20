@@ -253,7 +253,76 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 <tr><td>5</td><td>568</td><td>47</td><td>46.07843137254902</td></tr>
 </table>
 
-* Shrnutí:
+* __Shrnutí:__ Nejlépe se jeví použití waveletu **Coiflet 24**. Tento wavelet se nadále testuje s různým podvzorkováním, vynecháním prvních vzorků a množství vzorků.
+
+**Podvzorkování**
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>454</td><td>34</td><td>33.33333333333333</td></tr>
+<tr><td>2</td><td>447</td><td>36</td><td>35.294117647058826</td></tr>
+<tr><td>3</td><td>446</td><td>35</td><td>34.31372549019608</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>658</td><td>57</td><td>55.88235294117647</td></tr>
+<tr><td>2</td><td>610</td><td>52</td><td>50.98039215686274</td></tr>
+<tr><td>3</td><td>524</td><td>41</td><td>40.19607843137255</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 16, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>695</td><td>59</td><td>57.84313725490197</td></tr>
+<tr><td>2</td><td>506</td><td>42</td><td>41.17647058823529</td></tr>
+<tr><td>3</td><td>600</td><td>50</td><td>49.01960784313725</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 32, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>619</td><td>51</td><td>50.0</td></tr>
+<tr><td>2</td><td>509</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>3</td><td>734</td><td>66</td><td>64.70588235294117</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 64, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>646</td><td>54</td><td>52.94117647058824</td></tr>
+<tr><td>2</td><td>596</td><td>50</td><td>49.01960784313725</td></tr>
+<tr><td>3</td><td>672</td><td>58</td><td>56.86274509803921</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 128, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>692</td><td>60</td><td>58.82352941176471</td></tr>
+<tr><td>2</td><td>653</td><td>60</td><td>58.82352941176471</td></tr>
+<tr><td>3</td><td>637</td><td>58</td><td>56.86274509803921</td></tr>
+</table>
+
+2. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 256, SKIP_SAMPLES = 0
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>613</td><td>51</td><td>50.0</td></tr>
+<tr><td>2</td><td>665</td><td>59</td><td>57.84313725490197</td></tr>
+<tr><td>3</td><td>662</td><td>59</td><td>57.84313725490197</td></tr>
+</table>
+
+**Vynechání prvních vzorků**
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 100
 
 ### 4.2 Matching Pursuit
 
