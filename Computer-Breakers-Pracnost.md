@@ -37,7 +37,8 @@ ___
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1</td></tr>
 <tr><td>LDA</td><td>Základní seznámení</td><td>2</td><td>1</td></tr>
 <tr><td>LDA - mllib</td><td>Hledání knihovny + Zkoumání knihovny a algoritmu + Přizpůsobení knihovny (velký trénovací soubor, pomalá klasifikace, 19% přesnost = nefunguje)</td><td>3</td><td>6</td></tr>
-<tr><td>LDA</td><td>Implementace</td><td>3</td><td>9 (in progress)</td></tr>
+<tr><td>LDA</td><td>Implementace podle programu pro MatLab</td><td>3</td><td>9</td></tr>
+<tr><td>GUI</td><td>Implementace GUI pro nastavování klasifikátorů a extraktorů a jejich parametrů</td><td>4</td><td>5 (in progress)</td></tr>
 </table>
 
 ___
