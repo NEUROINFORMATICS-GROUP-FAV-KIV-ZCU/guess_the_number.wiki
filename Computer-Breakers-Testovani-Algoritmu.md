@@ -315,14 +315,127 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 
 **Vynechání prvních vzorků**
 
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 100
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>178</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>2</td><td>152</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>3</td><td>136</td><td>9</td><td>8.823529411764707</td></tr>
 </table>
 
-1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 100
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 4, SKIP_SAMPLES = 100
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>269</td><td>19</td><td>18.627450980392158</td></tr>
+<tr><td>2</td><td>290</td><td>18</td><td>17.647058823529413</td></tr>
+<tr><td>3</td><td>278</td><td>20</td><td>19.607843137254903</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 32, SKIP_SAMPLES = 100
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>181</td><td>9</td><td>8.823529411764707</td></tr>
+<tr><td>2</td><td>151</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>3</td><td>372</td><td>26</td><td>25.49019607843137</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 128, SKIP_SAMPLES = 100
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>95</td><td>4</td><td>3.9215686274509802</td></tr>
+<tr><td>2</td><td>100</td><td>7</td><td>6.862745098039216</td></tr>
+<tr><td>3</td><td>139</td><td>8</td><td>7.8431372549019605</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 150
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>85</td><td>4</td><td>3.9215686274509802</td></tr>
+<tr><td>2</td><td>82</td><td>3</td><td>2.941176470588235</td></tr>
+<tr><td>3</td><td>96</td><td>4</td><td>3.9215686274509802</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 4, SKIP_SAMPLES = 150
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>54</td><td>2</td><td>1.9607843137254901</td></tr>
+<tr><td>2</td><td>134</td><td>8</td><td>7.8431372549019605</td></tr>
+<tr><td>3</td><td>109</td><td>9</td><td>8.823529411764707</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 32, SKIP_SAMPLES = 150
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>178</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>2</td><td>193</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>3</td><td>170</td><td>11</td><td>10.784313725490197</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 128, SKIP_SAMPLES = 150
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>204</td><td>15</td><td>14.705882352941178</td></tr>
+<tr><td>2</td><td>129</td><td>6</td><td>5.88235294117647</td></tr>
+<tr><td>3</td><td>156</td><td>9</td><td>8.823529411764707</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 200
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>64</td><td>4</td><td>3.9215686274509802</td></tr>
+<tr><td>2</td><td>61</td><td>3</td><td>2.941176470588235</td></tr>
+<tr><td>3</td><td>68</td><td>4</td><td>3.9215686274509802</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 4, SKIP_SAMPLES = 200
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>208</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>2</td><td>237</td><td>19</td><td>18.627450980392158</td></tr>
+<tr><td>3</td><td>246</td><td>18</td><td>17.647058823529413</td></tr>
+</table>
+
+1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 32, SKIP_SAMPLES = 200
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>151</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>2</td><td>214</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>3</td><td>168</td><td>12</td><td>11.76470588235294</td></tr>
+</table>
+
+**Vynechání prvních 300 vzorků a poloviční velikost epochy**
+
+1. EPOCH_SIZE = 256, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 300
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>86</td><td>6</td><td>5.88235294117647</td></tr>
+<tr><td>2</td><td>156</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>3</td><td>145</td><td>9</td><td>8.823529411764707</td></tr>
+</table>
+
+1. EPOCH_SIZE = 256, DOWN_SMPL_FACTOR = 4, SKIP_SAMPLES = 300
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>191</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>2</td><td>179</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>3</td><td>175</td><td>8</td><td>7.8431372549019605</td></tr>
+</table>
+
+1. EPOCH_SIZE = 256, DOWN_SMPL_FACTOR = 16, SKIP_SAMPLES = 300
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>201</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>2</td><td>158</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>3</td><td>157</td><td>10</td><td>9.803921568627452</td></tr>
+</table>
+
+1. EPOCH_SIZE = 256, DOWN_SMPL_FACTOR = 64, SKIP_SAMPLES = 300
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>153</td><td>7</td><td>6.862745098039216</td></tr>
+<tr><td>2</td><td>136</td><td>8</td><td>7.8431372549019605</td></tr>
+<tr><td>3</td><td>208</td><td>13</td><td>12.745098039215685</td></tr>
+</table>
 
 ### 4.2 Matching Pursuit
 
