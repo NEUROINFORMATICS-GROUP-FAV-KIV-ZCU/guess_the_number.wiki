@@ -313,6 +313,8 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 <tr><td>3</td><td>662</td><td>59</td><td>57.84313725490197</td></tr>
 </table>
 
+* __Shrnutí:__ Nejlépe vycházelo podvzorkování 32 a 128
+
 **Vynechání prvních vzorků**
 
 1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 100
@@ -403,6 +405,8 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 <tr><td>3</td><td>168</td><td>12</td><td>11.76470588235294</td></tr>
 </table>
 
+* __Shrnutí:__ Nejlépe vycházelo vynechání 100 prvních vzorků a podvzorkování 128, ale výsledky nedosahovaly hodnot, jako předchozí měření.
+
 **Vynechání prvních 300 vzorků a poloviční velikost epochy**
 
 1. EPOCH_SIZE = 256, DOWN_SMPL_FACTOR = 2, SKIP_SAMPLES = 300
@@ -436,6 +440,8 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 <tr><td>2</td><td>136</td><td>8</td><td>7.8431372549019605</td></tr>
 <tr><td>3</td><td>208</td><td>13</td><td>12.745098039215685</td></tr>
 </table>
+
+* __Shrnutí:__ Nejlépe vycházelo nastavení na poloviční epochu, podvzorkování 16 a vynechání 300 prvních vzorků, ale výsledky nedosahovaly hodnot, jako předchozí měření.
 
 ### 4.2 Matching Pursuit
 
