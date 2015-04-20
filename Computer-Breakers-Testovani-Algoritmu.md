@@ -408,9 +408,9 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 1. EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 128, SKIP_SAMPLES = 200
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>104</td><td>4</td><td>3.9215686274509802</td></tr>
-<tr><td>2</td><td>90</td><td>4</td><td>3.9215686274509802</td></tr>
-<tr><td>3</td><td>204</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>1</td><td>236</td><td>16</td><td>15.686274509803921</td></tr>
+<tr><td>2</td><td>209</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>3</td><td>218</td><td>16</td><td>15.686274509803921</td></tr>
 </table>
 
 * __Shrnutí:__ Nejlépe vycházelo vynechání 100 prvních vzorků a podvzorkování 128, ale výsledky nedosahovaly hodnot, jako předchozí měření.
