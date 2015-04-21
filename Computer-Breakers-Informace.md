@@ -80,3 +80,32 @@ Ve třídě `MainFrame` se přidělá do `MenuBar` nové `FileMenu` (např. nazv
 Do MainFrame přidat dvě metody: _setCurrentClassifier(IERPClassifier classifier)_ a _setCurrentFeatureExtraction(IFeatureExtraction fe)_. Ty budou přepínat konkrétní algoritmy, jakmile GUI komponenta pro jejich přepínání (prostřednictvím nějaké své metody na tlačítku) pošle příkaz.
 
 Pro nastavování parametrů pro tyto algoritmy bude zapotřebí k příslušné části GUI implementovat část, která bude kontrolovat jejich **správné zadání**. Příklad - chci nastavit rozmezí vzorků, pro které budu provádět extrakci epochy - první index nesmí mít vyšší hodnotu než ten poslední. Pro nastavení parametrů se použije **parametrický konstruktor / settery implementované v jednotlivých třídách obsahující klasifikátory / extraktory**. Při změně parametrů se bude klasifikátor / extraktor zakládat znovu, je třeba jej stejně natrénovat, není tedy nutné mít pro všechno settery, když zmíněné parametry budou v kontruktoru.
+
+
+## Nastavovací parametry pro GUI
+
+### HHTFeatureExtraction
+
+* _minSample_: přes setter _public void setMinSample(int minSample)_; vrací _IllegalArgumentException_, pokud není v intervalu [ 0, EPOCH_SIZE ]
+
+* _maxSample_: přes setter _public void setMaxSample(int maxSample)_; vrací _IllegalArgumentException_, pokud není v intervalu [ 0, EPOCH_SIZE ]
+
+Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **minSample < maxSample**
+
+* _sampleWindowSize_: přes setter _public void setSampleWindowSize(int sampleWindowSize)_; vrací _IllegalArgumentException_, pokud není v intervalu ( 0, EPOCH_SIZE ]
+
+* _sampleWindowShift_: přes setter _public void setSampleWindowShift(int sampleWindowShift)_; vrací _IllegalArgumentException_, pokud není v intervalu ( 0, EPOCH_SIZE )
+
+Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **sampleWindowShift <= sampleWindowSize**
+
+* _amplitudeThreshold_: přes setter _public void setAmplitudeThreshold(double amplitudeThreshold)_; nevrací žádnou vyjímku
+
+* _minFreq_: přes setter _public void setMinFreq(double minFreq)_; vrací IllegalArgumentException při hodnotě <= 0.0
+
+* _maxFreq_: přes setter _public void setMaxFreq(double minFreq)_; vrací IllegalArgumentException při hodnotě <= 0.0
+
+Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **minFreq <= maxFreq**
+
+### KNNClassifier
+
+* _k_cnt_: přes konstruktor _public KNNClassifier(int k)_; mělo by se vkládat vždycky alespoň 1
