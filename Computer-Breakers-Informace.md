@@ -108,7 +108,7 @@ Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **mi
 
 Pozn.: dodatečně je třeba zajistit, aby platilo **(maxSample - minSample) <= EPOCH_SIZE**, **sampleWindowSize <= (maxSample - minSample)** a **minSample >= SKIP_SAMPLES**
 
-* _typeOfFeatures_: přes setter setTypeOfFeatures(int typeOfFeatures); jako hodnoty jsou tam na to připraveny public konstanty AMPLITUDE_FEATURES a FREQUENCY_FEATURES, je třeba zajistit, aby nešly volit jiné (třeba přes výběrový seznam)
+* _typeOfFeatures_: přes setter _setTypeOfFeatures(int typeOfFeatures)_; jako hodnoty jsou tam na to připraveny **public** konstanty _AMPLITUDE_FEATURES_ a _FREQUENCY_FEATURES_, je třeba zajistit, aby nešly volit jiné (třeba přes výběrový seznam)
 
 ### KNNClassifier
 
