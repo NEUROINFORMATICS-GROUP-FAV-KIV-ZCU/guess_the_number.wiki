@@ -113,144 +113,184 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 
 **Výsledky měření:**
 
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=0, Wavelet=Coiflet 6**
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=0, Wavelet=Coiflet 6**
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>657</td><td>58</td><td>56.86274509803921</td></tr>
+<tr><td>1</td><td>459</td><td>36</td><td>35.294117647058826</td></tr>
+<tr><td>2</td><td>295</td><td>21</td><td>20.588235294117645</td></tr>
+<tr><td>3</td><td>408</td><td>32</td><td>31.372549019607842</td></tr>
+<tr><td>4</td><td>490</td><td>39</td><td>38.23529411764706</td></tr>
+<tr><td>5</td><td>167</td><td>11</td><td>10.784313725490197</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=1, Wavelet=Coiflet 12**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>677</td><td>57</td><td>55.88235294117647</td></tr>
+<tr><td>2</td><td>498</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>3</td><td>340</td><td>24</td><td>23.52941176470588</td></tr>
+<tr><td>4</td><td>513</td><td>42</td><td>41.17647058823529</td></tr>
+<tr><td>5</td><td>428</td><td>36</td><td>35.294117647058826</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=2, Wavelet=Coiflet 18**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>595</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>2</td><td>673</td><td>59</td><td>57.84313725490197</td></tr>
+<tr><td>3</td><td>614</td><td>51</td><td>50.0</td></tr>
+<tr><td>4</td><td>449</td><td>37</td><td>36.27450980392157</td></tr>
+<tr><td>5</td><td>651</td><td>56</td><td>54.90196078431373</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=3, Wavelet=Coiflet 24**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>520</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>2</td><td>553</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>3</td><td>313</td><td>26</td><td>25.49019607843137</td></tr>
+<tr><td>4</td><td>567</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>5</td><td>701</td><td>60</td><td>58.82352941176471</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=4, Wavelet=Coiflet 30**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>644</td><td>53</td><td>51.9607843137255</td></tr>
+<tr><td>2</td><td>344</td><td>28</td><td>27.450980392156865</td></tr>
+<tr><td>3</td><td>481</td><td>37</td><td>36.27450980392157</td></tr>
+<tr><td>4</td><td>446</td><td>34</td><td>33.33333333333333</td></tr>
+<tr><td>5</td><td>564</td><td>41</td><td>40.19607843137255</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=5, Wavelet=Daubechies 4**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>165</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>2</td><td>437</td><td>36</td><td>35.294117647058826</td></tr>
+<tr><td>3</td><td>464</td><td>37</td><td>36.27450980392157</td></tr>
+<tr><td>4</td><td>385</td><td>29</td><td>28.431372549019606</td></tr>
+<tr><td>5</td><td>744</td><td>68</td><td>66.66666666666666</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=6, Wavelet=Daubechies 6**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>335</td><td>23</td><td>22.54901960784314</td></tr>
+<tr><td>2</td><td>339</td><td>25</td><td>24.509803921568626</td></tr>
+<tr><td>3</td><td>198</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>4</td><td>300</td><td>22</td><td>21.568627450980394</td></tr>
+<tr><td>5</td><td>366</td><td>28</td><td>27.450980392156865</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=7, Wavelet=Daubechies 8**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>550</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>2</td><td>505</td><td>42</td><td>41.17647058823529</td></tr>
+<tr><td>3</td><td>232</td><td>16</td><td>15.686274509803921</td></tr>
+<tr><td>4</td><td>315</td><td>22</td><td>21.568627450980394</td></tr>
+<tr><td>5</td><td>248</td><td>14</td><td>13.725490196078432</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=8, Wavelet=Daubechies 10**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>469</td><td>39</td><td>38.23529411764706</td></tr>
+<tr><td>2</td><td>488</td><td>37</td><td>36.27450980392157</td></tr>
+<tr><td>3</td><td>437</td><td>34</td><td>33.33333333333333</td></tr>
+<tr><td>4</td><td>359</td><td>27</td><td>26.47058823529412</td></tr>
+<tr><td>5</td><td>209</td><td>14</td><td>13.725490196078432</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=9, Wavelet=Daubechies 12**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>323</td><td>23</td><td>22.54901960784314</td></tr>
+<tr><td>2</td><td>588</td><td>50</td><td>49.01960784313725</td></tr>
+<tr><td>3</td><td>311</td><td>22</td><td>21.568627450980394</td></tr>
+<tr><td>4</td><td>414</td><td>30</td><td>29.411764705882355</td></tr>
+<tr><td>5</td><td>602</td><td>48</td><td>47.05882352941176</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=10, Wavelet=Daubechies 14**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>364</td><td>25</td><td>24.509803921568626</td></tr>
+<tr><td>2</td><td>534</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>3</td><td>429</td><td>35</td><td>34.31372549019608</td></tr>
+<tr><td>4</td><td>419</td><td>35</td><td>34.31372549019608</td></tr>
+<tr><td>5</td><td>321</td><td>24</td><td>23.52941176470588</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=11, Wavelet=Daubechies 16**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>402</td><td>32</td><td>31.372549019607842</td></tr>
+<tr><td>2</td><td>377</td><td>31</td><td>30.392156862745097</td></tr>
+<tr><td>3</td><td>566</td><td>48</td><td>47.05882352941176</td></tr>
+<tr><td>4</td><td>378</td><td>29</td><td>28.431372549019606</td></tr>
+<tr><td>5</td><td>404</td><td>29</td><td>28.431372549019606</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=12, Wavelet=Daubechies 18**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>605</td><td>51</td><td>50.0</td></tr>
+<tr><td>2</td><td>662</td><td>58</td><td>56.86274509803921</td></tr>
+<tr><td>3</td><td>265</td><td>17</td><td>16.666666666666664</td></tr>
+<tr><td>4</td><td>153</td><td>9</td><td>8.823529411764707</td></tr>
+<tr><td>5</td><td>307</td><td>23</td><td>22.54901960784314</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=13, Wavelet=Daubechies 20**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>402</td><td>29</td><td>28.431372549019606</td></tr>
+<tr><td>2</td><td>403</td><td>33</td><td>32.35294117647059</td></tr>
+<tr><td>3</td><td>590</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>4</td><td>487</td><td>39</td><td>38.23529411764706</td></tr>
+<tr><td>5</td><td>483</td><td>40</td><td>39.21568627450981</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=14**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>646</td><td>58</td><td>56.86274509803921</td></tr>
+<tr><td>2</td><td>354</td><td>27</td><td>26.47058823529412</td></tr>
+<tr><td>3</td><td>586</td><td>52</td><td>50.98039215686274</td></tr>
+<tr><td>4</td><td>489</td><td>40</td><td>39.21568627450981</td></tr>
+<tr><td>5</td><td>528</td><td>47</td><td>46.07843137254902</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=15**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>330</td><td>24</td><td>23.52941176470588</td></tr>
+<tr><td>2</td><td>430</td><td>34</td><td>33.33333333333333</td></tr>
+<tr><td>3</td><td>367</td><td>31</td><td>30.392156862745097</td></tr>
+<tr><td>4</td><td>248</td><td>17</td><td>16.666666666666664</td></tr>
+<tr><td>5</td><td>448</td><td>35</td><td>34.31372549019608</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=16**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>333</td><td>23</td><td>22.54901960784314</td></tr>
+<tr><td>2</td><td>403</td><td>30</td><td>29.411764705882355</td></tr>
+<tr><td>3</td><td>439</td><td>38</td><td>37.254901960784316</td></tr>
+<tr><td>4</td><td>375</td><td>27</td><td>26.47058823529412</td></tr>
+<tr><td>5</td><td>219</td><td>12</td><td>11.76470588235294</td></tr>
+</table>
+
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR=1, FEATURE_SIZE = 32, **NAME=17**
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>344</td><td>27</td><td>26.47058823529412</td></tr>
 <tr><td>2</td><td>581</td><td>51</td><td>50.0</td></tr>
-<tr><td>3</td><td>548</td><td>44</td><td>43.13725490196079</td></tr>
-<tr><td>4</td><td>310</td><td>24</td><td>23.52941176470588</td></tr>
-<tr><td>5</td><td>284</td><td>22</td><td>21.568627450980394</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=1, Wavelet=Coiflet 12**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>529</td><td>45</td><td>44.11764705882353</td></tr>
-<tr><td>2</td><td>625</td><td>56</td><td>54.90196078431373</td></tr>
-<tr><td>3</td><td>604</td><td>53</td><td>51.9607843137255</td></tr>
-<tr><td>4</td><td>568</td><td>51</td><td>50.0</td></tr>
-<tr><td>5</td><td>304</td><td>22</td><td>21.568627450980394</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=2, Wavelet=Coiflet 18**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>230</td><td>15</td><td>14.705882352941178</td></tr>
-<tr><td>2</td><td>607</td><td>51</td><td>50.0</td></tr>
-<tr><td>3</td><td>275</td><td>16</td><td>15.686274509803921</td></tr>
-<tr><td>4</td><td>233</td><td>12</td><td>11.76470588235294</td></tr>
-<tr><td>5</td><td>567</td><td>45</td><td>44.11764705882353</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=3, Wavelet=Coiflet 24**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>603</td><td>51</td><td>50.0</td></tr>
-<tr><td>2</td><td>630</td><td>56</td><td>54.90196078431373</td></tr>
-<tr><td>3</td><td>630</td><td>56</td><td>54.90196078431373</td></tr>
-<tr><td>4</td><td>610</td><td>51</td><td>50.0</td></tr>
-<tr><td>5</td><td>637</td><td>55</td><td>53.92156862745098</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=4, Wavelet=Coiflet 30**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>531</td><td>43</td><td>42.15686274509804</td></tr>
-<tr><td>2</td><td>529</td><td>45</td><td>44.11764705882353</td></tr>
-<tr><td>3</td><td>408</td><td>28</td><td>27.450980392156865</td></tr>
-<tr><td>4</td><td>280</td><td>18</td><td>17.647058823529413</td></tr>
-<tr><td>5</td><td>625</td><td>56</td><td>54.90196078431373</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=5, Wavelet=Daubechies 4**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>227</td><td>13</td><td>12.745098039215685</td></tr>
-<tr><td>2</td><td>131</td><td>8</td><td>7.8431372549019605</td></tr>
-<tr><td>3</td><td>98</td><td>7</td><td>6.862745098039216</td></tr>
-<tr><td>4</td><td>167</td><td>9</td><td>8.823529411764707</td></tr>
-<tr><td>5</td><td>89</td><td>6</td><td>5.88235294117647</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=6, Wavelet=Daubechies 6**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>171</td><td>12</td><td>11.76470588235294</td></tr>
-<tr><td>2</td><td>348</td><td>24</td><td>23.52941176470588</td></tr>
-<tr><td>3</td><td>234</td><td>14</td><td>13.725490196078432</td></tr>
-<tr><td>4</td><td>176</td><td>10</td><td>9.803921568627452</td></tr>
-<tr><td>5</td><td>245</td><td>17</td><td>16.666666666666664</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=7, Wavelet=Daubechies 8**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>233</td><td>17</td><td>16.666666666666664</td></tr>
-<tr><td>2</td><td>177</td><td>11</td><td>10.784313725490197</td></tr>
-<tr><td>3</td><td>245</td><td>17</td><td>16.666666666666664</td></tr>
-<tr><td>4</td><td>308</td><td>21</td><td>20.588235294117645</td></tr>
-<tr><td>5</td><td>208</td><td>14</td><td>13.725490196078432</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=8, Wavelet=Daubechies 10**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>634</td><td>53</td><td>51.9607843137255</td></tr>
-<tr><td>2</td><td>465</td><td>40</td><td>39.21568627450981</td></tr>
-<tr><td>3</td><td>632</td><td>55</td><td>53.92156862745098</td></tr>
-<tr><td>4</td><td>324</td><td>23</td><td>22.54901960784314</td></tr>
-<tr><td>5</td><td>542</td><td>48</td><td>47.05882352941176</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=9, Wavelet=Daubechies 12**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>507</td><td>42</td><td>41.17647058823529</td></tr>
-<tr><td>2</td><td>396</td><td>30</td><td>29.411764705882355</td></tr>
-<tr><td>3</td><td>577</td><td>49</td><td>48.03921568627451</td></tr>
-<tr><td>4</td><td>269</td><td>19</td><td>18.627450980392158</td></tr>
-<tr><td>5</td><td>233</td><td>17</td><td>16.666666666666664</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=10, Wavelet=Daubechies 14**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>494</td><td>40</td><td>39.21568627450981</td></tr>
-<tr><td>2</td><td>419</td><td>34</td><td>33.33333333333333</td></tr>
-<tr><td>3</td><td>428</td><td>33</td><td>32.35294117647059</td></tr>
-<tr><td>4</td><td>558</td><td>47</td><td>46.07843137254902</td></tr>
-<tr><td>5</td><td>470</td><td>36</td><td>35.294117647058826</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=11, Wavelet=Daubechies 16**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>169</td><td>12</td><td>11.76470588235294</td></tr>
-<tr><td>2</td><td>314</td><td>23</td><td>22.54901960784314</td></tr>
-<tr><td>3</td><td>279</td><td>18</td><td>17.647058823529413</td></tr>
-<tr><td>4</td><td>182</td><td>9</td><td>8.823529411764707</td></tr>
-<tr><td>5</td><td>454</td><td>34</td><td>33.33333333333333</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=12, Wavelet=Daubechies 18**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>542</td><td>48</td><td>47.05882352941176</td></tr>
-<tr><td>2</td><td>475</td><td>41</td><td>40.19607843137255</td></tr>
-<tr><td>3</td><td>629</td><td>54</td><td>52.94117647058824</td></tr>
-<tr><td>4</td><td>587</td><td>50</td><td>49.01960784313725</td></tr>
-<tr><td>5</td><td>500</td><td>40</td><td>39.21568627450981</td></tr>
-</table>
-
-1. EPOCH_SIZE=512, SKIP_SAMPLES=0, DOWN_SMPL_FACTOR=4, **NAME=13, Wavelet=Daubechies 20**
-<table>
-<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>466</td><td>39</td><td>38.23529411764706</td></tr>
-<tr><td>2</td><td>597</td><td>50</td><td>49.01960784313725</td></tr>
-<tr><td>3</td><td>524</td><td>44</td><td>43.13725490196079</td></tr>
-<tr><td>4</td><td>564</td><td>49</td><td>48.03921568627451</td></tr>
-<tr><td>5</td><td>568</td><td>47</td><td>46.07843137254902</td></tr>
+<tr><td>3</td><td>513</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>4</td><td>245</td><td>15</td><td>14.705882352941178</td></tr>
+<tr><td>5</td><td>464</td><td>37</td><td>36.27450980392157</td></tr>
 </table>
 
 * __Shrnutí:__ Nejlépe se jeví použití waveletu **Coiflet 24**. Tento wavelet se nadále testuje s různým podvzorkováním, vynecháním prvních vzorků a množství vzorků.
