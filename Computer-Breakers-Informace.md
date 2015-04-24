@@ -86,17 +86,11 @@ Pro nastavování parametrů pro tyto algoritmy bude zapotřebí k příslušné
 
 ### HHTFeatureExtraction
 
-* _minSample_: přes setter _public void setMinSample(int minSample)_; vrací _IllegalArgumentException_, pokud není v intervalu [ 0, EPOCH_SIZE ]
+* _sampleWindowSize_: přes setter _public void setSampleWindowSize(int sampleWindowSize)_; vrací _IllegalArgumentException_, pokud je <= 0
 
-* _maxSample_: přes setter _public void setMaxSample(int maxSample)_; vrací _IllegalArgumentException_, pokud není v intervalu [ 0, EPOCH_SIZE ]
+* _sampleWindowShift_: přes setter _public void setSampleWindowShift(int sampleWindowShift)_; vrací _IllegalArgumentException_, pokud je <= 0
 
-Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **minSample < maxSample**
-
-* _sampleWindowSize_: přes setter _public void setSampleWindowSize(int sampleWindowSize)_; vrací _IllegalArgumentException_, pokud není v intervalu ( 0, EPOCH_SIZE ]
-
-* _sampleWindowShift_: přes setter _public void setSampleWindowShift(int sampleWindowShift)_; vrací _IllegalArgumentException_, pokud není v intervalu ( 0, EPOCH_SIZE )
-
-Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **sampleWindowShift <= sampleWindowSize**
+Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **sampleWindowShift <= sampleWindowSize** a taky aby obojí bylo <=EPOCH_SIZE
 
 * _amplitudeThreshold_: přes setter _public void setAmplitudeThreshold(double amplitudeThreshold)_; nevrací žádnou vyjímku
 
@@ -105,8 +99,6 @@ Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **sa
 * _maxFreq_: přes setter _public void setMaxFreq(double minFreq)_; vrací IllegalArgumentException při hodnotě <= 0.0
 
 Pozn.: je třeba zajistit, aby platilo vždy (než se zavolají ty settery) **minFreq <= maxFreq**
-
-Pozn.: dodatečně je třeba zajistit, aby platilo **(maxSample - minSample) <= EPOCH_SIZE**, **sampleWindowSize <= (maxSample - minSample)** a **minSample >= SKIP_SAMPLES**
 
 * _typeOfFeatures_: přes setter _setTypeOfFeatures(int typeOfFeatures)_; jako hodnoty jsou tam na to připraveny **public** konstanty _AMPLITUDE_FEATURES_ a _FREQUENCY_FEATURES_, je třeba zajistit, aby nešly volit jiné (třeba přes výběrový seznam)
 
