@@ -59,17 +59,17 @@
 
 ##  4. iterace
 
-- implementace junit testů k vytvořeným metodám (Anežka Jáchymová, Jitka Fürbacherová)
+- implementace junit testů k vytvořeným metodám (Anežka Jáchymová, Jitka Fürbacherová - splněno)
 
-- ověření funkčnosti metod pro detekci artefaktů (Michal Veverka)
+- ověření funkčnosti metod pro detekci artefaktů (Michal Veverka - splněno)
 
-- detailní porovnání online a offline dat (Jan Vampol)
+- detailní porovnání online a offline dat (Jan Vampol - splněno)
 
-- sestavení plánu další iterace (všichni)
+- sestavení plánu další iterace (všichni - splněno)
 
-- upgrade wiki stránek (Jitka Fürbacherová)
+- upgrade wiki stránek (Jitka Fürbacherová - splněno)
 
-- komunikace se zadavatelem (Jan Vampol)
+- komunikace se zadavatelem (Jan Vampol - splněno)
 
 - naměření EEG signálu 4 dobrovolníkům (Anežka Jáchymová, Jitka Fürbacherová - splněno) 
 
