@@ -404,7 +404,8 @@ Následuje nastavení **poloviční velikosti epochy** (256 vzorků) s **různý
 <tr><td>3</td><td>178</td><td>10</td><td>9.803921568627452</td></tr>
 </table>
 
-* _Shrnutí_:
+**_Shrnutí_**:
+
 Výsledky měření při použití Hilbert-Huangovy transformace dopadly silně pod očekávání v zásadě **okolo úrovně náhody**. To může být způsobeno **nevhodností vytvářených příznaků pro následný způsob klasifikace** nebo **nevhodným použitím poskytnuté knihovny** (navzdory předpokladům a odhadům). Změny v parametrech vstupní epochy tedy neměly zásadní dopad.
 
 ## 5. Testy algoritmů pro klasifikaci
@@ -428,11 +429,29 @@ Zde je vyzkoušeno různé nastavení počtu nejbližších sousedů pro nejlep�
 <tr><td>75</td><td>149</td><td>10</td><td>9.803921568627452</td></tr>
 </table>
 
-Vzhledem k výsledků pohybujícím se okolo úrovně náhody bylo vyzkoušeno i jiné nastavení pro Waveletovou transformaci. Z těch mírně lepších se jevilo nastavení u waveletu typu Coiflet a nastavení SKIP_SAMPLES=0, stejně jako poloviční hodnota u FEATURE_SIZE.
+Vzhledem k výsledků pohybujícím se okolo úrovně náhody bylo vyzkoušeno i jiné nastavení pro Waveletovou transformaci. Z těch mírně lepších se jevilo nastavení u waveletu typu **Coiflet** a nastavení **SKIP_SAMPLES=0**, stejně jako **poloviční hodnota u FEATURE_SIZE**. Počet nejbližších sousedů pro klasifikaci byl nastaven na **5**, protože nabízel o něco lepší výsledky než vyšší počty sousedů (na rozdíl od prvotního měření).
 
-* Shrnutí:
++ Wavelet=Coiflet 12 (NAME=1)
 
+Total points: 269 of 1020;
+Perfect guess: 19;
+Accuracy: 18.627450980392158 %
 
++ Wavelet=Coiflet 18 (NAME=2)
+
+Total points: 256 of 1020;
+Perfect guess: 16;
+Accuracy: 15.686274509803921 %
+
++ Wavelet=Coiflet 24 (NAME=3)
+
+Total points: 250 of 1020;
+Perfect guess: 17;
+Accuracy: 16.666666666666664 %
+
+**_Shrnutí_**:
+
+Z měření bohužel vyplývá, že K Nearest Neighbors algoritmus nevyhodnocuje dobře ve spojení s příznaky, které vrací Waveletová transformace. Výsledky byly mírně lepší při použití **odlišného typu waveletu (Coiflet)** a **snížení počtu odebíraných příznaků**, ale i tak se jedná o velice malou přesnost.
 
 ### 5.2 Linear Discriminant Analysis
 
