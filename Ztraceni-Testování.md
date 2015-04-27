@@ -53,16 +53,19 @@ Funkčnost navržených a implementovaných metod jsme se rozhodli ověřit pomo
 ###1.1. CorrelationArtifactDet
 
 [[images/JUnit-Korelace.jpg]] 
+
 **Obrázek 1. Výsledek JUnit testování třídy CorrelationArtifactDet**
 
 ###1.2. GradientArtifactDet
 
 [[images/JUnit-Gradient.jpg]] 
+
 **Obrázek 2. Výsledek JUnit testování třídy GradientArtifactDet**
 
 ###1.3. AmplitudeArtifactDet
 
 [[images/JUnit-Amplitude.jpg]] 
+
 **Obrázek 3. Výsledek JUnit testování třídy AmplitudeArtifactDet**
 
 
@@ -78,20 +81,22 @@ Tato třída slouží k odstranění artefaktů z EEG signálu pomocí korelačn
 
 [[images/vzorec.jpg]] 
 
+**Obrázek 4. Vzorec pro výpočet korelačního koeficientu**
+
 Tento koeficient r dosahuje hodnot od -1 do 1. Hodnoty -1 nabývá v případě, že oba signály anti-korelují, tzn. s růstem hodnot jednoho signálu klesají hodnoty druhého signálu stejnou rychlostí. Naopak hodnoty 1 nabývá koeficient v případě, kdy je růst hodnot obou signálů totožný.
 
 ####2.1.1. Testování na umělých datech
 Metoda byla testována na umělých datech z důvodu ověření základní funkčnosti. Cílem bylo ověření krajních hodnot korelačního koeficientu. Samotná metoda pro detekci artefaktů byla spuštěna nad dvěma totožnými poli:
 
-double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};   
+_double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};_  
 
-double[] array2 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};
+_double[] array2 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};_
 
 Výsledný korelační koeficient byl roven 1, výsledek testu byl tedy správný. Poté byla metoda spuštěna nad těmito poli:
 
-double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};   
+_double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};_   
 
-double[] array2 = {0.0,-1.0,-2.0,-3.0,-4.0,-5.0,-6.0,-7.0,-8.0};
+_double[] array2 = {0.0,-1.0,-2.0,-3.0,-4.0,-5.0,-6.0,-7.0,-8.0};_
 
 Výsledný korelační koeficient byl -1, test tedy opět prošel.
 
@@ -99,12 +104,14 @@ Výsledný korelační koeficient byl -1, test tedy opět prošel.
 Algoritmus jsme testovali na reálných datech z důvodu ověření funkčnosti detekce artefaktů. Úspěšnost metody samozřejmě záleží na použitém vzoru artefaktu, který chceme odstranit. Testovali jsme detekci artefaktu mrknutí. Vytvořili jsme tedy vzor mrknutí v EEG signálu (obr. 1).
 
 [[images/Artefakt_mrknutí.jpg]] 
-**Obrázek 4. Vzor mrknutí v EEG signálu**
+
+**Obrázek 5. Vzor mrknutí v EEG signálu**
 
 Měřili jsme celkem dvakrát. Naměřili jsme subjekt, který měl za úkol mrknout pokaždé, když se na obrazovce objevila 2 a subjekt, který měl za úkol mrknout při čísle 6. V těchto naměřených datech jsme detekovali artefakty pomocí předem uvedeného vzoru mrknutí.
 
 [[images/tabulka-korelace.jpg]] 
-**Obrázek 5. Tabulka k testování metody korelace**
+
+**Obrázek 6. Tabulka k testování metody korelace**
 
 Jak můžeme z výsledků vidět, v prvním případě bylo detekováno 100% artefaktů, v tom druhém 80% artefaktů.
 
@@ -119,7 +126,7 @@ Třída slouží pro detekci artefaktů pomocí gradientní metody. V metodě d
 ####2.2.1. Testování na umělých datech
 Metoda byla testována na následujícím poli:
 
-double[] array = {0.0,0.0,0.0,0.0,10.0}
+_double[] array = {0.0,0.0,0.0,0.0,10.0};_
 
 Maximální rozdíl v absolutní hodnotě byl nastaven na hodnotu 6. Metoda správně detekovala v tomto poli artefakt, testem tedy prošla úspěšně.
 
@@ -127,7 +134,8 @@ Maximální rozdíl v absolutní hodnotě byl nastaven na hodnotu 6. Metoda spr
 Metoda byla testována na stejných datech jako metoda korelace. Jako maximální možný rozdíl byla použita hodnota 100. Výsledky jsou následující:
 
 [[images/tabulka-gradient.jpg]] 
-**Obrázek 6. Tabulka k testování gradientní metody**
+
+**Obrázek 7. Tabulka k testování gradientní metody**
 
 Metoda odstranila v obou případech 100% artefaktů.
 
@@ -142,7 +150,7 @@ Poslední námi implementovanou metodou pro detekci artefaktů je Amplitudová m
 ####2.3.1. Testování na umělých datech
 Cílem testování této metody na umělých datech bylo ověření základní funkčnosti  metody. Metoda byla testována na následujícím poli:
 
-double[] array = {11.8,85.4,-20.6,-45.1,-61.0,36.8,2.7, 133.8,5.0}.
+_double[] array = {11.8,85.4,-20.6,-45.1,-61.0,36.8,2.7, 133.8,5.0};_
 
 Amplituda byla nastavena nejprve na hodnotu 60 a poté no hodnotu 100.  V obou dvou případech byly všechny artefakty detekovány. Při druhém pokusu byl ovšem počet dat které byly jako artefakt detekovány zbytečně výrazně nižší. Zaznamenali jsme pouze jednu neopodstatněnou detekci, což může napovídat lepší funkci. Je ovšem možné, že podmíněné mrkání je výraznější než nepodmíněné.
 
@@ -150,7 +158,8 @@ Amplituda byla nastavena nejprve na hodnotu 60 a poté no hodnotu 100.  V obou 
 Metoda byla opět testována na shodných datech jako metoda korelace a gradientní metoda. Maximální přípustnou výchylku jsme stanovili na hodnotu 60. 
 
 [[images/tabulka-amplituda.jpg]] 
-**Obrázek 7. Tabulka k testování amplitudové metody**
+
+**Obrázek 8. Tabulka k testování amplitudové metody**
 
 Metoda odstranila v obou případech opět 100% artefaktů. Z tabulky je ovšem patrné, že byly rovněž odstraněny i nějaká data bez artefaktů. 
 
