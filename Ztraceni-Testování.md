@@ -93,7 +93,7 @@ Výsledný korelační koeficient byl -1, test tedy opět prošel.
 ####2.1.2. Testování na reálných datech
 Algoritmus jsme testovali na reálných datech z důvodu ověření funkčnosti detekce artefaktů. Úspěšnost metody samozřejmě záleží na použitém vzoru artefaktu, který chceme odstranit. Testovali jsme detekci artefaktu mrknutí. Vytvořili jsme tedy vzor mrknutí v EEG signálu (obr. 1).
 
-[[images/Use_case_diagram.jpg]] **Obrázek 4. Vzor mrknutí v EEG signálu.**
+[[images/Use_case_diagram.jpg]] **Obrázek 4. Vzor mrknutí v EEG signálu**
 
 Měřili jsme celkem dvakrát. Naměřili jsme subjekt, který měl za úkol mrknout pokaždé, když se na obrazovce objevila 2 a subjekt, který měl za úkol mrknout při čísle 6. V těchto naměřených datech jsme detekovali artefakty pomocí předem uvedeného vzoru mrknutí.
 
