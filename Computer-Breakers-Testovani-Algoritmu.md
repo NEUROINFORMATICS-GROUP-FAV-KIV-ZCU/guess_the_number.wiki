@@ -649,7 +649,16 @@ Total points: 669 of 1020, Perfect guess: 59, Accuracy: 57.84313725490197 %
 Total points: 727 of 1020, Perfect guess: 64, Accuracy: 62.745098039215684 %
 
 
-**Shrnutí:** Jako nejlepší nastavení _Waveletové transformace_ pro klasifikační algoritmus _korelace_ se jeví 
+**_Shrnutí:_** Jako nejlepší nastavení _Waveletové transformace_ pro klasifikační algoritmus _korelace_ se jeví 
 **EPOCH_SIZE=256, SKIP_SAMPLES=200, FEATURE_SIZE = 32, NAME=14, Wavelet=Haar**.
 
 ## 6. Závěr
+
+Na základě naměřených výsledků si lze o použitých algoritmech vyvodit několik informací. **Ne všechny jsou zřejmě vhodné** pro konkrétní použití ve stávajícím systému aplikace Guess the Number nebo alespoň jejich standardní implementace. Ostatní mohou silně záviset na **vybrané kombinaci vstupních parametrů** včetně kombinace extrakce-klasifikace.
+
+Z použitých algoritmů pro extrakci příznaků se nejlépe jevila _Waveletová transformace_, kde jsme zaznamenali ve spojení s defaultně nastaveným způsobem klasifikace (neuronová síť) přes **60% správně klasifikovaných případů**. _Matching Pursuit_ by se měl těmto výsledkům podobat, nicméně v průběhu měření byl objeven **implementační problém**, který způsobil dosti nestálé a často vyloženě špatné výsledky. _Hilbert-Huangova Transformace_ se pak projevila jako buď nevhodná k použití nebo nebyla využita vhodně vzhledem k podmínkám, což způsobilo její slabé výsledky.
+
+Měření algoritmů pro klasifikaci získaných příznaků dopadlo dobře pro _Korelaci_ a _Support Vector Machines_.
+U prvního zmíněného algoritmu se povedlo získat výsledek okolo **65% správně klasifikovaných případů**, u toho druhého bylo možno najít nastavení poskytující zhruba **60% přesnost**. _K Nearest Neighbors_ není pravděpodobně vhodné při použití se získanými příznaky, jeho výsledky se většinou pohybovaly okolo úrovně náhody. Naproti předpokladům, _Linear Discriminant Analysis_ poskytla rovněž slabé výsledky, které nicméně poukazují spíše na **chybu v implementaci**.
+
+Celkově vzato lze patrně najít kombinaci nastavení nebo provést úpravy takové, aby i metody jevící se jako nevhodné, poskytovaly přinejmenším uspokojivé výsledky. Stejně tak další testování na jiných kombinacích by mohlo ještě vylepšit výsledky stávajících "dobrých" algoritmů. Ovšem při možném množství nastavení a jejich kombinací, je prakticky nemožné otestovat je všechny v rozsahu tohoto projektu. Na druhou stranu v případě algoritmů _Matchin Pursuit_ a _Linear Discriminant Analysis_ se jedná zřejmě o nějakou chybu v kódu, kterou by neměl být problém odstranit a provést opětovné měření.
