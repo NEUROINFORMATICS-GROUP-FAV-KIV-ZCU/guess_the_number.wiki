@@ -26,6 +26,9 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Schůzka se zadavatelem</td><td>Diskuze nad počátečními výsledky měření a dovysvětlení závislostí</td><td>4</td><td>1,0</td></tr>
 <tr><td>Úpravy třídy pro extrakci přes HHT</td><td>-</td><td>4</td><td>3,0</td></tr>
 <tr><td>Testování opravené extrakce přes WT</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť, vyzkoušena část waveletů, vybrán celkově nejlepší a provedeny podrobnější testy s rozdílnými velikostmi epoch, posunutími a velikostmi vracených přáznaků</td><td>4</td><td>3,0</td></tr>
+<tr><td>Testování HHT extrakce</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>4</td><td>4,0</td></tr>
+<tr><td>Testování KNN klasifikace</td><td>Měření přesnosti v extrakcí přes wavelety</td><td>4</td><td>2,0</td>
+<tr><td>Zápis výsledků z měření do dokumentu</td><td>HHT a KNN</td><td>4</td><td>1,0</td></tr>
 </table>
 
 ___
