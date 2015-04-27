@@ -153,7 +153,7 @@ Michal Veverka: 3 hodina
 ### Začlenění naší práce do celkového projektu: 0 hodin
 
 
-### Testování + sepsání návrhu testování a dokumentu testování: 0 hodin
+### Testování + sepsání návrhu testování a dokumentu testování: 6,5 hodin
 
 Michal Veverka: 2 hodiny
 
