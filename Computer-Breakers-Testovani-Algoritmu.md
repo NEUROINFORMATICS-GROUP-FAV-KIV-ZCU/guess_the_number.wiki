@@ -504,7 +504,59 @@ Z měření bohužel vyplývá, že K Nearest Neighbors algoritmus nevyhodnocuje
 
 ### 5.2 Linear Discriminant Analysis
 
-* Shrnutí:
+Vzhledem k deterministické povaze této klasifikační techniky není třeba provádět opakované trénovaní, pro každé nastavení je tedy **pouze jeden výsledek měření**.
+
+Klasifikátor se testuje s **různou délkou příznakového vektoru**
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=512, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 217 of 1020;
+   Perfect guess: 12;
+   Accuracy: 11.76470588235294 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=256, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 196 of 1020;
+   Perfect guess: 12;
+   Accuracy: 11.76470588235294 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=128, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 164 of 1020;
+   Perfect guess: 11;
+   Accuracy: 10.784313725490197 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=64, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 133 of 1020;
+   Perfect guess: 7;
+   Accuracy: 6.862745098039216 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=32, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 153 of 1020;
+   Perfect guess: 9;
+   Accuracy: 8.823529411764707 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=16, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 165 of 1020;
+   Perfect guess: 13;
+   Accuracy: 12.745098039215685 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=8, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 187 of 1020;
+   Perfect guess: 15;
+   Accuracy: 14.705882352941178 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=4, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 202 of 1020;
+   Perfect guess: 17;
+   Accuracy: 16.666666666666664 %
+
+* Shrnutí: **Nejlepšího výsledku** se dosáhlo při **nejmenším příznakovém vektoru**, ale celkově se přesnost pohybovala okolo náhody.
 
 ### 5.3 Support Vector Machines
 
