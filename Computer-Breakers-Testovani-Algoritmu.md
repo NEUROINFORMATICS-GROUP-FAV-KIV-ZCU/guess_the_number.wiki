@@ -559,8 +559,39 @@ Klasifikátor se testuje s **různou délkou příznakového vektoru**
 * Shrnutí: **Nejlepšího výsledku** se dosáhlo při **nejmenším příznakovém vektoru**, ale celkově se přesnost pohybovala okolo náhody.
 
 ### 5.3 Support Vector Machines
+Jedná se o deterministický algoritmus, vždy je tedy uveden **pouze jeden výsledek měření**.
 
-* Shrnutí:
+Zde je vyzkoušeno různé nastavení hyper-atributu cost pro nejlepší naměřené nastavení Waveletové transformace: **EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=32, NAME=8, Wavelet=Daubechies 10**.
+
+K tomuto typu problému je nastavení následující:
+* SVM typ: C-SVC
+* Kernel: lineární
+
+Měření probíhalo na základě doporučených nastavení v příručce ke knihovně LibSVM ([Příručka k použití knihovny LibSVM](http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf)). 
+
+<table>
+<thead><td>Cost atribute</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>2^(-5)</td><td>259</td><td>19</td><td>18.627450980392158</td></tr>
+<tr><td>2^(-3)</td><td>259</td><td>19</td><td>18.627450980392158</td></tr>
+<tr><td>2^(-1)</td><td>485</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>2</td><td>505</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>8</td><td>519</td><td>42</td><td>41.17647058823529</td></tr>
+<tr><td>64</td><td>541</td><td>44</td><td>43.13725490196079</td></tr>
+<tr><td>256</td><td>703</td><td>61</td><td>59.80392156862745</td></tr>
+<tr><td>1024</td><td>491</td><td>40</td><td>39.21568627450981</td></tr>
+<tr><td>4096</td><td>510</td><td>43</td><td>42.15686274509804</td></tr>
+</table>
+
+Vzhledem k tomu, že nejlepší výsledky se pohybovali okolo hodnoty **256** provedli jsme ještě několik měření poblíž.
+
+<table>
+<thead><td>Cost atribute</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>224</td><td>691</td><td>59</td><td>57.84313725490197</td></tr>
+<tr><td>242</td><td>712</td><td>62</td><td>60.78431372549019</td></tr>
+<tr><td>256</td><td>703</td><td>61</td><td>59.80392156862745</td></tr>
+</table>
+
+* Shrnutí: Výsledky zhruba odpovídají naší představě, nutno, ale říct, že bychom ještě mohli dosáhnout větší procentuální úspěšnosti za předpokladu, že bychom měli více času. Testování je totiž časově náročné a tak nemůžeme zaručit, že tato hodnota atributu je ideální. Rozhodně je však lepší než většina doporučených nastavení. **Nejlepší hodnota hyper-atributu cost je tedy 242**.
 
 ### 5.4 Korelace
 
