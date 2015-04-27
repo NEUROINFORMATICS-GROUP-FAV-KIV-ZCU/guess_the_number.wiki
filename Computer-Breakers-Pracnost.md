@@ -29,6 +29,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Testování HHT extrakce</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>4</td><td>4,0</td></tr>
 <tr><td>Testování KNN klasifikace</td><td>Měření přesnosti v extrakcí přes wavelety</td><td>4</td><td>2,0</td>
 <tr><td>Zápis výsledků z měření do dokumentu</td><td>HHT a KNN</td><td>4</td><td>1,0</td></tr>
+<tr><td>Příprava plánu na 5. iteraci</td><td>-</td><td>4</td><td>0,5</td></tr>
 </table>
 
 ___
