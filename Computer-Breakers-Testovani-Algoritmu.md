@@ -595,6 +595,61 @@ Vzhledem k tomu, že nejlepší výsledky se pohybovali okolo hodnoty **256** pr
 
 ### 5.4 Korelace
 
-* Shrnutí:
+Jedná se o deterministický algoritmus, vždy je tedy uveden **pouze jeden výsledek měření**. Při měření je jako vzorový signál použit průběh vlny P300 uložený v _Functions/P3_cut.txt_. Jako extraktor příznakového vektoru je použita _Waveletová transformace_.
+
+**Výsledky měření:**
+Nastavení _Waveletová transformace_ EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE = 32
+
+<table>
+<thead><td>Wavelet</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>NAME=0, Coiflet 6</td><td>532</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=1, Coiflet 12</td><td>550</td><td>46</td><td>45.09803921568628</td></tr>
+<tr><td>NAME=2, Coiflet 18</td><td>557</td><td>47</td><td>46.07843137254902</td></tr>
+<tr><td>NAME=3, Coiflet 24</td><td>557</td><td>47</td><td>46.07843137254902</td></tr>
+<tr><td>NAME=4, Coiflet 30</td><td>548</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=5, Daubechies 4</td><td>591</td><td>51</td><td>50.0</td></tr>
+<tr><td>NAME=6, Daubechies 6</td><td>556</td><td>46</td><td>45.09803921568628</td></tr>
+<tr><td>NAME=7, Daubechies 8</td><td>509</td><td>40</td><td>39.21568627450981</td></tr>
+<tr><td>NAME=8, Daubechies 10</td><td>533</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=9, Daubechies 12</td><td>535</td><td>44</td><td>43.13725490196079</td></tr>
+<tr><td>NAME=10, Daubechies 14</td><td>558</td><td>47</td><td>46.07843137254902</td></tr>
+<tr><td>NAME=11, Daubechies 16</td><td>538</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=12, Daubechies 18</td><td>548</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=13, Daubechies 20</td><td>540</td><td>45</td><td>44.11764705882353</td></tr>
+<tr><td>NAME=14, Haar</td><td>652</td><td>58</td><td>56.86274509803921</td></tr>
+<tr><td>NAME=15, Symmlet 4</td><td>591</td><td>51</td><td>50.0</td></tr>
+<tr><td>NAME=16, Symmlet 6</td><td>556</td><td>46</td><td>45.09803921568628</td></tr>
+<tr><td>NAME=17, Symmlet 8</td><td>531</td><td>45</td><td>44.11764705882353</td></tr>
+</table>
+
+Následují testy **NAME=14, Wavelet=Haar** při různém nastavení ostatních parametrů:
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE = 64
+
+Total points: 645 of 1020; Perfect guess: 56; Accuracy: 54.90196078431373 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE = 16
+
+Total points: 407 of 1020, Perfect guess: 30, Accuracy: 29.411764705882355 %
+
+* EPOCH_SIZE=256, SKIP_SAMPLES=200, FEATURE_SIZE = 32
+
+Total points: 717 of 1020, Perfect guess: 66, Accuracy: 64.70588235294117 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=0, FEATURE_SIZE = 32
+
+Total points: 612 of 1020, Perfect guess: 54, Accuracy: 52.94117647058824 %
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=100, FEATURE_SIZE = 32
+
+Total points: 669 of 1020, Perfect guess: 59, Accuracy: 57.84313725490197 %
+
+* EPOCH_SIZE=256, SKIP_SAMPLES=300, FEATURE_SIZE = 32
+
+Total points: 727 of 1020, Perfect guess: 64, Accuracy: 62.745098039215684 %
+
+
+**Shrnutí:** Jako nejlepší nastavení _Waveletové transformace_ pro klasifikační algoritmus _korelace_ se jeví 
+**EPOCH_SIZE=256, SKIP_SAMPLES=200, FEATURE_SIZE = 32, NAME=14, Wavelet=Haar**.
 
 ## 6. Závěr
