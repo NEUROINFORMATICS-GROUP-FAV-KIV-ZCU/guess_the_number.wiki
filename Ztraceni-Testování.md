@@ -2,7 +2,7 @@
 
 ###Tým:  _Ztraceni_
 ___
-**Autor:** Anežka Jáchymová, Jitka Fürbacherová
+**Autor:** Michal Veverka, Jitka Fürbacherová
 ___
 **Verze:** 1.0
 ___
@@ -47,16 +47,22 @@ ___
 
 ##1. JUnit testy
 
+
 Funkčnost navržených a implementovaných metod jsme se rozhodli ověřit pomocí JUnit testů. K vybraným metodám jsme vytvořili testy jak pro hraniční tak pro běžné hodnoty. Otestovali jsme také funkčnost všech getrů a setrů. Případné chyby jsme opravili, až jsme dostali 100% pozitivní výsledek: 
+
 
 ###1.1. CorrelationArtifactDet
 
+
 ###1.2. GradientArtifactDet
 
-###1.3.  AmplitudeArtifactDet
+
+###1.3. AmplitudeArtifactDet
+
 
 
 ##2. Testování na umělých a reálných datech
+
 
 Navržené a implementované metody pro odstraňování artefaktů byli kromě JUnit testů také testovány na umělých a reálných datech, aby se ověřila jejich funkčnost.
 
@@ -70,12 +76,14 @@ Tento koeficient r dosahuje hodnot od -1 do 1. Hodnoty -1 nabývá v případě
 ####2.1.1. Testování na umělých datech
 Metoda byla testována na umělých datech z důvodu ověření základní funkčnosti. Cílem bylo ověření krajních hodnot korelačního koeficientu. Samotná metoda pro detekci artefaktů byla spuštěna nad dvěma totožnými poli:
 
-double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};
+double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};   
+
 double[] array2 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};
 
 Výsledný korelační koeficient byl roven 1, výsledek testu byl tedy správný. Poté byla metoda spuštěna nad těmito poli:
 
-double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};
+double[] array1 = {0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0};   
+
 double[] array2 = {0.0,-1.0,-2.0,-3.0,-4.0,-5.0,-6.0,-7.0,-8.0};
 
 Výsledný korelační koeficient byl -1, test tedy opět prošel.
@@ -101,7 +109,9 @@ Třída slouží pro detekci artefaktů pomocí gradientní metody. V metodě d
 
 ####2.2.1. Testování na umělých datech
 Metoda byla testována na následujícím poli:
+
 double[] array = {0.0,0.0,0.0,0.0,10.0}
+
 Maximální rozdíl v absolutní hodnotě byl nastaven na hodnotu 6. Metoda správně detekovala v tomto poli artefakt, testem tedy prošla úspěšně.
 
 ####2.2.2. Testování na reálných datech
