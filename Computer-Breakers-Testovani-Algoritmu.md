@@ -324,7 +324,7 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 
 ### 4.3 Hilbert-Huangova tranformace
 
-Pro porovnání s výsledky Waveletové transformace bylo standardní nasatvení pro zpracovávanou epochu nastaveno takto: SKIP_SAMPLES=200 ; EPOCH_SIZE=512 ; DOWN_SMPL_FACTOR=2
+Pro porovnání s výsledky Waveletové transformace bylo standardní nasatvení pro zpracovávanou epochu nastaveno takto: **SKIP_SAMPLES=200 ; EPOCH_SIZE=512 ; DOWN_SMPL_FACTOR=2**
 
 Jako příznaky byly použity **okamžité amplitudy** z Hilbertovy transformace. Nastavení **okna pro průměrování hodnot** bylo na polovině velikosti epochy (256 vzorků) a jeho **posun** byl nastaven na 8 vzorků.
 
@@ -411,7 +411,28 @@ Výsledky měření při použití Hilbert-Huangovy transformace dopadly silně 
 
 ### 5.1 K Nearest Neighbours
 
+Vzhledem k deterministické povaze této klasifikační techniky není třeba provádět opakované trénovaní, pro každé nastavení je tedy **pouze jeden výsledek měření**.
+
+Zde je vyzkoušeno různé nastavení počtu nejbližších sousedů pro nejlepší naměřené nastavení Waveletové transformace: **EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=32, NAME=8, Wavelet=Daubechies 10**.
+
+<table>
+<thead><td>Number of nearest neighbors</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>178</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>3</td><td>172</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>5</td><td>138</td><td>6</td><td>5.88235294117647</td></tr>
+<tr><td>11</td><td>143</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>21</td><td>157</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>31</td><td>175</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>41</td><td>189</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>51</td><td>211</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>75</td><td>149</td><td>10</td><td>9.803921568627452</td></tr>
+</table>
+
+Vzhledem k výsledků pohybujícím se okolo úrovně náhody bylo vyzkoušeno i jiné nastavení pro Waveletovou transformaci. Z těch mírně lepších se jevilo nastavení u waveletu typu Coiflet a nastavení SKIP_SAMPLES=0, stejně jako poloviční hodnota u FEATURE_SIZE.
+
 * Shrnutí:
+
+
 
 ### 5.2 Linear Discriminant Analysis
 
