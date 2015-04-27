@@ -84,7 +84,7 @@
 
 - dokončení měření EEG signálu - naměření 2 dobrovolníků (Jitka Fürbacherová, Anežka Jáchymová)
 
-- sjednocení online a offline dat (Michal Veverka)
+- ověření funkčnosti sjednocení online a offline dat (Michal Veverka)
 
 - nahrání naměřených dat na portál (Jitka Fürbacherová)
 
