@@ -80,7 +80,7 @@
 
 - implementace filtru (Jan Vampol)
 
-- dokončení testován - ověření funkčnosti filtru (Anežka Jáchymová)
+- dokončení testování - ověření funkčnosti filtru (Anežka Jáchymová)
 
 - dokončení měření EEG signálu - naměření 2 dobrovolníků (Jitka Fürbacherová, Anežka Jáchymová)
 
