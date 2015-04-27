@@ -324,7 +324,88 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 
 ### 4.3 Hilbert-Huangova tranformace
 
-* Shrnutí:
+Pro porovnání s výsledky Waveletové transformace bylo standardní nasatvení pro zpracovávanou epochu nastaveno takto: SKIP_SAMPLES=200 ; EPOCH_SIZE=512 ; DOWN_SMPL_FACTOR=2
+
+Jako příznaky byly použity **okamžité amplitudy** z Hilbertovy transformace. Nastavení **okna pro průměrování hodnot** bylo na polovině velikosti epochy (256 vzorků) a jeho **posun** byl nastaven na 8 vzorků.
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>188</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>2</td><td>212</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>3</td><td>183</td><td>12</td><td>11.76470588235294</td></tr>
+</table>
+
+Následovalo postupně zvyšování **podvzorkování** výsledného vektoru příznaků:
+
++ SKIP_SAMPLES=200 ; EPOCH_SIZE=512 ; **DOWN_SMPL_FACTOR=4**
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>259</td><td>17</td><td>16.666666666666664</td></tr>
+<tr><td>2</td><td>193</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>3</td><td>210</td><td>13</td><td>12.745098039215685</td></tr>
+</table>
+
++ SKIP_SAMPLES=200 ; EPOCH_SIZE=512 ; **DOWN_SMPL_FACTOR=8**
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>197</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>2</td><td>191</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>3</td><td>155</td><td>7</td><td>6.862745098039216</td></tr>
+</table>
+
+Jako další nastavení byl upraven posun počáteční epochy, přičemž byl použit **faktor podvzorkování 4**, neboť se nejevil, že by měl negativní dopady na výsledek trénování:
+
++ **SKIP_SAMPLES=100** ; EPOCH_SIZE=512 ; DOWN_SMPL_FACTOR=4
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>220</td><td>17</td><td>16.666666666666664</td></tr>
+<tr><td>2</td><td>207</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>3</td><td>266</td><td>17</td><td>16.666666666666664</td></tr>
+</table>
+
++ **SKIP_SAMPLES=0** ; EPOCH_SIZE=512 ; DOWN_SMPL_FACTOR=4
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>266</td><td>18</td><td>17.647058823529413</td></tr>
+<tr><td>2</td><td>243</td><td>13</td><td>12.745098039215685</td></tr>
+<tr><td>3</td><td>234</td><td>14</td><td>13.725490196078432</td></tr>
+</table>
+
+Následuje nastavení **poloviční velikosti epochy** (256 vzorků) s **různým posunem**. Faktor podvzorkování byl nastaven na **2**, což zajistilo stejnou velikost vektoru příznaků jako v předchozím nastavení. Velikost okna na průměrování vzorků je opět **poloviční vůči epoše** (128 vzorků) a jeho posun je nastaven na **4 vzorky**.
+
++ **SKIP_SAMPLES=200** ; EPOCH_SIZE=256 ; DOWN_SMPL_FACTOR=2
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>198</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>2</td><td>215</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>3</td><td>167</td><td>10</td><td>9.803921568627452</td></tr>
+</table>
+
++ **SKIP_SAMPLES=300** ; EPOCH_SIZE=256 ; DOWN_SMPL_FACTOR=2
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>199</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>2</td><td>207</td><td>11</td><td>10.784313725490197</td></tr>
+<tr><td>3</td><td>219</td><td>13</td><td>12.745098039215685</td></tr>
+</table>
+
++ **SKIP_SAMPLES=400** ; EPOCH_SIZE=256 ; DOWN_SMPL_FACTOR=2
+
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>173</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>2</td><td>173</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>3</td><td>178</td><td>10</td><td>9.803921568627452</td></tr>
+</table>
+
+* _Shrnutí_:
+Výsledky měření při použití Hilbert-Huangovy transformace dopadly silně pod očekávání v zásadě **okolo úrovně náhody**. To může být způsobeno **nevhodností vytvářených příznaků pro následný způsob klasifikace** nebo **nevhodným použitím poskytnuté knihovny** (navzdory předpokladům a odhadům). Změny v parametrech vstupní epochy tedy neměly zásadní dopad.
 
 ## 5. Testy algoritmů pro klasifikaci
 
