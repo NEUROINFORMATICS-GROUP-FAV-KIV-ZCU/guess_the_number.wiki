@@ -71,7 +71,7 @@ ___
 
 <table>
 <thead><td>Úkol</td><td>Popis (nepovinné)</td><td>Iterace</td><td>Strávený čas [h]</td></thead>
-<tr><td>Vlkádání a formátování textu do šablony</td><td>Specifikace požadavků</td><td>1</td><td>1,5</td></tr>
+<tr><td>Vlkádání a formátování textu do šablony</td><td>Specifikace požadavků</td><td>1</td><td>1,0</td></tr>
 <tr><td>Společné sezení 11. 3.</td><td>Prozkoumání stávající aplikace</td><td>2</td><td>2,0</td></tr>
 <tr><td>Matching Pursuit</td><td>Způsob využití poskytnuté knihovny, princip algoritmu</td><td>2</td><td>3,5</td></tr>
 <tr><td>Porada - Skype</td><td>Analýza programu</td><td>2</td><td>1,0</td></tr>
@@ -80,5 +80,8 @@ ___
 <tr><td>Korelace signálu</td><td>Princip, možnosti implementace</td><td>3</td><td>6,0</td></tr>
 <tr><td>Informativní schůzka se zadavatelem 13. 4.</td><td>Informace o vhodném nastavení parametrů pro MP a Korelaci</td><td>3</td><td>0,5</td></tr>
 <tr><td>Korelace signálu</td><td>Implementace</td><td>3</td><td>7,0</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Testování Matching Pursuit</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>4</td><td>12,5</td></tr>
+<tr><td>Testování Korelace</td><td>Měření přesnosti s extrakcí přes wavelety</td><td>4</td><td>3,0</td></tr>
+<tr><td>Zápis výsledků z měření do dokumentu</td><td>Matching Pursuit a Korelace</td><td>4</td><td>1,0</td></tr>
+<tr><td>Příprava dokumentu s výsledky pro tisk</td><td>-</td><td>4</td><td>0,5</td></tr>
 </table>
