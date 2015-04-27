@@ -72,3 +72,33 @@
 - komunikace se zadavatelem (Jan Vampol)
 
 - naměření EEG signálu 4 dobrovolníkům (Anežka Jáchymová, Jitka Fürbacherová - splněno) 
+
+
+##  5. iterace
+
+- návrh filtru (Jan Vampol)
+
+- implementace filtru (Jan Vampol)
+
+- dokončení testován - ověření funkčnosti filtru (Anežka Jáchymová)
+
+- dokončení měření EEG signálu - naměření 2 dobrovolníků (Jitka Fürbacherová, Anežka Jáchymová)
+
+- sjednocení online a offline dat (Michal Veverka)
+
+- nahrání naměřených dat na portál (Jitka Fürbacherová)
+
+- vytvoření GUI (Anežka Jáchymová) 
+
+- zakomponování naší práce do celkového projektu (Michal Veverka)
+
+- kontrola úplnosti a přehlednosti javadoc (Jitka Fürbacherová)
+
+- předvedení projektu zadavateli a případné doladění nepřesností dle požadavků zadavatele (všichni)
+
+- upgrade wiki (Jitka Fürbacherová)
+
+- příprava prezentace (všichni)
+
+
+
