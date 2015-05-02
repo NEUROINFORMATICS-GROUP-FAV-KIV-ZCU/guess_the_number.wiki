@@ -31,6 +31,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Zápis výsledků z měření do dokumentu</td><td>HHT a KNN</td><td>4</td><td>1,0</td></tr>
 <tr><td>Příprava plánu na 5. iteraci</td><td>-</td><td>4</td><td>0,5</td></tr>
 <tr><td>Doplnění zbývajícího Javadocu do vlastních tříd</td><td>HHT extrakce a KNN klasifikace</td><td>5</td><td>0,5</td></tr>
+<tr><td>Zkoušení WIP GUI</td><td>Hledání problému s NullPointerException při nastavování extrakce a klasifikace</td><td>5</td><td>1,0</td></tr>
 </table>
 
 ___
