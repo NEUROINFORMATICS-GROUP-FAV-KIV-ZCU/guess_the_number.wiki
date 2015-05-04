@@ -50,6 +50,7 @@ ___
 <tr><td>GUI</td><td>Implementace GUI pro nastavování klasifikátorů a extraktorů a jejich parametrů</td><td>4</td><td>9.5 (in progress)</td></tr>
 <tr><td>Oprava WT</td><td>Oprava použití SKIP_SAMPLES. Používají se na epochu, ne na výsledné koeficienty</td><td>4</td><td>0.5</td></tr>
 <tr><td>LDA - testování</td><td>Testování s různým nastavení WT</td><td>4</td><td>2.5</td></tr>
+<tr><td>LDA - oprava</td><td>Oprava implementace a unit testy</td><td>5</td><td>5.5</td></tr>
 </table>
 
 ___
