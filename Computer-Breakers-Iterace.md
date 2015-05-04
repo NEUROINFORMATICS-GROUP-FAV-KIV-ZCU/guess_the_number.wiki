@@ -81,7 +81,7 @@ Cílem této iterace je doladit případně problémy s funkčností, sepsání 
 
 <table>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
-<tr><td>1</td><td>Úprava LDA algoritmu a jeho opětovné testování</td><td>Jaroslav Klaus</td><td>PROBÍHÁ</td><td>4</td></tr>
+<tr><td>1</td><td>Úprava LDA algoritmu a jeho opětovné testování</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>4</td></tr>
 <tr><td>1</td><td>Úprava MP algoritmu a jeho opětovné testování</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>4</td></tr>
 <tr><td>1</td><td>Doplnění Javadoc dokumentace do vytvořeného kódu</td><td>všichni</td><td>PROBÍHÁ</td><td>2</td></tr>
 <tr><td>2</td><td>Menší úpravy kódu (zpřehlednění...)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
