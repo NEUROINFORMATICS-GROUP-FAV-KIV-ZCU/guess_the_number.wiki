@@ -508,55 +508,55 @@ Vzhledem k deterministické povaze této klasifikační techniky není třeba pr
 
 Klasifikátor se testuje s **různou délkou příznakového vektoru**
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=512, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=512**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 217 of 1020;
-   Perfect guess: 12;
-   Accuracy: 11.76470588235294 %
-
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=256, NAME=8, Wavelet=Daubechies 10
-
-   Total points: 196 of 1020;
-   Perfect guess: 12;
-   Accuracy: 11.76470588235294 %
-
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=128, NAME=8, Wavelet=Daubechies 10
-
-   Total points: 164 of 1020;
-   Perfect guess: 11;
+   Total points: 207 of 1020; 
+   Perfect guess: 11; 
    Accuracy: 10.784313725490197 %
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=64, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=256**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 133 of 1020;
-   Perfect guess: 7;
-   Accuracy: 6.862745098039216 %
+   Total points: 197 of 1020; 
+   Perfect guess: 10; 
+   Accuracy: 9.803921568627452 %
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=32, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=128**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 153 of 1020;
-   Perfect guess: 9;
-   Accuracy: 8.823529411764707 %
+   Total points: 407 of 1020; 
+   Perfect guess: 29; 
+   Accuracy: 28.431372549019606 %
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=16, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=64**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 165 of 1020;
-   Perfect guess: 13;
-   Accuracy: 12.745098039215685 %
+   Total points: 503 of 1020; 
+   Perfect guess: 39; 
+   Accuracy: 38.23529411764706 %
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=8, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=32**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 187 of 1020;
-   Perfect guess: 15;
-   Accuracy: 14.705882352941178 %
+   Total points: 483 of 1020; 
+   Perfect guess: 38; 
+   Accuracy: 37.254901960784316 %
 
-* EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE=4, NAME=8, Wavelet=Daubechies 10
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=16**, NAME=8, Wavelet=Daubechies 10
 
-   Total points: 202 of 1020;
-   Perfect guess: 17;
-   Accuracy: 16.666666666666664 %
+   Total points: 592 of 1020; 
+   Perfect guess: 50; 
+   Accuracy: 49.01960784313725 %
 
-* Shrnutí: **Nejlepšího výsledku** se dosáhlo při **nejmenším příznakovém vektoru**, ale celkově se přesnost pohybovala okolo náhody.
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=8**, NAME=8, Wavelet=Daubechies 10
+
+   **Total points: 612 of 1020;
+   Perfect guess: 50;
+   Accuracy: 49.01960784313725 %**
+
+* EPOCH_SIZE=512, SKIP_SAMPLES=200, **FEATURE_SIZE=4**, NAME=8, Wavelet=Daubechies 10
+
+   Total points: 533 of 1020; 
+   Perfect guess: 43; 
+   Accuracy: 42.15686274509804 %
+
+* Shrnutí: **Nejlepšího výsledku** se dosáhlo při **velikosti příznakového vektoru 4**, pokud se velikost zvětšovala, přesnost klesala.
 
 ### 5.3 Support Vector Machines
 Jedná se o deterministický algoritmus, vždy je tedy uveden **pouze jeden výsledek měření**.
