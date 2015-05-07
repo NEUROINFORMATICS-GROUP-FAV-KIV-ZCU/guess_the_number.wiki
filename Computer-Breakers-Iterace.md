@@ -69,7 +69,7 @@ Hlavními cíly této iterace je otestování efektivity a funkčnosti implement
 <tr><td>0</td><td>Testování algoritmů a získání potřebných výsledků + případné úpravy v kódu, pokud bude potřeba</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>HOTOVO</td><td>4 až 8</td>
 <tr><td>0</td><td>Sepisování výsledků do připraveného dokumentu</td><td>všichni (VL: HHT+WT+KNN, MM: SVM+KNN, JK: LDA, KŠ: MP+Korelace)</td><td>HOTOVO</td><td>1 až 2</td>
 <tr><td>1</td><td>Návrh uživatelského rozhraní (upřesnění jeho podoby; zvolení vhodného způsobu implementování)</td><td>Jaroslav Klaus + Vladimír Láznička</td><td>HOTOVO</td><td>3</td></tr>
-<tr><td>2</td><td>Implementace uživatelského rozhraní</td><td>Jaroslav Klaus (ostatní se mohou přidat)</td><td>PROBÍHÁ</td><td>6</td></tr>
+<tr><td>2</td><td>Implementace uživatelského rozhraní</td><td>Jaroslav Klaus (ostatní se mohou přidat)</td><td>HOTOVO</td><td>6</td></tr>
 <tr><td>3</td><td>Domluva ohledně kontroly aplikace přes vytvořené GUI</td><td>všichni</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>2</td></tr>
 <tr><td>4</td><td>Kontrola aplikace přes vytvořené GUI (opravy nalezených problémů)</td><td>Michal Medek + Karel Šilhavý</td><td>PŘESUNUTO DO DALŠÍ ITERACE</td><td>5</td></tr>
 </table>
@@ -82,10 +82,10 @@ Cílem této iterace je doladit případně problémy s funkčností, sepsání 
 <table>
 <thead><td>Priorita</td><td>Úkol</td><td>Řešitel</td><td>Stav</td><td>Předpokládaný čas [h]</td></thead>
 <tr><td>1</td><td>Úprava LDA algoritmu a jeho opětovné testování</td><td>Jaroslav Klaus</td><td>HOTOVO</td><td>4</td></tr>
-<tr><td>1</td><td>Úprava MP algoritmu a jeho opětovné testování</td><td>Karel Šilhavý</td><td>NEZAHÁJENO</td><td>4</td></tr>
-<tr><td>1</td><td>Doplnění Javadoc dokumentace do vytvořeného kódu</td><td>všichni</td><td>PROBÍHÁ</td><td>2</td></tr>
-<tr><td>2</td><td>Menší úpravy kódu (zpřehlednění...)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
-<tr><td>3</td><td>Domluva ohledně kontroly aplikace přes vytvořené GUI</td><td>Michal Medek + Vladimír Láznička</td><td>PROBÍHÁ</td><td>1</td></tr>
+<tr><td>1</td><td>Úprava MP algoritmu a jeho opětovné testování</td><td>Karel Šilhavý</td><td>PROBÍHÁ</td><td>4</td></tr>
+<tr><td>1</td><td>Doplnění Javadoc dokumentace do vytvořeného kódu</td><td>všichni</td><td>HOTOVO</td><td>2</td></tr>
+<tr><td>2</td><td>Menší úpravy kódu (zpřehlednění...)</td><td>všichni</td><td>PROBÍHÁ</td><td>2</td></tr>
+<tr><td>3</td><td>Domluva ohledně kontroly aplikace přes vytvořené GUI</td><td>Michal Medek + Vladimír Láznička</td><td>HOTOVO</td><td>1</td></tr>
 <tr><td>4</td><td>Kontrola aplikace přes vytvořené GUI (opravy nalezených problémů)</td><td>Michal Medek + Vladimír Láznička</td><td>PROBÍHÁ</td><td>5</td></tr>
 <tr><td>5</td><td>Vytvoření manuálu pro GUI</td><td>Vladimír Láznička</td><td>NEZAHÁJENO</td><td>3</td></tr>
 <tr><td>6</td><td>Příprava na odevzdání projektu zadavateli (kompilace kódu, vyřešení posledních problémů...)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
