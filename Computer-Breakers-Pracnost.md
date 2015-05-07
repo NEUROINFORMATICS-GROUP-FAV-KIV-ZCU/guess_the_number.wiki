@@ -35,6 +35,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Schůzka se zadavatelem</td><td>Řešení problémů kompilace se starší verzí JRE a diskuze nad možnostmi a funkcionalitou GUI</td><td>5</td><td>1,0</td></tr>
 <tr><td>Manuální testování GUI</td><td>Nastavování a zkoušení různých parametrů</td><td>5</td><td>1,0 (in progress)</td></tr>
 <tr><td>Doplnění funkčnosti GUI</td><td>Ukládání a načítání souborů s konfigurací a natrénovaným klasifikátorem na uživatelem vybrané místo</td><td>5</td><td>2,0</td></tr>
+<tr><td>Doplnění funkčnosti GUI</td><td>Tooltipy a úprava HHT nastavení</td><td>5</td><td>1,0</td></tr>
 </table>
 
 ___
