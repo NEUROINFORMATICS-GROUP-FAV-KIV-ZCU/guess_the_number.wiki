@@ -33,7 +33,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Doplnění zbývajícího Javadocu do vlastních tříd</td><td>HHT extrakce a KNN klasifikace</td><td>5</td><td>0,5</td></tr>
 <tr><td>Zkoušení WIP GUI</td><td>Hledání problému s NullPointerException při nastavování extrakce a klasifikace</td><td>5</td><td>1,0</td></tr>
 <tr><td>Schůzka se zadavatelem</td><td>Řešení problémů kompilace se starší verzí JRE a diskuze nad možnostmi a funkcionalitou GUI</td><td>5</td><td>1,0</td></tr>
-<tr><td>Manuální testování GUI</td><td>Nastavování a zkoušení různých parametrů</td><td>5</td><td>1,0 (in progress)</td></tr>
+<tr><td>Manuální testování GUI</td><td>Nastavování a zkoušení různých parametrů</td><td>5</td><td>2,5</td></tr>
 <tr><td>Doplnění funkčnosti GUI</td><td>Ukládání a načítání souborů s konfigurací a natrénovaným klasifikátorem na uživatelem vybrané místo</td><td>5</td><td>2,0</td></tr>
 <tr><td>Doplnění funkčnosti GUI</td><td>Tooltipy a úprava HHT nastavení</td><td>5</td><td>1,0</td></tr>
 <tr><td>Tvorba manuálu pro GUI</td><td>-</td><td>5</td><td>3,0</td></tr>
