@@ -319,54 +319,64 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 * __Celkové shrnutí:__ Nejlépe se jeví toto nastavení: EPOCH_SIZE=512, SKIP_SAMPLES=200, FEATURE_SIZE = 32, NAME=8, Wavelet=Daubechies 10
 
 ### 4.2 Matching Pursuit
-1. EPOCH_SIZE=256, SKIP_SAMPLES=250, DOWN_SMPL_FACTOR = 2, iterationCount = 1
+1. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR = 8, iterationCount = 4
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>196</td><td>14</td><td>13.725490196078432</td></tr>
-<tr><td>2</td><td>193</td><td>15</td><td>14.705882352941178</td></tr>
-<tr><td>3</td><td>137</td><td>8</td><td>7.8431372549019605</td></tr>
-<tr><td>4</td><td>44</td><td>3</td><td>2.941176470588235</td></tr>
-<tr><td>5</td><td>345</td><td>26</td><td>25.49019607843137</td></tr>
+<tr><td>1</td><td>690</td><td>62</td><td>60.78431372549019</td></tr>
+<tr><td>2</td><td>275</td><td>20</td><td>19.607843137254903</td></tr>
+<tr><td>3</td><td>167</td><td>12</td><td>11.76470588235294</td></tr>
+<tr><td>4</td><td>511</td><td>41</td><td>40.19607843137255</td></tr>
+<tr><td>5</td><td>777</td><td>72</td><td>70.58823529411765</td></tr>
 </table>
 
-2. EPOCH_SIZE=128, SKIP_SAMPLES=250, DOWN_SMPL_FACTOR = 4, iterationCount = 1
+2. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR = 4, iterationCount = 4
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>321</td><td>25</td><td>24.509803921568626</td></tr>
-<tr><td>2</td><td>441</td><td>33</td><td>32.35294117647059</td></tr>
-<tr><td>3</td><td>366</td><td>24</td><td>23.52941176470588</td></tr>
-<tr><td>4</td><td>124</td><td>7</td><td>6.862745098039216</td></tr>
-<tr><td>5</td><td>337</td><td>25</td><td>24.509803921568626</td></tr>
+<tr><td>1</td><td>413</td><td>36</td><td>35.294117647058826</td></tr>
+<tr><td>2</td><td>627</td><td>56</td><td>54.90196078431373</td></tr>
+<tr><td>3</td><td>419</td><td>35</td><td>34.31372549019608</td></tr>
+<tr><td>4</td><td>315</td><td>22</td><td>21.568627450980394</td></tr>
+<tr><td>5</td><td>613</td><td>52</td><td>50.98039215686274</td></tr>
 </table>
 
-3. EPOCH_SIZE=128, SKIP_SAMPLES=300, DOWN_SMPL_FACTOR = 3, iterationCount = 1
+3. EPOCH_SIZE=512, SKIP_SAMPLES=150, DOWN_SMPL_FACTOR = 4, iterationCount = 4
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>524</td><td>41</td><td>40.19607843137255</td></tr>
-<tr><td>2</td><td>353</td><td>24</td><td>23.52941176470588</td></tr>
-<tr><td>3</td><td>293</td><td>22</td><td>21.56862745098039</td></tr>
-<tr><td>4</td><td>191</td><td>12</td><td>11.76470588235294</td></tr>
-<tr><td>5</td><td>247</td><td>15</td><td>14.705882352941178</td></tr>
+<tr><td>1</td><td>656</td><td>54</td><td>52.94117647058824</td></tr>
+<tr><td>2</td><td>286</td><td>18</td><td>17.647058823529413</td></tr>
+<tr><td>3</td><td>227</td><td>14</td><td>13.725490196078432</td></tr>
+<tr><td>4</td><td>85</td><td>5</td><td>4.901960784313726 </td></tr>
+<tr><td>5</td><td>578</td><td>49</td><td>48.03921568627451</td></tr>
 </table>
 
-4. EPOCH_SIZE=128, SKIP_SAMPLES=300, DOWN_SMPL_FACTOR = 3, iterationCount = 3
+4. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR = 2, iterationCount = 4
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>499</td><td>41</td><td>40.19607843137255</td></tr>
-<tr><td>2</td><td>235</td><td>15</td><td>14.705882352941178</td></tr>
-<tr><td>3</td><td>172</td><td>10</td><td>9.803921568627452</td></tr>
-<tr><td>4</td><td>177</td><td>11</td><td>10.784313725490197</td></tr>
-<tr><td>5</td><td>372</td><td>27</td><td>26.47058823529412</td></tr>
+<tr><td>1</td><td>558</td><td>48</td><td>47.05882352941176</td></tr>
+<tr><td>2</td><td>585</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>3</td><td>75</td><td>3</td><td>2.941176470588235</td></tr>
+<tr><td>4</td><td>373</td><td>29</td><td>28.431372549019606</td></tr>
+<tr><td>5</td><td>115</td><td>8</td><td>7.8431372549019605</td></tr>
 </table>
 
-5. EPOCH_SIZE=128, SKIP_SAMPLES=300, DOWN_SMPL_FACTOR = 3, iterationCount = 5
+5. EPOCH_SIZE=256, SKIP_SAMPLES=300, DOWN_SMPL_FACTOR = 4, iterationCount = 4
 <table>
 <thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
-<tr><td>1</td><td>342</td><td>27</td><td>26.47058823529412</td></tr>
-<tr><td>2</td><td>469</td><td>35</td><td>34.31372549019608</td></tr>
-<tr><td>3</td><td>385</td><td>31</td><td>30.392156862745097</td></tr>
-<tr><td>4</td><td>469</td><td>35</td><td>34.31372549019608</td></tr>
-<tr><td>5</td><td>115</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>1</td><td>171</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>2</td><td>511</td><td>43</td><td>42.15686274509804</td></tr>
+<tr><td>3</td><td>175</td><td>10</td><td>9.803921568627452</td></tr>
+<tr><td>4</td><td>591</td><td>52</td><td>50.98039215686274</td></tr>
+<tr><td>5</td><td>521</td><td>41</td><td>40.19607843137255</td></tr>
+</table>
+
+6. EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR = 4, iterationCount = 8
+<table>
+<thead><td>Training number</td><td>Total points (of 1020)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
+<tr><td>1</td><td>120</td><td>7</td><td>6.862745098039216</td></tr>
+<tr><td>2</td><td>545</td><td>49</td><td>48.03921568627451</td></tr>
+<tr><td>3</td><td>536</td><td>44</td><td>43.13725490196079</td></tr>
+<tr><td>4</td><td>285</td><td>21</td><td>20.588235294117645</td></tr>
+<tr><td>5</td><td>93</td><td>3</td><td>2.941176470588235</td></tr>
 </table>
 
 * Shrnutí:
@@ -656,7 +666,7 @@ Total points: 727 of 1020, Perfect guess: 64, Accuracy: 62.745098039215684 %
 
 Na základě naměřených výsledků si lze o použitých algoritmech vyvodit několik informací. **Ne všechny jsou zřejmě vhodné** pro konkrétní použití ve stávajícím systému aplikace Guess the Number nebo alespoň jejich standardní implementace. Ostatní mohou silně záviset na **vybrané kombinaci vstupních parametrů** včetně kombinace extrakce-klasifikace.
 
-Z použitých algoritmů pro extrakci příznaků se nejlépe jevila _Waveletová transformace_, kde jsme zaznamenali ve spojení s defaultně nastaveným způsobem klasifikace (neuronová síť) přes **60% správně klasifikovaných případů**. _Matching Pursuit_ by se měl těmto výsledkům podobat, nicméně v průběhu měření byl objeven **implementační problém**, který způsobil dosti nestálé a často vyloženě špatné výsledky. _Hilbert-Huangova Transformace_ se pak projevila jako buď nevhodná k použití nebo nebyla využita vhodně vzhledem k podmínkám, což způsobilo její slabé výsledky.
+Z použitých algoritmů pro extrakci příznaků se nejlépe jevila _Waveletová transformace_, kde jsme zaznamenali ve spojení s defaultně nastaveným způsobem klasifikace (neuronová síť) přes **60% správně klasifikovaných případů**. _Matching Pursuit_ dosahuje podobné výsledky. _Hilbert-Huangova Transformace_ se pak projevila jako buď nevhodná k použití nebo nebyla využita vhodně vzhledem k podmínkám, což způsobilo její slabé výsledky.
 
 Měření algoritmů pro klasifikaci získaných příznaků dopadlo dobře pro _Korelaci_ a _Support Vector Machines_.
 U prvního zmíněného algoritmu se povedlo získat výsledek okolo **65% správně klasifikovaných případů**, u toho druhého bylo možno najít nastavení poskytující zhruba **60% přesnost**. _K Nearest Neighbors_ není pravděpodobně vhodné při použití se získanými příznaky, jeho výsledky se většinou pohybovaly okolo úrovně náhody. Naproti předpokladům, _Linear Discriminant Analysis_ poskytla rovněž slabé výsledky, které nicméně poukazují spíše na **chybu v implementaci**.
