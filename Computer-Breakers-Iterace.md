@@ -88,5 +88,5 @@ Cílem této iterace je doladit případně problémy s funkčností, sepsání 
 <tr><td>3</td><td>Domluva ohledně kontroly aplikace přes vytvořené GUI</td><td>Michal Medek + Vladimír Láznička</td><td>HOTOVO</td><td>1</td></tr>
 <tr><td>4</td><td>Kontrola aplikace přes vytvořené GUI (opravy nalezených problémů)</td><td>Michal Medek + Vladimír Láznička</td><td>PROBÍHÁ</td><td>5</td></tr>
 <tr><td>5</td><td>Vytvoření manuálu pro GUI</td><td>Vladimír Láznička</td><td>HOTOVO</td><td>3</td></tr>
-<tr><td>6</td><td>Příprava na odevzdání projektu zadavateli (kompilace kódu, vyřešení posledních problémů...)</td><td>všichni</td><td>NEZAHÁJENO</td><td>2</td></tr>
+<tr><td>6</td><td>Příprava na odevzdání projektu zadavateli (kompilace kódu, vyřešení posledních problémů...)</td><td>všichni</td><td>PROBÍHÁ</td><td>2</td></tr>
 </table>
