@@ -9,7 +9,7 @@ ___
 
 * [Dokument objektového návrhu aplikace](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Analyza)
 
-* [Dokument testování a porovnání implementovaných algoritmů]()
+* [Dokument testování a porovnání implementovaných algoritmů](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Testovani-Algoritmu)
 
 * [Diagramy (Gannt atd.)](https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number/wiki/Computer-Breakers-Diagramy)
 
