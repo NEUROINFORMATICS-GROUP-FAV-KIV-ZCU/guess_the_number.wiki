@@ -92,6 +92,10 @@ ___
 <tr><td>Korelace signálu</td><td>Implementace</td><td>3</td><td>7,0</td></tr>
 <tr><td>Testování Matching Pursuit</td><td>Měření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>4</td><td>12,5</td></tr>
 <tr><td>Testování Korelace</td><td>Měření přesnosti s extrakcí přes wavelety</td><td>4</td><td>3,0</td></tr>
-<tr><td>Zápis výsledků z měření do dokumentu</td><td>Matching Pursuit a Korelace</td><td>4</td><td>1,0</td></tr>
+<tr><td>Zápis výsledků z měření do dokumentu</td><td>Matching Pursuit a Korelace</td><td>4</td><td>1,0</td>
+</tr>
 <tr><td>Příprava dokumentu s výsledky pro tisk</td><td>-</td><td>4</td><td>0,5</td></tr>
+<tr><td>Úprava Matching Pursuit</td><td>Odstranění chyby při zpracování epochy</td><td>5</td><td>1,5</td></tr>
+<tr><td>Testování Matching Pursuit</td><td>Přeměření přesnosti v kombinaci s klasifikací přes neuronovou síť</td><td>5</td><td>9</td></tr>
+<tr><td>Menší úpravy kódu</td><td>Zpřehlednění, doplnění javadoc, oprava drobných chyb</td><td>5</td><td>1</td></tr>
 </table>
