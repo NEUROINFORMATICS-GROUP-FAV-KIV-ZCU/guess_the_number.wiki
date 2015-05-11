@@ -379,7 +379,7 @@ Vzhledem k nedeterministické povaze klasifikátoru je zde třeba provést měř
 <tr><td>5</td><td>93</td><td>3</td><td>2.941176470588235</td></tr>
 </table>
 
-* Shrnutí:
+* Shrnutí: Jako nejlepší nastavení pro **Matching Pursuit** se jeví nastavení **EPOCH_SIZE=512, SKIP_SAMPLES=200, DOWN_SMPL_FACTOR = 8, iterationCount = 4**.
 
 ### 4.3 Hilbert-Huangova tranformace
 
