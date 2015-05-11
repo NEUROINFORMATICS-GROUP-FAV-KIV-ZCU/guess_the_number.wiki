@@ -37,6 +37,7 @@ _Sem si vypisujte vaše činnosti strávené na čemkoliv na tomto projektu (co 
 <tr><td>Doplnění funkčnosti GUI</td><td>Ukládání a načítání souborů s konfigurací a natrénovaným klasifikátorem na uživatelem vybrané místo</td><td>5</td><td>2,0</td></tr>
 <tr><td>Doplnění funkčnosti GUI</td><td>Tooltipy a úprava HHT nastavení</td><td>5</td><td>1,0</td></tr>
 <tr><td>Tvorba manuálu pro GUI</td><td>-</td><td>5</td><td>3,0</td></tr>
+<tr><td>Příprava na odevzdání projektu</td><td>Poslední úpravy kódu, příprava protokolu převzetí, tisk dokumentů, schůzka se zadavatelem...</td><td>5</td><td>0,5 (in progress)</td></tr>
 </table>
 
 ___
