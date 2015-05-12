@@ -93,13 +93,13 @@ Jitka Fürbacherová: 1,5 hodiny
 
 Ostatní členi týmu: 0,5 hodiny
 
-### Měření EEG signálu: 50 hodin
+### Měření EEG signálu: 57 hodin
 
-Jitka Fürbacherová: 15 hodiny
+Jitka Fürbacherová: 18 hodiny
 
-Anežka Jáchymová: 15 hodiny
+Anežka Jáchymová: 18 hodiny
 
-Jan Vampol: 10 hodiny
+Jan Vampol: 11 hodiny
 
 Michal Veverka: 10 hodiny
 
@@ -117,49 +117,67 @@ Jan Vampol: 3.5 hodiny
 
 Michal Veverka: 3.5 hodiny
 
-### Komunikace se zadavatelem během celého projektu: 5 hodiny
+### Komunikace se zadavatelem během celého projektu: 9 hodin
 
-Jitka Fürbacherová: 1,5 hodina
+Jitka Fürbacherová: 3,5 hodina
 
-Jan Vampol: 1,5 hodiny
+Jan Vampol: 2,5 hodiny
 
-Michal Veverka: 1 hodina
-
-Anežka Jáchymová: 1 hodina
-
-### Tvorba plánu iterací: 5 hodiny
-všichni: 5 hodiny
-
-### Editace wiki stránek během projektu: 5 hodiny
-
-Jitka Fürbacherová: 3 hodiny
-
-Anežka Jáchymová: 2 hodina
-
-### Programování metod pro detekci artefaktů: 9 hodin
-
-Jan Vampol: 3 hodiny
-
-Michal Veverka: 5 hodin
-
-Anežka Jáchymová: 1 hodina
-
-### Sjednocení offline a online dat: 5 hodiny
-
-Jan Vampol: 2 hodiny
-
-Michal Veverka: 3 hodina
-
-### Začlenění naší práce do celkového projektu: 0 hodin
-
-
-### Testování + sepsání návrhu testování a dokumentu testování: 6,5 hodin
-
-Michal Veverka: 2 hodiny
+Michal Veverka: 1,5 hodiny
 
 Anežka Jáchymová: 1,5 hodiny
 
-Jitka Fürbacherová: 3 hodiny
+### Tvorba plánu iterací: 5 hodin
+všichni: 5 hodin
+
+### Editace wiki stránek během projektu: 7 hodin
+
+Jitka Fürbacherová: 4 hodiny
+
+Anežka Jáchymová: 3 hodiny
+
+### Programování metod pro detekci artefaktů: 33 hodin
+
+Jan Vampol: 10 hodiny
+
+Michal Veverka: 20 hodin
+
+Anežka Jáchymová: 3 hodina
+
+
+### Generování filtrů na základě zadané frekvence: 15 hodin
+
+Jan Vampol: 12 hodin
+
+Michal Veverka: 3 hodiny
+
+
+### Sjednocení offline a online dat: 10 hodiny
+
+Jan Vampol: 4 hodiny
+
+Michal Veverka: 4 hodiny
+
+Jitka Fürbacherová: 1 hodina
+
+Anežka Jáchymová: 1 hodina
+
+### Začlenění naší práce do celkového projektu včetně GUI: 8 hodin
+
+Michal Veverka: 4 hodiny
+
+Anežka Jáchymová: 4 hodiny
+
+
+### Testování + sepsání návrhu testování a dokumentu testování: 23 hodin
+
+Michal Veverka: 5 hodiny
+
+Anežka Jáchymová: 7 hodiny
+
+Jitka Fürbacherová: 9 hodiny
+
+Jan Vampol: 2 hodiny
 
 
 
@@ -169,7 +187,11 @@ Jitka Fürbacherová: 3 hodiny
 ### Kontrola projektu zadavatelem: 0 hodin
 
 
-### Rezerva pro menší úpravu v případě, že si ji zadavatel vyžádá: 0 hodin
+### Rezerva pro menší úpravu v případě, že si ji zadavatel vyžádá: 4 hodin
+
+Jan Vampol: 3 hodiny
+
+Michal Veverka: 1 hodina
 
 
 ### Finální předání práce zadavateli: 0 hodin
