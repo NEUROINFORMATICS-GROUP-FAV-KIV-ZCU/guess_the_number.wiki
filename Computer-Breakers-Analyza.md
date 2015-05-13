@@ -258,11 +258,28 @@ Třída implementující již připravené rozhraní _IFeatureExtraction_. Slou�
 
 #### 4.4.1 Konstruktory
 
-Žádný není specifikován (zděděný od třídy Object).
+* public MatchingPursuitFeatureExtraction()
+
+Bezparametrický konstruktor nastavující počet iterací na výchozí hodnotu(4).
+
+* public MatchingPursuitFeatureExtraction(int numberOfIterations)
+
+Kontruktor umožňující nastavit počet iterací. V každé iteraci je přidán jeden Gaborův atom.
 
 #### 4.4.2 Metody
 
+* public double[] extractFeatures(double[][] epoch)
+
 Metoda přejme epochu, kterou po *jednotlivých kanálech (řádkách dvourozměrného pole) předá příslušné metodě z knihovny zajišťující potřebné algoritmy*. Do proměnné typu _double[]_ si pak uloží *příznakový vektor* a tuto hodnotu pak vrátí.
+
+* public int getFeatureDimension()
+
+Metoda vracející **velikost příznakového vektoru**.
+
+* public int setIterationCount(int iterationCount)
+
+Metoda nastavující počet iterací. V každé iteraci je přidán jeden Gaborův atom.
+
 
 ### 4.5 Třída KNearestNeighboursClassifier
 
@@ -381,15 +398,40 @@ Metoda pro načtení dat v případě on-line použití aplikace.
 
 ### 4.8 Třída CorrelationClassifier
 
-Bude doplněno.
+Tato třída bude dědit od _ERPClassifierAdapter_ (programová struktura typu adaptér implementující rozhraní _IERPClassifier_) a řešit konkrétní implementaci jednotlivých metod. Samotný účel třídy je zprostředkovat algoritmus a metody třídy _CorrelationAlgorithms_ pro klasifikaci extrahovaného příznaku.
 
 #### 4.8.1 Konstruktory
 
-Bude doplněno.
+* public CorrelationClassifier()
+
+Bezparamterický konstruktor, který vytvoří **novou instanci třídy _CorrelationAlgorithm_**.
 
 #### 4.8.2 Metody
 
-Bude doplněno.
+* public void setFeatureExtraction(IFeatureExtraction fe)
+
+**Nastavuje klasifikátoru metodu pro extrakci příznaku**, kterou dostane jako parametr.
+
+* public void train()
+
+Metoda volající metodu _**public void loadP300()**_ ze třídy _CorrelationAlgorithm_.
+
+* public void train(List<double[][]> epochs, List<Double> targets, int numberOfiter, IFeatureExtraction fe)
+
+Přetížená metoda volající metodu **_public void train()_**.
+
+* public double classify(double[][] epoch)
+
+Metoda zajišťující **klasifikaci příznakového vektoru** extrahovaného z předávané epochy. Nejprve je zavolána metoda pro samotnou extrakci, jejíž výsledek je uložen do pole typu _double[]_. Toto pole je pak předáno metodě _public double getScore(double[] feature)_ třídy _CorrelationAlgorithms_, která nakonec vrátí výsledek představující skóre daného příznaku. Tento výsledek je pak vrácen i touto metodou.
+
+* public void load(String file)
+
+Metoda pro načtení natrénovaných dat ze souboru pro klasifikaci.
+
+* public void save(String file)
+
+Metoda pro uložení výsledku trénování klasifikátoru do souboru.
+
 
 ### 4.9 Třída KNearestNeighborsLocal
 
@@ -522,15 +564,31 @@ Třída, která bude obsahovat implementaci algoritmu _Support Vector Machines_ 
 
 ### 4.12 Třída CorrelationAlgorithms
 
-Bude doplněno.
+Třída, která bude implementovat algoritmus pro korelaci signálů a bude poskytovat své metody příslušnému klasifikátoru.
 
 #### 4.12.1 Konstruktory
 
-Bude doplněno.
+* public CorrelationAlgorithms()
+
+Prázdný bezparametrický konstruktor.
 
 #### 4.12.2 Metody
 
-Bude doplněno.
+* public double getScore(double[] feature)
+
+Metoda zajišťující samotnou klasifikaci předávaného vektoru s příznaky. Nejprve zkontroluje, jestli signál uložený v privátním atributu _double[] signal1_ je kratší než signál v _double[] signal2_, pokud ne, signály prohodí pomocí privátní metody _void switchSignals()_. Potom _signal1_ posouvá po _signal2_ a pro každý posun vypočítává skalární součin. Podíl největšího skalárního součinu a cílového (tedy skalární součit _signal1_ se sebou samým) je vrácen touto metodou jako skóre daného příznakového vektoru.
+
+* private void switchSignals()
+
+Metoda prohazující obsah proměnné _signal1_ a _signal2_. Pro možnost posouvání signálu je předpoklad, že kratší signál je v proměnné _signal1_.
+
+* public void loadP300()
+
+Načítá vzorovou vlnu P300 ze souboru do proměnné _double[] signal1_.
+
+* private double countGoalRating(double[] signal)
+
+Vypočítá a vrátí skalární součin předaného signálu se sebou samým.
 
 ### 4.13 Třída MainFrame
 
